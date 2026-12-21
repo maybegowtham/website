@@ -1,0 +1,248 @@
+You name something.
+You feel less of it.
+The same happens when you abstract.
+You choose if its good or bad.
+
+Nihilism = "aiyayo life is meaningless"
+Absurdism = "haiya jaaleee life is meaningless."
+Existentialism = "life is meaningless. so, I make meaning!"
+Nihilism and absurdism sound miserable.
+
+Probability is quantifying ignorance
+
+An terminal value is zero dimension.
+A list is one dimension.
+So a tree must be 1.5 dimension?
+A linked list is 0.5 dimension?
+
+AHHH I can feel the recursion's POWER IN MY FUCKIN VEINS.
+
+Make problem smaller.
+again.
+again.
+...
+BOOM, its no longer a problem.
+
+ALWAYS REMEMBER. Floats are APPROXIMATIONS.
+
+Free your mind from state. Go functional.
+
+Compilation is another word for partial application of an interpreter.
+
+"Dynamic programming" is a poor name for what it is.
+
+Why my fuckin keyboard has a CoPiLOT button
+
+I see metric ton of AI slop.
+I see shit ton of corporate slop.
+This website is not one of it.
+
+Restrictions create order.
+No goto => Structural programming.
+No function pointers => Object oriented programming.
+No state => Functional programming.
+
+There are EXACTLY three paradigms.
+
+And yes this is a motherfuckingwebsite.
+
+I am a grug. I don't sugar glaze my words. Fuck you.
+
+Have balls. Have strong opinions.
+
+Bad code is like a rod up your ass.
+You only feel pain when you try taking it out.
+
+Doodle your vectors. Use your free will.
+
+An untagged union is a pun.
+
+Your positional number system is a linear combination.
+
+matrix multiplication everywhere.
+
+It's always wise to recurse.
+
+Plus, Or, MIN, UNION are brothers.
+Multiplication, AND, MAX, INTERSECTION are sisters.
+
+I love math and computer science.
+Because I can make up shit and get away with it as long as its consistent.
+
+I'm tired of INT_MIN and INT_MAX. Gimme infinity.
+
+For every wibble, related things wobble
+Except we don't actually want every wibble to wobble.
+
+I hate analog clocks.
+Wym midnight is 12AM and noon is 12PM?
+Use 24hr system % 12
+
+What up with the arbitrary months man.
+13 months each with 28 days is perfect.
+that extra day is new year's.
+
+Recursion was never the bottleneck
+
+For loop enbaar
+While loop enbaar
+Recursion ariyaadhor
+
+All base is written in base 10
+
+I just realized im a tab person 2026-6-17
+
+an ideal language should make recursion as cheap as iteration.
+
+Data is frozen computation.
+Computation is moving data.
+
+Pair is all you need.
+A List.. is a chain of pairs.
+A Tree... is a list of lists.
+A graph... is an infinite tree.
+
+They say functions are for code reuse.
+if it were the case, why does it "return" output.
+why does it have its own little garden of scope?
+
+Functions carry intent. Thats what makes it great.
+
+Functions are the best abstraction known to man.
+
+DONT LATE BIND YOUR FUNCTIONS
+
+if GOTOs are tribal, LOOPS are uncivilized.
+
+Dont let your function signatures lie
+
+I see little difference between marvel fans and theists. atleast marvel fans call it fiction.
+
+Normalize this, Normalize that. how about you feel shame for once?
+
+The point of recursing is you dont HAVE to trace your function calls.
+
+To recurse is to manifest
+
+A circle is a set of all points in equal distance from a point right?
+if the distance taken is manhattan, a diamond is a circle too. isnt that concerning?
+
+If someone says C, Python and Java are similar only the syntax change. they clearly dont know what they're talking about.
+
+OOP messes something up in the head. it causes bad design.
+
+in traditional languages f doesnt get evaluated in `true OR f()` but it does in `0 * f()`. Isn't that concerning?
+
+Things I dont like in a language,
+1. INCONSISTENCY
+2. INCONSISTENCY
+3. INCONSISTENCY
+
+An abstraction is great when nobody finds the need to pull up the rug and look under. When's the last time you looked under ???
+
+I highly recommend not to waste your life tracking for-loop variables i j and k. Get used to recursing. Your mind would thank you.
+
+It takes knowledge to learn what a for loop does. but It takes wisdom to not put it in programs.
+
+WHY ARE AWESOME WEBSITES AND TALKS BURIED UNDER THE INTERNET. WHY DO I HAVE TO DIG IT UP.
+
+Two things i never googled in my life. "high paying jobs in <current year>" and "will AI take over my job"
+
+money should not be the goal. but it should not be the anti goal either.
+
+New doesnt mean good. Popular doesn mean good either.
+
+Java tries to be both OO and functional... And gracefully fails at both.
+
+State is evil. Dont make evil tolerable with debuggers. remove evil.
+
+Tracing function calls is better than debuggers.
+
+People are seeking AI because the current programming environments are a pain in the ass to work with.
+try making the programming environments actually a pleasure so that you wont need AI
+
+If your program doesnt fit in a single man's head, it's too big.
+
+I dont want to doomscroll my life away
+
+I like being bored. Boredom leads to creativity.
+
+with great tests you won't need types, and vice versa.
+
+Text editors fail to notice that programs are fundamentally trees, not text.
+
+Shaving constants is probably not worth it
+
+Dont waste time trying to outsmart a compiler.
+
+Hail immutable structures. Hail pure functions.
+
+OOP has exactly one good idea. polymorphism.
+
+Modelling real life objects in OOP sounds great on paper.
+but ive never seen an AbstractSingletonProxyFactoryBean walking around.
+
+How can you paint when the canvas is shaking?
+How can you dance when there's an earthquake?
+How can you program when the underlying system keeps CHANGING?
+or some people call "UPDATING"?
+
+Not all software needs update. some has reached perfection.
+
+Wherever people underused space, it has always been abused in clever ways
+ascii is 7 bits. one bit was left. BOOM unicode.
+float's infinity and NaN has MILLIONS of unused representations. BOOM NaN boxing.
+
+Write once, run anywhere?
+more like write once, run wherever jvm is.
+
+Any beautiful system of construction should have
+primitives,
+combinators,
+and a way to abstract.
+
+oceans of AI slop dont bother me.
+my inability of pointing it out does.
+
+i would make bret victor's dream come true
+
+they say age is just a number.
+but i say its a word.
+
+every function I get wrong is a pseudo-random number generator
+
+data in yin. computation is yang
+
+Anyone can say something is bullshit,
+but it takes a critic to say why something is bullshit
+
+to be a critic is to have exquisite taste
+
+Libraries like curl, sqlite and SDL take the world's weight on their shoulders
+
+You can add a url to your C source code. It would compile.
+
+Matrix comes from the word "mother".
+Because it gives birth to a vector.
+
+"Indentation" is just dent.
+
+Engineers priority is getting things done. Artist's priority is ???. im the latter
+
+The internet is already filled to the brim with slop. future generations are fucked.
+
+What is a juice bottle?
+A juice bottle is a juice bottle. This is circular recursion.
+A juice bottle is an empty bottle filled with juice. BOOM recursion
+
+programmers need to be narcissistic??
+
+The more convoluted the program is, the easier it is for bugs to creep in
+
+Good tests test behavior not your implementation.
+
+Good languages move complexity from the programs into the language.
+
+Look at c++, thats what years of backwards compatability do to you.
+
+With great C strings, come great segfaults

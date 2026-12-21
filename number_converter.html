@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Number Representation Converter</title>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+<body>
+    <h1>Number Representation Converter</h1>
+    <div x-data="converter()">
+        <table>
+            <tr>
+                <td>Decimal</td>
+                <td><input type="number" x-model.number="num" @change="updateNumber" /></td>
+                <td class="display" x-html="decimalDisplay"></td>
+            </tr>
+            <tr>
+                <td>Binary</td>
+                <td><input type="text" x-model="binary" @change="updateFromBinary" /></td>
+                <td class="display" x-html="binaryDisplay"></td>
+            </tr>
+            <tr>
+                <td>Octal</td>
+                <td><input type="text" x-model="octal" @change="updateFromOctal" /></td>
+                <td class="display" x-html="octalDisplay"></td>
+            </tr>
+            <tr>
+                <td>Hex</td>
+                <td><input type="text" x-model="hex" @change="updateFromHex" /></td>
+                <td class="display" x-html="hexDisplay"></td>
+            </tr>
+            <tr>
+                <td>ASCII</td>
+                <td><input type="text" x-model="ascii" @change="updateFromAscii" maxlength="1" /></td>
+                <td class="display" x-text="asciiDisplay"></td>
+            </tr>
+            <tr>
+                <td>Signed</td>
+                <td><input type="text" x-model="signed" @change="updateFromSigned" /></td>
+                <td class="display" x-html="signedDisplay"></td>
+            </tr>
+            <tr>
+                <td>Float</td>
+                <td><input type="text" x-model="float" @change="updateFromFloat" maxlength="32" /></td>
+                <td class="display" x-html="floatDisplay"></td>
+            </tr>
+        </table>
+    </div>
+    
+    <script>
+        function converter() {
+            const asciiNames = {
+                0: 'NUL', 1: 'SOH', 2: 'STX', 3: 'ETX', 4: 'EOT', 5: 'ENQ', 6: 'ACK', 7: 'BEL',
+                8: 'BS', 9: 'TAB', 10: 'LF', 11: 'VT', 12: 'FF', 13: 'CR', 14: 'SO', 15: 'SI',
+                16: 'DLE', 17: 'DC1', 18: 'DC2', 19: 'DC3', 20: 'DC4', 21: 'NAK', 22: 'SYN', 23: 'ETB',
+                24: 'CAN', 25: 'EM', 26: 'SUB', 27: 'ESC', 28: 'FS', 29: 'GS', 30: 'RS', 31: 'US',
+                127: 'DEL'
+            };
+
+            const ruby = (base, top) => `<ruby>${base}<rt>${top}</rt></ruby>`;
+
+            const getASCIILabel = (code) => {
+                if (asciiNames[code]) return asciiNames[code];
+                if (code === 32) return 'SPACE';
+                if (code >= 32 && code < 127) return `'${String.fromCharCode(code)}'`;
+                return '?';
+            };
+
+            const createDecimalDisplay = (num) => {
+                const digits = Math.abs(num).toString().split('');
+                return digits.map((digit, i) => {
+                    const placeValue = Math.pow(10, digits.length - 1 - i);
+                    return ruby(digit, placeValue);
+                }).join(' ');
+            };
+
+            const createBinaryDisplay = (num) => {
+                const bits = num.toString(2).split('');
+                return bits.map((bit, i) => {
+                    const exp = bits.length - 1 - i;
+                    const label = exp === 0 ? '1' : `2<sup>${exp}</sup>`;
+                    return ruby(bit, label);
+                }).join(' ');
+            };
+
+            const createOctalDisplay = (bin) => {
+                let padded = bin;
+                while (padded.length % 3 !== 0) padded = '0' + padded;
+                const groups = [];
+                for (let i = 0; i < padded.length; i += 3) {
+                    const group = padded.substring(i, i + 3);
+                    groups.push(ruby(group, parseInt(group, 2).toString(8)));
+                }
+                return groups.join(' ');
+            };
+
+            const createHexDisplay = (bin) => {
+                let padded = bin;
+                while (padded.length % 4 !== 0) padded = '0' + padded;
+                const groups = [];
+                for (let i = 0; i < padded.length; i += 4) {
+                    const group = padded.substring(i, i + 4);
+                    groups.push(ruby(group, parseInt(group, 2).toString(16).toUpperCase()));
+                }
+                return groups.join(' ');
+            };
+
+            const createSignedDisplay = (bin, isNeg) => {
+                if (isNeg) {
+                    let padded = bin.padStart(bin.length + 1, '0');
+                    let inverted = padded.split('').map(b => b === '0' ? '1' : '0').join('');
+                    let twosComp = (BigInt('0b' + inverted) + BigInt(1)).toString(2).padStart(bin.length + 1, '0');
+                    
+                    const signBit = twosComp[0];
+                    const mag = twosComp.substring(1);
+                    
+                    let result = ruby(signBit, `-2<sup>${mag.length}</sup>`) + ' ';
+                    for (let i = 0; i < mag.length; i++) {
+                        const exp = mag.length - 1 - i;
+                        const label = exp === 0 ? '1' : `2<sup>${exp}</sup>`;
+                        result += ruby(mag[i], label) + ' ';
+                    }
+                    return result.trim();
+                } else {
+                    let result = ruby('0', `2<sup>${bin.length}</sup>`) + ' ';
+                    for (let i = 0; i < bin.length; i++) {
+                        const exp = bin.length - 1 - i;
+                        const label = exp === 0 ? '1' : `2<sup>${exp}</sup>`;
+                        result += ruby(bin[i], label) + ' ';
+                    }
+                    return result.trim();
+                }
+            };
+
+            const createFloatDisplay = (num) => {
+                const floatView = new Float32Array([num]);
+                const bits = (new Uint32Array(floatView.buffer)[0]).toString(2).padStart(32, '0');
+                
+                const signBit = bits[0];
+                const expBits = bits.substring(1, 9);
+                const mantissaBits = bits.substring(9);
+                
+                const expValue = parseInt(expBits, 2) - 127;
+                let mantissaDecimal = 0;
+                for (let i = 0; i < mantissaBits.length; i++) {
+                    if (mantissaBits[i] === '1') mantissaDecimal += Math.pow(2, -(i + 1));
+                }
+                const mantissaValue = (1 + mantissaDecimal).toFixed(10).replace(/0+$/, '').replace(/\.$/, '');
+                
+                return `${ruby(signBit, signBit === '0' ? '+' : '−')} ${ruby(expBits, `2<sup>${expValue}</sup>`)} ${ruby(mantissaBits, mantissaValue)}`;
+            };
+
+            return {
+                num: 0,
+                binary: '0',
+                octal: '0',
+                hex: '0',
+                ascii: '0',
+                signed: '0',
+                float: '0',
+
+                updateNumber() {
+                    this.updateAllFields();
+                },
+
+                updateFromBinary() {
+                    const isNeg = this.binary.startsWith('-');
+                    const absVal = this.binary.replace('-', '').trim();
+                    const parsed = parseInt(absVal, 2);
+                    if (!isNaN(parsed)) {
+                        this.num = isNeg ? -parsed : parsed;
+                        this.updateAllFields();
+                    }
+                },
+
+                updateFromOctal() {
+                    const isNeg = this.octal.startsWith('-');
+                    const absVal = this.octal.replace('-', '').trim();
+                    const parsed = parseInt(absVal, 8);
+                    if (!isNaN(parsed)) {
+                        this.num = isNeg ? -parsed : parsed;
+                        this.updateAllFields();
+                    }
+                },
+
+                updateFromHex() {
+                    const isNeg = this.hex.startsWith('-');
+                    const absVal = this.hex.replace('-', '').trim();
+                    const parsed = parseInt(absVal, 16);
+                    if (!isNaN(parsed)) {
+                        this.num = isNeg ? -parsed : parsed;
+                        this.updateAllFields();
+                    }
+                },
+
+                updateFromAscii() {
+                    let parsed;
+                    if (this.ascii.length === 1) {
+                        parsed = this.ascii.charCodeAt(0);
+                    } else {
+                        parsed = parseInt(this.ascii, 10);
+                    }
+                    if (!isNaN(parsed)) {
+                        this.num = parsed;
+                        this.updateAllFields();
+                    }
+                },
+
+                updateFromSigned() {
+                    const value = parseInt(this.signed, 2);
+                    if (!isNaN(value)) {
+                        if (this.signed[0] === '1') {
+                            this.num = value - Math.pow(2, this.signed.length);
+                        } else {
+                            this.num = value;
+                        }
+                        this.updateAllFields();
+                    }
+                },
+
+                updateFromFloat() {
+                    if (this.float.length === 32) {
+                        const signBit = this.float[0];
+                        const expBits = this.float.substring(1, 9);
+                        const mantissaBits = this.float.substring(9);
+                        
+                        const sign = signBit === '0' ? 1 : -1;
+                        const exp = parseInt(expBits, 2) - 127;
+                        let mantissa = 0;
+                        for (let i = 0; i < mantissaBits.length; i++) {
+                            if (mantissaBits[i] === '1') mantissa += Math.pow(2, -(i + 1));
+                        }
+                        
+                        this.num = sign * Math.pow(2, exp) * (1 + mantissa);
+                        this.updateAllFields();
+                    }
+                },
+
+                updateAllFields() {
+                    const isNeg = this.num < 0;
+                    const absNum = Math.abs(Math.floor(this.num));
+                    const bin = absNum.toString(2);
+
+                    this.binary = isNeg ? '-' + bin : bin;
+                    this.octal = isNeg ? '-' + absNum.toString(8) : absNum.toString(8);
+                    this.hex = isNeg ? '-' + absNum.toString(16).toUpperCase() : absNum.toString(16).toUpperCase();
+                    
+                    if (this.num < 0 || this.num > 127) {
+                        this.ascii = this.num;
+                    } else if (this.num === 32) {
+                        this.ascii = ' ';
+                    } else if (this.num >= 32 && this.num < 127) {
+                        this.ascii = String.fromCharCode(this.num);
+                    } else {
+                        this.ascii = this.num;
+                    }
+
+                    if (this.num < 0) {
+                        let padded = bin.padStart(bin.length + 1, '0');
+                        let inverted = padded.split('').map(b => b === '0' ? '1' : '0').join('');
+                        this.signed = (BigInt('0b' + inverted) + BigInt(1)).toString(2);
+                    } else {
+                        this.signed = bin;
+                    }
+
+                    const floatView = new Float32Array([this.num]);
+                    this.float = (new Uint32Array(floatView.buffer)[0]).toString(2).padStart(32, '0');
+                },
+
+                get decimalDisplay() {
+                    return createDecimalDisplay(this.num);
+                },
+
+                get binaryDisplay() {
+                    const isNeg = this.num < 0;
+                    const absNum = Math.abs(Math.floor(this.num));
+                    return (isNeg ? '-' : '') + createBinaryDisplay(absNum);
+                },
+
+                get octalDisplay() {
+                    const isNeg = this.num < 0;
+                    const absNum = Math.abs(Math.floor(this.num));
+                    const bin = absNum.toString(2);
+                    return (isNeg ? '-' : '') + createOctalDisplay(bin);
+                },
+
+                get hexDisplay() {
+                    const isNeg = this.num < 0;
+                    const absNum = Math.abs(Math.floor(this.num));
+                    const bin = absNum.toString(2);
+                    return (isNeg ? '-' : '') + createHexDisplay(bin);
+                },
+
+                get asciiDisplay() {
+                    if (this.num < 0 || this.num > 127) return 'N/A';
+                    return getASCIILabel(this.num) + ' (' + this.num + ')';
+                },
+
+                get signedDisplay() {
+                    const isNeg = this.num < 0;
+                    const absNum = Math.abs(Math.floor(this.num));
+                    const bin = absNum.toString(2);
+                    return createSignedDisplay(bin, isNeg);
+                },
+
+                get floatDisplay() {
+                    return createFloatDisplay(this.num);
+                }
+            };
+        }
+    </script>
+</body>
+</html>
