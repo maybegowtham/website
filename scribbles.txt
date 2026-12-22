@@ -246,3 +246,5 @@ Good languages move complexity from the programs into the language.
 Look at c++, thats what years of backwards compatability do to you.
 
 With great C strings, come great segfaults
+
+YAGNI also stands for You Are Gonna Need It ¯\_(ツ)_/¯

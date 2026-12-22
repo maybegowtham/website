@@ -63,7 +63,7 @@
         };
 
         async function main() {
-            const text = await (await fetch("./quotes.txt")).text();
+            const text = await (await fetch("./scribbles.txt")).text();
 
             const quotes = text
                 .split(/\r?\n\r?\n/)
@@ -107,7 +107,7 @@
 
                 el.style.transform =
                     `rotate(${Math.random() * CONFIG.rotation * 2 - CONFIG.rotation}deg)`;
-
+                
                 el.addEventListener("pointerdown", e => {
                     const rect = el.getBoundingClientRect();
                     const parent = cloud.getBoundingClientRect();
@@ -118,11 +118,8 @@
                     el.setPointerCapture(e.pointerId);
 
                     function move(e) {
-                        el.style.left =
-                            e.clientX - parent.left - offsetX + "px";
-
-                        el.style.top =
-                            e.clientY - parent.top - offsetY + "px";
+                        el.style.left = e.clientX - parent.left - offsetX + "px";
+                        el.style.top = e.clientY - parent.top - offsetY + "px";
                     }
 
                     function stop() {
@@ -135,7 +132,7 @@
                     el.addEventListener("pointerup", stop);
                     el.addEventListener("pointercancel", stop);
                 });
-
+                
                 cloud.appendChild(el);
             }
         }
