@@ -53,8 +53,8 @@
 
     <script>
         const CONFIG = {
-            minFontSize: 12,
-            maxFontSize: 17,
+            minFontSize: 15,
+            maxFontSize: 25,
             minOpacity: 0.65,
             maxWidth: 300,
             rotation: 2,
@@ -107,7 +107,8 @@
                         0,
                         width - CONFIG.maxWidth - CONFIG.padding * 2
                     ) + "px";
-
+                el.style.transform =
+                    `translateX(-50%) rotate(${Math.random() * CONFIG.rotation * 2 - CONFIG.rotation}deg)`;
                 el.style.top =
                     Math.random() * Math.max(0, height - 80) + "px";
 

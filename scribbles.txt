@@ -127,11 +127,12 @@ To recurse is to manifest
 A circle is a set of all points in equal distance from a point right?
 if the distance taken is manhattan, a diamond is a circle too. isnt that concerning?
 
-If someone says C, Python and Java are similar only the syntax change. they clearly dont know what they're talking about.
+If someone says C, Python and Java are similar only the syntax change.
+they clearly dont know what they're talking about.
 
 OOP messes something up in the head. it causes bad design.
 
-in traditional languages f doesnt get evaluated in `true OR f()` but it does in `0 * f()`. Isn't that concerning?
+in traditional languages f doesnt get evaluated in "true OR f()" but it does in "0 * f()". Isn't that concerning?
 
 Things I dont like in a language,
 1. INCONSISTENCY
