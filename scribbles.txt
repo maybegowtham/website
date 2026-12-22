@@ -46,7 +46,7 @@ There are EXACTLY three paradigms.
 
 And yes this is a motherfuckingwebsite.
 
-I am a grug. I don't sugar glaze my words. Fuck you.
+I am a grug. I don't sugar glaze my words.
 
 Have balls. Have strong opinions.
 
@@ -138,15 +138,14 @@ Things I dont like in a language,
 2. INCONSISTENCY
 3. INCONSISTENCY
 
-An abstraction is great when nobody finds the need to pull up the rug and look under. When's the last time you looked under ???
+An abstraction is great when nobody finds the need to pull up the rug and look under.
+When's the last time you felt the need to look under C?
 
 I highly recommend not to waste your life tracking for-loop variables i j and k. Get used to recursing. Your mind would thank you.
 
 It takes knowledge to learn what a for loop does. but It takes wisdom to not put it in programs.
 
 WHY ARE AWESOME WEBSITES AND TALKS BURIED UNDER THE INTERNET. WHY DO I HAVE TO DIG IT UP.
-
-Two things i never googled in my life. "high paying jobs in <current year>" and "will AI take over my job"
 
 money should not be the goal. but it should not be the anti goal either.
 
@@ -227,9 +226,11 @@ Because it gives birth to a vector.
 
 "Indentation" is just dent.
 
-Engineers priority is getting things done. Artist's priority is ???. im the latter
+Engineer's priority is utility.
+Artist's priority is beauty.
+I might be the latter.
 
-The internet is already filled to the brim with slop. future generations are fucked.
+The internet is already filled to the brim with slop. future generations are damned.
 
 What is a juice bottle?
 A juice bottle is a juice bottle. This is circular recursion.

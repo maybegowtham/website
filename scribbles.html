@@ -1,6 +1,5 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,7 +9,7 @@
 
     <style>
         body {
-            margin: 20px;
+            margin: 0;
             font-family: monospace;
         }
 
@@ -29,7 +28,6 @@
             display: block;
             line-height: 1.3;
             white-space: pre;
-            /*overflow-wrap: anywhere;*/
             cursor: grab;
             user-select: none;
             touch-action: none;
@@ -44,11 +42,14 @@
         .quote:active {
             cursor: grabbing;
         }
-    </style>
-</head>
 
-<body>
-    <div id="cloud"></div>
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: #121212;
+                color: #e0e0e0;
+            }
+        }
+    </style>
 
     <script>
         const CONFIG = {
@@ -63,7 +64,8 @@
         };
 
         async function main() {
-            const text = await (await fetch("./scribbles.txt")).text();
+            const response = await fetch("./scribbles.txt");
+            const text = await response.text();
 
             const quotes = text
                 .split(/\r?\n\r?\n/)
@@ -82,6 +84,8 @@
 
             quotes.sort(() => Math.random() - 0.5);
 
+            let zIndex = 1;
+
             for (const quote of quotes) {
                 const el = document.createElement("span");
 
@@ -99,15 +103,17 @@
 
                 el.style.left =
                     CONFIG.padding +
-                    Math.random() * Math.max(0, width - CONFIG.maxWidth - CONFIG.padding * 2) +
-                    "px";
+                    Math.random() * Math.max(
+                        0,
+                        width - CONFIG.maxWidth - CONFIG.padding * 2
+                    ) + "px";
 
                 el.style.top =
                     Math.random() * Math.max(0, height - 80) + "px";
 
                 el.style.transform =
                     `rotate(${Math.random() * CONFIG.rotation * 2 - CONFIG.rotation}deg)`;
-                
+
                 el.addEventListener("pointerdown", e => {
                     const rect = el.getBoundingClientRect();
                     const parent = cloud.getBoundingClientRect();
@@ -115,11 +121,16 @@
                     const offsetX = e.clientX - rect.left;
                     const offsetY = e.clientY - rect.top;
 
+                    el.style.zIndex = ++zIndex;
+
                     el.setPointerCapture(e.pointerId);
 
                     function move(e) {
-                        el.style.left = e.clientX - parent.left - offsetX + "px";
-                        el.style.top = e.clientY - parent.top - offsetY + "px";
+                        el.style.left =
+                            e.clientX - parent.left - offsetX + "px";
+
+                        el.style.top =
+                            e.clientY - parent.top - offsetY + "px";
                     }
 
                     function stop() {
@@ -132,13 +143,16 @@
                     el.addEventListener("pointerup", stop);
                     el.addEventListener("pointercancel", stop);
                 });
-                
+
                 cloud.appendChild(el);
             }
         }
 
-        main();
+        window.addEventListener("DOMContentLoaded", main);
     </script>
+</head>
 
+<body>
+    <div id="cloud"></div>
 </body>
 </html>
