@@ -250,3 +250,5 @@ Look at c++, thats what years of backwards compatability do to you.
 With great C strings, come great segfaults
 
 YAGNI also stands for You Are Gonna Need It ¯\_(ツ)_/¯
+
+Concatenation is a specialized version of Cartesian product
