@@ -9,35 +9,21 @@ Have a nice day :)
 	<head>
 		<meta charset="utf-8"/>
 		<title>Maybe Gowtham</title>
-		<meta name="viewport" content="width=device-width, initial-scale=2" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="stylesheet" href="style.css" />
 		<style>
 			body {
 				width: 80ch;
 				margin: auto;
+				padding: 0 1rem;
 			}
 			p {
 				text-align: justify;
 			}
 			pre {
-				font-size: 0.6rem;
-			}
-			@media (prefers-color-scheme: dark) {
-				body {
-					background-color: #121212;
-					color: #e0e0e0;
-				}
-
-				a {
-					color: #8ab4f8;
-				}
-
-				a:visited {
-					color: #c58af9;
-				}
-
-				a:hover {
-					color: #ffffff;
-				}
+				font-family: monospace;
+				font-variant-ligatures: none;
+				line-height: 1.1;
 			}
 		</style>
 		<script>
@@ -47,8 +33,7 @@ Have a nice day :)
 				document.querySelector("#projects").innerHTML =
 					repos.map(repo => `
 							<p>
-							<a href="https://github.com/${repo.author}/${repo.name}"> ${repo.name}</a>
-							- ${repo.description}
+							<a href="https://github.com/${repo.author}/${repo.name}"> ${repo.name}</a>, ${repo.description}
 						</p>
 					`).join("");
 			}

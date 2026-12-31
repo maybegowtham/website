@@ -197,9 +197,7 @@ Write once, run anywhere?
 more like write once, run wherever jvm is.
 
 Any beautiful system of construction should have
-primitives,
-combinators,
-and a way to abstract.
+primitives, combinators and a way to abstract.
 
 oceans of AI slop dont bother me.
 my inability of pointing it out does.
