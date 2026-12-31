@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2026-12-31T14:39:08.577Z
+> Last synced: 2026-12-31T14:39:24.551Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -194,9 +194,7 @@
 - [MIT 9.13 The Human Brain](https://www.youtube.com/playlist?list=PLUl4u3cNGP60IKRN_pFptIBxeiMc0MCJP)
 - [MIT 15.S12 Blockchain and Money](https://www.youtube.com/playlist?list=PLUl4u3cNGP63UUkfL0onkxF6MYgVa04Fn)
 - [Butterick’s Practical Typography](https://practicaltypography.com/)
-### Bookmarks Bar
-
-#### GOATed Articles & Websites
+### GOATed Articles & Websites
 
 - [grugbrain.dev](https://grugbrain.dev/)
 - [paulgraham.com](https://paulgraham.com/)
@@ -251,7 +249,7 @@
 - [wtfjs.com](https://wtfjs.com/)
 - [marc.info](https://marc.info/)
 - [the singularity is nearer | A home for poorly researched ideas that I find myself repeating a lot anyway](https://geohot.github.io/blog/)
-#### GOATed Projects
+### GOATed Projects
 
 - [beyondloom.com](https://beyondloom.com/)
 - [bigsky.software](https://bigsky.software/)
@@ -266,7 +264,7 @@
 - [t3x.org](https://t3x.org/)
 - [100r.co/site/home.html](https://100r.co/site/home.html)
 - [CMU Speech](http://www.speech.cs.cmu.edu/)
-#### GOATed Web Apps
+### GOATed Web Apps
 
 - [app.diagrams.net](https://app.diagrams.net/)
 - [imgflip.com](https://imgflip.com/)
@@ -294,7 +292,7 @@
 - [delopsu.com/draw](https://www.delopsu.com/draw)
 - [hexed.it](https://hexed.it/)
 - [code.world](https://code.world/)
-#### GOATed YouTube Channels
+### GOATed YouTube Channels
 
 - [hayyoth-org](https://www.youtube.com/@hayyoth-org)
 - [zachstar](https://www.youtube.com/@zachstar)
@@ -389,7 +387,7 @@
 - [twoswap](https://www.youtube.com/@twoswap)
 - [1red2blue4](https://www.youtube.com/@1red2blue4)
 - [Jan Misali](https://www.youtube.com/@HBMmaster)
-#### Misc
+### Misc
 
 - [ycombinator.com](https://ycombinator.com/)
 - [planet.scheme.org](https://planet.scheme.org/)

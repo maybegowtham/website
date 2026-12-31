@@ -8,7 +8,23 @@
     "title": "GOATed Guides"
   },
   {
-    "dir": "bookmarks-bar",
-    "title": "Bookmarks Bar"
+    "dir": "goated-articles-websites",
+    "title": "GOATed Articles & Websites"
+  },
+  {
+    "dir": "goated-projects",
+    "title": "GOATed Projects"
+  },
+  {
+    "dir": "goated-web-apps",
+    "title": "GOATed Web Apps"
+  },
+  {
+    "dir": "goated-youtube-channels",
+    "title": "GOATed YouTube Channels"
+  },
+  {
+    "dir": "misc",
+    "title": "Misc"
   }
 ]
