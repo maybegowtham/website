@@ -1,10 +1,12 @@
 # Bookmarks
 
-> Last synced: 2026-12-31T14:39:24.551Z
+> Last synced: 2026-12-31T19:19:42.798Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
 ## Bookmarks Bar
+
+- [Home | Laws of UX](https://lawsofux.com/)
 
 ### GOATed References
 
