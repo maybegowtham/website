@@ -32,9 +32,9 @@ Have a nice day :)
 				const repos = await response.json();
 				document.querySelector("#projects").innerHTML =
 					repos.map(repo => `
-							<p>
-							<a href="https://github.com/${repo.author}/${repo.name}"> ${repo.name}</a>, ${repo.description}
-						</p>
+							<li>
+							<a href="https://github.com/${repo.author}/${repo.name}"> ${repo.name}</a>: ${repo.description}
+						</li>
 					`).join("");
 			}
 			showProjects();
@@ -81,7 +81,7 @@ Have a nice day :)
 		<img src="oogway.jpg" width="128" alt="Master Oogway">
 		<blockquote>
 			"there are no accidents"<br>
-			— Master Oogway
+			- Master Oogway
 		</blockquote>
 	</div>
 	<h2>Projects</h2>
