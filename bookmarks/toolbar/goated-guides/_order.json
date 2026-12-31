@@ -1,0 +1,22 @@
+[
+  {
+    "dir": "computing",
+    "title": "Computing"
+  },
+  {
+    "dir": "programming-languages",
+    "title": "Programming Languages"
+  },
+  {
+    "dir": "math",
+    "title": "Math"
+  },
+  {
+    "dir": "linux",
+    "title": "Linux"
+  },
+  {
+    "dir": "misc",
+    "title": "Misc"
+  }
+]
