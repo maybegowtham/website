@@ -12,23 +12,31 @@ Have a nice day :)
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="style.css" />
 		<style>
+			* {
+			    box-sizing: border-box;
+			}
+
 			body {
-				width: 80ch;
-				margin: auto;
-				padding: 0 1rem;
-				font-family: "Times New Roman", Times, serif;
+			    width: min(80ch, 100%);
+			    margin: auto;
+			    padding: 0 1rem;
+			    font-family: "Times New Roman", Times, serif;
 			}
+
 			p {
-				text-align: justify;
+			    text-align: justify;
 			}
+
 			pre {
 			    font-family: monospace;
-			    font-size: 10px;
+			    font-size: clamp(4px, 1.25vw, 10px);
 			    font-variant-ligatures: none;
 			    line-height: 1;
 			    font-weight: normal;
 			    font-synthesis: none;
 			    white-space: pre;
+			    overflow-x: auto;
+			    max-width: 100%;
 			}
 		</style>
 		<script>
