@@ -10,36 +10,7 @@ Have a nice day :)
 		<meta charset="utf-8"/>
 		<title>Maybe Gowtham</title>
 		<meta name="viewport" content="width=device-width, initial-scale=2" />
-		<style>
-			body {
-				width: 80ch;
-				margin: auto;
-			}
-			p {
-				text-align: justify;
-			}
-			pre {
-				font-size: 0.6rem;
-			}
-			@media (prefers-color-scheme: dark) {
-				body {
-					background-color: #121212;
-					color: #e0e0e0;
-				}
-
-				a {
-					color: #8ab4f8;
-				}
-
-				a:visited {
-					color: #c58af9;
-				}
-
-				a:hover {
-					color: #ffffff;
-				}
-			}
-		</style>
+		<link rel="stylesheet" href="style.css" />
 		<script>
 			async function showProjects() {
 				const response = await fetch("https://pinned.berrysauce.dev/get/maybegowtham");
@@ -53,6 +24,12 @@ Have a nice day :)
 					`).join("");
 			}
 			showProjects();
+		</script>
+		<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PH9TH7MX"></script>
+		<script>
+		  window.dataLayer = window.dataLayer || [];
+		  function gtag(){dataLayer.push(arguments);}
+		  gtag('js', new Date());
 		</script>
 	</head>
 	<body>

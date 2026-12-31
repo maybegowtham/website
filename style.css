@@ -1,0 +1,31 @@
+body {
+	width: 80ch;
+	margin: auto;
+}
+
+p {
+	text-align: justify;
+}
+
+pre {
+	font-size: 0.6rem;
+}
+
+@media (prefers-color-scheme: dark) {
+	body {
+		background-color: #121212;
+		color: #e0e0e0;
+	}
+
+	a {
+		color: #8ab4f8;
+	}
+
+	a:visited {
+		color: #c58af9;
+	}
+
+	a:hover {
+		color: #ffffff;
+	}
+}
