@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bookmarks</title>
+  <style>
+    body a {
+      text-transform: lowercase;
+    }
+
+    ul.links {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 4px 16px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    ul.links li {
+      min-width: 0;
+    }
+
+    ul.links a {
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+    <center>
+  <h1>Gowtham's Bookmarks</h1> <a href="bookmarks/bookmarks.html" download>[download]</a>
+    </center>
+  <main id="bookmarks">Loading...</main>
+
+  <script>
+    const output = document.querySelector('#bookmarks');
+
+    function parseBookmarks(dl) {
+      const items = [];
+      const children = [...dl.children];
+
+      for (let i = 0; i < children.length; i++) {
+        const el = children[i];
+        if (el.tagName !== 'DT') continue;
+
+        const heading = el.querySelector(':scope > h3');
+        const link = el.querySelector(':scope > a');
+
+        if (heading) {
+          // Browsers parse the folder's nested <DL> inside the <DT>;
+          // also handle exports where it is the next sibling of the <DT>.
+          let nested = el.querySelector(':scope > dl');
+          if (!nested) {
+            const next = children[i + 1];
+            if (next && next.tagName === 'DL') {
+              nested = next;
+              i++;
+            }
+          }
+
+          items.push({
+            type: 'folder',
+            title: heading.textContent.trim(),
+            items: nested ? parseBookmarks(nested) : []
+          });
+        } else if (link) {
+          items.push({
+            type: 'link',
+            title: link.textContent.trim(),
+            href: link.getAttribute('href') || '#'
+          });
+        }
+      }
+
+      return items;
+    }
+
+    const ROOT_WRAPPERS = new Set([
+      'Bookmarks Bar',
+      'Bookmarks Toolbar',
+      'Bookmarks Menu',
+      'Other Bookmarks',
+      'Mobile Bookmarks',
+      'Favorites'
+    ]);
+
+    function renderItems(items, parent, level, isRoot = false) {
+      let links = [];
+
+      function flushLinks() {
+        if (links.length === 0) return;
+
+        const grid = document.createElement('ul');
+        grid.className = 'links';
+
+        for (const link of links) {
+          const li = document.createElement('li');
+          const a = document.createElement('a');
+          a.href = link.href;
+          a.textContent = link.title;
+          a.title = link.title;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          li.append(a);
+          grid.append(li);
+        }
+
+        parent.append(grid);
+        links = [];
+      }
+
+      for (const item of items) {
+        if (item.type === 'link') {
+          links.push(item);
+          continue;
+        }
+
+        flushLinks();
+
+        if (item.items.length === 0) continue;
+
+        // Skip browser root wrapper folders like "Bookmarks Bar" so their
+        // children start at h1, but always keep real content folders visible.
+        if (isRoot && ROOT_WRAPPERS.has(item.title)) {
+          renderItems(item.items, parent, level, false);
+        } else {
+          renderFolder(item, parent, level);
+        }
+      }
+
+      flushLinks();
+    }
+
+    function renderFolder(folder, parent, level) {
+      const section = document.createElement('section');
+      const title = document.createElement(`h${Math.min(level + 1, 6)}`);
+      title.textContent = folder.title;
+      section.append(title);
+
+      renderItems(folder.items, section, level + 1, false);
+      parent.append(section);
+    }
+
+    async function loadBookmarks() {
+      try {
+        const response = await fetch('./bookmarks/bookmarks.html', { cache: 'no-store' });
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status} ${response.statusText}`);
+        }
+
+        const html = await response.text();
+        const doc = new DOMParser().parseFromString(html, 'text/html');
+        const root = doc.querySelector('dl');
+        if (!root) throw new Error('No bookmark list found in bookmarks/bookmarks.html');
+
+        output.replaceChildren();
+        renderItems(parseBookmarks(root), output, 0, true);
+      } catch (error) {
+        output.replaceChildren();
+        const message = document.createElement('p');
+        message.className = 'error';
+        message.textContent =
+          `Could not load bookmarks/bookmarks.html (${error.message}). ` +
+          'If you opened this file directly, serve the folder over HTTP instead.';
+        output.append(message);
+        console.error(error);
+      }
+    }
+
+    loadBookmarks();
+  </script>
+</body>
+</html>

@@ -1,0 +1,449 @@
+
+Log in
+Sign up for free
+use piodide and make a little visualization html page for bubble sort
+
+Here’s a small interactive Bubble Sort Visualizer using Pyodide (Python in the browser). It uses Python to perform the sorting algorithm and HTML, CSS, and JavaScript to display the animation.
+
+Features:
+
+Animated bubble sorting.
+
+Compare and swap highlighting.
+
+Play, pause, and reset controls.
+
+Adjustable animation speed.
+
+Random array generation.
+
+Python execution through Pyodide.
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bubble Sort Visualizer</title>
+
+<script src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js"></script>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    background: #1d293b;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+h1 {
+    color: #60a5fa;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #9ca3af;
+    margin-bottom: 30px;
+}
+
+#bars {
+    height: 280px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 6px;
+    padding: 15px;
+    border-bottom: 2px solid #64748b;
+}
+
+.bar {
+    flex: 1;
+    max-width: 55px;
+    background: #3b82f6;
+    border-radius: 6px 6px 0 0;
+    position: relative;
+    transition: height 0.2s, background 0.2s;
+}
+
+.bar span {
+    position: absolute;
+    top: -23px;
+    left: 0;
+    right: 0;
+    font-size: 13px;
+    color: white;
+}
+
+.compare {
+    background: #facc15;
+}
+
+.swap {
+    background: #ef4444;
+}
+
+.sorted {
+    background: #22c55e;
+}
+
+.controls {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+button {
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    background: #3b82f6;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+input {
+    accent-color: #3b82f6;
+}
+
+.info {
+    margin-top: 20px;
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+#status {
+    color: #60a5fa;
+    font-weight: bold;
+}
+
+.legend {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+.dot {
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+    border-radius: 3px;
+    margin-right: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Bubble Sort Visualizer</h1>
+    <p class="subtitle">Watch Python sort numbers step by step!</p>
+
+    <div id="bars"></div>
+
+    <div class="legend">
+        <span><i class="dot" style="background:#3b82f6"></i>Unsorted</span>
+        <span><i class="dot" style="background:#facc15"></i>Comparing</span>
+        <span><i class="dot" style="background:#ef4444"></i>Swapping</span>
+        <span><i class="dot" style="background:#22c55e"></i>Sorted</span>
+    </div>
+
+    <div class="controls">
+        <button id="start" onclick="startSort()">▶ Play</button>
+        <button id="pause" onclick="pauseSort()">⏸ Pause</button>
+        <button id="reset" onclick="resetSort()">↻ Reset</button>
+        <button id="random" onclick="randomArray()">🎲 Random</button>
+    </div>
+
+    <div class="info">
+        <p>Comparisons: <span id="comparisons">0</span></p>
+        <p>Swaps: <span id="swaps">0</span></p>
+        <p id="status">Loading Python...</p>
+
+        <label>
+            Speed:
+            <input type="range" id="speed"
+                min="100" max="1000" value="500" step="100">
+        </label>
+    </div>
+
+</div>
+
+<script>
+let pyodide;
+let numbers = [45, 20, 75, 10, 60, 35, 90, 15];
+let steps = [];
+let currentStep = 0;
+let playing = false;
+let timer = null;
+let comparisons = 0;
+let swaps = 0;
+
+// Initialize Pyodide
+async function initialize() {
+    pyodide = await loadPyodide();
+
+    // Python Bubble Sort implementation
+    pyodide.runPython(`
+import json
+
+def bubble_sort(arr):
+    a = arr.copy()
+    steps = []
+    n = len(a)
+
+    for i in range(n):
+        for j in range(n - i - 1):
+
+            steps.append({
+                "array": a.copy(),
+                "compare": [j, j + 1],
+                "swap": False,
+                "sorted": list(range(n-i, n))
+            })
+
+            if a[j] > a[j + 1]:
+                a[j], a[j + 1] = a[j + 1], a[j]
+
+                steps.append({
+                    "array": a.copy(),
+                    "compare": [j, j + 1],
+                    "swap": True,
+                    "sorted": list(range(n-i, n))
+                })
+
+    steps.append({
+        "array": a.copy(),
+        "compare": [],
+        "swap": False,
+        "sorted": list(range(n))
+    })
+
+    return json.dumps(steps)
+    `);
+
+    document.getElementById("status").textContent =
+        "Python Ready! Press Play.";
+
+    render();
+}
+
+// Generate sorting steps using Python
+function generateSteps() {
+    const result = pyodide.runPython(
+        `bubble_sort(${JSON.stringify(numbers)})`
+    );
+
+    steps = JSON.parse(result);
+    currentStep = 0;
+    comparisons = 0;
+    swaps = 0;
+
+    updateStats();
+    render();
+}
+
+// Draw bars
+function render() {
+    const container = document.getElementById("bars");
+    container.innerHTML = "";
+
+    let step = steps[currentStep];
+
+    let arr = step ? step.array : numbers;
+    let compared = step ? step.compare : [];
+    let sorted = step ? step.sorted : [];
+
+    arr.forEach((value, index) => {
+        let bar = document.createElement("div");
+        bar.className = "bar";
+
+        bar.style.height = (value * 2.5) + "px";
+
+        if (sorted.includes(index)) {
+            bar.classList.add("sorted");
+        }
+
+        if (compared.includes(index)) {
+            bar.classList.add(
+                step.swap ? "swap" : "compare"
+            );
+        }
+
+        let label = document.createElement("span");
+        label.textContent = value;
+
+        bar.appendChild(label);
+        container.appendChild(bar);
+    });
+}
+
+function nextStep() {
+    if (currentStep >= steps.length) {
+        pauseSort();
+        document.getElementById("status").textContent =
+            "✓ Sorting Completed!";
+        return;
+    }
+
+    let step = steps[currentStep];
+
+    if (step.compare.length > 0) {
+        comparisons++;
+
+        if (step.swap) {
+            swaps++;
+        }
+    }
+
+    render();
+    updateStats();
+
+    currentStep++;
+
+    if (currentStep >= steps.length) {
+        setTimeout(() => {
+            pauseSort();
+            currentStep = steps.length - 1;
+            render();
+
+            document.getElementById("status").textContent =
+                "✓ Array Sorted Successfully!";
+        }, 300);
+    }
+}
+
+function startSort() {
+    if (playing || !pyodide) return;
+
+    if (currentStep >= steps.length) {
+        generateSteps();
+    }
+
+    playing = true;
+    document.getElementById("status").textContent =
+        "Sorting in progress...";
+
+    timer = setInterval(
+        nextStep,
+        1100 - Number(document.getElementById("speed").value)
+    );
+}
+
+function pauseSort() {
+    playing = false;
+    clearInterval(timer);
+}
+
+function resetSort() {
+    pauseSort();
+    generateSteps();
+
+    document.getElementById("status").textContent =
+        "Ready to sort!";
+}
+
+function randomArray() {
+    pauseSort();
+
+    numbers = Array.from(
+        {length: 8},
+        () => Math.floor(Math.random() * 90) + 10
+    );
+
+    resetSort();
+}
+
+function updateStats() {
+    document.getElementById("comparisons").textContent =
+        comparisons;
+
+    document.getElementById("swaps").textContent =
+        swaps;
+}
+
+initialize();
+</script>
+
+</body>
+</html>
+Copied
+How it works
+Pyodide loads Python directly inside the browser.
+
+Python's bubble_sort() function generates a sequence of comparison and swap steps.
+
+JavaScript reads those steps and updates the bars.
+
+CSS animations visually distinguish comparisons, swaps, and sorted elements.
+
+Bubble Sort complexity:
+
+Case
+
+Time complexity
+
+Best case (optimized version)
+
+O(n)
+
+Average case
+
+O(n²)
+
+Worst case
+
+O(n²)
+
+Space complexity
+
+O(1) for the sorting algorithm
+
+Note: This demonstration uses the basic, non-optimized Bubble Sort, so its best-case complexity is also O(n²).
+
+Save the code as bubble-sort.html and open it in a browser with an internet connection (Pyodide loads from a CDN).
+
+
+ChatGPT is AI and can make mistakes.
+
+
+
+
+
+Chat with ChatGPT
+Ask ChatGPT
+
