@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:37:20.674Z
+> Last synced: 2027-01-01T14:37:34.189Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -34,11 +34,6 @@
 - [cs.utexas.edu/~EWD](https://www.cs.utexas.edu/~EWD/)
 - [cat-v.org](https://cat-v.org/)
 - [The Lambda Papers](https://en.wikisource.org/wiki/Lambda_Papers)
-- [Why Functional Programming Matters](https://www.cs.kent.ac.uk/people/staff/dat/miranda/whyfp90.pdf)
-- [The Next 700 Programming Languages](https://www.cs.cmu.edu/~crary/819-f09/Landin66.pdf)
-- [Can Programming Be Liberated from the von Neumann Style?](https://cse.sc.edu/~mgv/csce330f12/Backus78.pdf)
-- [NASA Power of 10 - Rules for Developing Safety Critical Code](https://spinroot.com/gerard/pdf/P10.pdf)
-- [Equal Rights for Functional Objects or, The More Things Change, The More They Are the Same](https://dl.acm.org/doi/epdf/10.1145/165593.165596)
 - [swtch.com](https://swtch.com/)
 - [jetbundle.github.io/computation](https://jetbundle.github.io/computation)
 - [norvig.com](https://www.norvig.com/)
@@ -91,6 +86,11 @@
 
 - [grugbrain.dev](https://grugbrain.dev/)
 - [motherfuckingwebsite.com](http://motherfuckingwebsite.com/)
+- [Why Functional Programming Matters](https://www.cs.kent.ac.uk/people/staff/dat/miranda/whyfp90.pdf)
+- [The Next 700 Programming Languages](https://www.cs.cmu.edu/~crary/819-f09/Landin66.pdf)
+- [Can Programming Be Liberated from the von Neumann Style?](https://cse.sc.edu/~mgv/csce330f12/Backus78.pdf)
+- [NASA Power of 10 - Rules for Developing Safety Critical Code](https://spinroot.com/gerard/pdf/P10.pdf)
+- [Equal Rights for Functional Objects or, The More Things Change, The More They Are the Same](https://dl.acm.org/doi/epdf/10.1145/165593.165596)
 ### Projects
 
 - [beyondloom.com](https://beyondloom.com/)
