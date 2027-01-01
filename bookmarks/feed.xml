@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:09:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:10:15 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -368,6 +368,16 @@
     <item>
       <title>Build Your Own X</title>
       <link>https://github.com/codecrafters-io/build-your-own-x#build-your-own-git</link>
+      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+    </item>
+    <item>
+      <title>cses.fi</title>
+      <link>https://cses.fi/</link>
+      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+    </item>
+    <item>
+      <title>usaco.guide</title>
+      <link>https://usaco.guide/</link>
       <category>Bookmarks Bar / GOATed Guides / Computing</category>
     </item>
     <item>
@@ -1193,16 +1203,6 @@
     <item>
       <title>flexboxfroggy.com</title>
       <link>https://flexboxfroggy.com/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>cses.fi</title>
-      <link>https://cses.fi/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>usaco.guide</title>
-      <link>https://usaco.guide/</link>
       <category>Bookmarks Bar / GOATed Web Apps</category>
     </item>
     <item>
