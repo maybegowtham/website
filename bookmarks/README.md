@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:09:28.888Z
+> Last synced: 2027-01-01T14:11:09.755Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -27,6 +27,7 @@
 - [tamil music notes](https://newtfmpage.com/notes/)
 - [learnxinyminutes.com](https://learnxinyminutes.com/)
 - [Rosetta Code](https://rosettacode.org/wiki/Category:Programming_Tasks)
+- [https://standards.scheme.org/official/r5rs.pdf](https://standards.scheme.org/official/r5rs.pdf)
 ### GOATed Guides
 
 #### Computing
