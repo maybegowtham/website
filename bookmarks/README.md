@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:48:37.450Z
+> Last synced: 2027-01-01T13:50:50.189Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -244,6 +244,7 @@
 - [floodgap.com](https://www.floodgap.com/)
 - [xkcd.com](https://xkcd.com/)
 - [https://gfredericks.com/](https://gfredericks.com/)
+- [regexlicensing.org](https://regexlicensing.org/)
 ### GOATed YouTube Channels
 
 - [hayyoth-org](https://www.youtube.com/@hayyoth-org)
@@ -394,7 +395,6 @@
 - [Ian Stewart (Goodreads)](https://www.goodreads.com/author/list/10336.Ian_Stewart)
 - [Theoni Pappas (Goodreads)](https://www.goodreads.com/author/list/66661.Theoni_Pappas)
 - [schemeworkshop.org](https://www.schemeworkshop.org/)
-- [regexlicensing.org](https://regexlicensing.org/)
 - [Tao Te Ching (Terebess)](https://terebess.hu/english/tao/_index.html)
 - [fivebooks.com](https://fivebooks.com/)
 - [sigplan.org](https://www.sigplan.org/)

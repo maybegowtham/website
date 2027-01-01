@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:48:37 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:50:50 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1111,6 +1111,11 @@
       <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
     </item>
     <item>
+      <title>regexlicensing.org</title>
+      <link>https://regexlicensing.org/</link>
+      <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
+    </item>
+    <item>
       <title>hayyoth-org</title>
       <link>https://www.youtube.com/@hayyoth-org</link>
       <category>Bookmarks Bar / GOATed YouTube Channels</category>
@@ -1808,11 +1813,6 @@
     <item>
       <title>schemeworkshop.org</title>
       <link>https://www.schemeworkshop.org/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>regexlicensing.org</title>
-      <link>https://regexlicensing.org/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>
