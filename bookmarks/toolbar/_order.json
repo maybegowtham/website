@@ -12,12 +12,12 @@
     "title": "Projects"
   },
   {
-    "dir": "learning-resources",
-    "title": "Learning Resources"
-  },
-  {
     "dir": "youtube-channels",
     "title": "YouTube Channels"
+  },
+  {
+    "dir": "learning-resources",
+    "title": "Learning Resources"
   },
   {
     "dir": "interactives",
