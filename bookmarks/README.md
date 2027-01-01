@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:38:24.397Z
+> Last synced: 2027-01-01T14:39:11.678Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -73,7 +73,6 @@
 - [marc.info](https://marc.info/)
 - [the singularity is nearer | A home for poorly researched ideas that I find myself repeating a lot anyway](https://geohot.github.io/blog/)
 - [Destroy All Software — Talks](https://www.destroyallsoftware.com/talks/)
-- [What to know before debating type systems | Ovid [blogs.perl.org]](https://blogs.perl.org/users/ovid/2010/08/what-to-know-before-debating-type-systems.html)
 - [Life & Computing Science](https://alhassy.com/)
 - [floodgap.com](https://www.floodgap.com/)
 - [xkcd.com](https://xkcd.com/)
@@ -90,6 +89,7 @@
 - [Can Programming Be Liberated from the von Neumann Style?](https://cse.sc.edu/~mgv/csce330f12/Backus78.pdf)
 - [NASA Power of 10 - Rules for Developing Safety Critical Code](https://spinroot.com/gerard/pdf/P10.pdf)
 - [Equal Rights for Functional Objects or, The More Things Change, The More They Are the Same](https://dl.acm.org/doi/epdf/10.1145/165593.165596)
+- [What to know before debating type systems | Ovid [blogs.perl.org]](https://blogs.perl.org/users/ovid/2010/08/what-to-know-before-debating-type-systems.html)
 ### Projects
 
 - [beyondloom.com](https://beyondloom.com/)

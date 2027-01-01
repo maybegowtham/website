@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:38:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:39:11 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -321,11 +321,6 @@
       <category>Bookmarks Bar / People &amp; Websites</category>
     </item>
     <item>
-      <title>What to know before debating type systems | Ovid [blogs.perl.org]</title>
-      <link>https://blogs.perl.org/users/ovid/2010/08/what-to-know-before-debating-type-systems.html</link>
-      <category>Bookmarks Bar / People &amp; Websites</category>
-    </item>
-    <item>
       <title>Life &amp; Computing Science</title>
       <link>https://alhassy.com/</link>
       <category>Bookmarks Bar / People &amp; Websites</category>
@@ -393,6 +388,11 @@
     <item>
       <title>Equal Rights for Functional Objects or, The More Things Change, The More They Are the Same</title>
       <link>https://dl.acm.org/doi/epdf/10.1145/165593.165596</link>
+      <category>Bookmarks Bar / Articles</category>
+    </item>
+    <item>
+      <title>What to know before debating type systems | Ovid [blogs.perl.org]</title>
+      <link>https://blogs.perl.org/users/ovid/2010/08/what-to-know-before-debating-type-systems.html</link>
       <category>Bookmarks Bar / Articles</category>
     </item>
     <item>
