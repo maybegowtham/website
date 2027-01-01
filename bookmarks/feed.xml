@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:10:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:10:28 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -378,6 +378,11 @@
     <item>
       <title>usaco.guide</title>
       <link>https://usaco.guide/</link>
+      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+    </item>
+    <item>
+      <title>adventofcode.com</title>
+      <link>https://adventofcode.com/</link>
       <category>Bookmarks Bar / GOATed Guides / Computing</category>
     </item>
     <item>
@@ -1143,11 +1148,6 @@
     <item>
       <title>myinstants.com</title>
       <link>https://www.myinstants.com/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>adventofcode.com</title>
-      <link>https://adventofcode.com/</link>
       <category>Bookmarks Bar / GOATed Web Apps</category>
     </item>
     <item>

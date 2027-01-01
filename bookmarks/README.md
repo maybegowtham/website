@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:10:15.079Z
+> Last synced: 2027-01-01T13:10:28.181Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -87,6 +87,7 @@
 - [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x#build-your-own-git)
 - [cses.fi](https://cses.fi/)
 - [usaco.guide](https://usaco.guide/)
+- [adventofcode.com](https://adventofcode.com/)
 
 ##### Programming Languages
 
@@ -253,7 +254,6 @@
 - [app.diagrams.net](https://app.diagrams.net/)
 - [imgflip.com](https://imgflip.com/)
 - [myinstants.com](https://www.myinstants.com/)
-- [adventofcode.com](https://adventofcode.com/)
 - [projecteuler.net](https://projecteuler.net/)
 - [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
 - [godbolt.org](https://godbolt.org/)
