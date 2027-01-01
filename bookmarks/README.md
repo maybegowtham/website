@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2026-12-31T19:19:55.485Z
+> Last synced: 2027-01-01T12:23:06.997Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -32,7 +32,7 @@
 #### Computing
 
 - [Teach Yourself Computer Science](http://teachyourselfcs.com/)
-- [Oinam — Self-Learning Modern CS Curriculum](https://oinam.github.io/CS-curriculum/#org38605b5)
+- [Self-Learning CS Curriculum](https://oinam.github.io/CS-curriculum/#org38605b5)
 - [OSSU Computer Science — Extras/Readings](https://github.com/ossu/computer-science/blob/master/extras/readings.md)
 - [CS 61A — Programming (Teach Yourself CS)](https://www.youtube.com/playlist?list=PL-4wJVBe4rQVeITP7acgaX86ukMKtOS3C)
 - [Stanford CS106A](https://www.youtube.com/playlist?list=PLdSF_YgPvyiOAJZCcIz3tpHgXE7_G-GF4)
