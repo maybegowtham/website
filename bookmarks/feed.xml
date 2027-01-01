@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:14:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:15:07 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -529,6 +529,11 @@
       <title>projecteuler.net</title>
       <link>https://projecteuler.net/</link>
       <category>Bookmarks Bar / GOATed Guides / Computing / Challenges</category>
+    </item>
+    <item>
+      <title>Algorithm Visualizations</title>
+      <link>https://www.cs.usfca.edu/~galles/visualization/Algorithms.html</link>
+      <category>Bookmarks Bar / GOATed Guides / Computing / Visualizations</category>
     </item>
     <item>
       <title>Evan Chen — The Napkin Project</title>
@@ -1139,11 +1144,6 @@
       <title>CMU Speech</title>
       <link>http://www.speech.cs.cmu.edu/</link>
       <category>Bookmarks Bar / GOATed Projects</category>
-    </item>
-    <item>
-      <title>Algorithm Visualizations</title>
-      <link>https://www.cs.usfca.edu/~galles/visualization/Algorithms.html</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
     </item>
     <item>
       <title>godbolt.org</title>
