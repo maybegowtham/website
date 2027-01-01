@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:21:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:23:23 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1076,6 +1076,11 @@
       <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
     </item>
     <item>
+      <title>floodgap.com</title>
+      <link>https://www.floodgap.com/</link>
+      <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
+    </item>
+    <item>
       <title>beyondloom.com</title>
       <link>https://beyondloom.com/</link>
       <category>Bookmarks Bar / GOATed Projects</category>
@@ -1758,11 +1763,6 @@
     <item>
       <title>Tao Te Ching (Terebess)</title>
       <link>https://terebess.hu/english/tao/_index.html</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>floodgap.com</title>
-      <link>https://www.floodgap.com/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>

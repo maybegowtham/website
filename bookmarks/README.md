@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:21:45.464Z
+> Last synced: 2027-01-01T13:23:23.362Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -237,6 +237,7 @@
 - [Destroy All Software — Talks](https://www.destroyallsoftware.com/talks/)
 - [What to know before debating type systems | Ovid [blogs.perl.org]](https://blogs.perl.org/users/ovid/2010/08/what-to-know-before-debating-type-systems.html)
 - [Life & Computing Science](https://alhassy.com/)
+- [floodgap.com](https://www.floodgap.com/)
 ### GOATed Projects
 
 - [beyondloom.com](https://beyondloom.com/)
@@ -384,7 +385,6 @@
 - [schemeworkshop.org](https://www.schemeworkshop.org/)
 - [regexlicensing.org](https://regexlicensing.org/)
 - [Tao Te Ching (Terebess)](https://terebess.hu/english/tao/_index.html)
-- [floodgap.com](https://www.floodgap.com/)
 - [owickstrom.github.io/the-monospace-web](https://owickstrom.github.io/the-monospace-web/)
 - [fivebooks.com](https://fivebooks.com/)
 - [xkcd.com](https://xkcd.com/)
