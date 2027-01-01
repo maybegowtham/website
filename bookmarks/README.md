@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:18:22.504Z
+> Last synced: 2027-01-01T13:18:57.111Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -122,10 +122,6 @@
 - [usaco.guide](https://usaco.guide/)
 - [adventofcode.com](https://adventofcode.com/)
 - [projecteuler.net](https://projecteuler.net/)
-##### Visualizations
-
-- [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
-- [redblobgames.com](https://www.redblobgames.com/)
 #### Math
 
 - [Evan Chen — The Napkin Project](https://web.evanchen.cc/napkin.html)
@@ -186,6 +182,10 @@
 - [OSDev Wiki](https://wiki.osdev.org/Expanded_Main_Page)
 - [learngitbranching.js.org](https://learngitbranching.js.org/)
 - [OverTheWire: Bandit](https://overthewire.org/wargames/bandit/)
+#### Interactives
+
+- [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
+- [redblobgames.com](https://www.redblobgames.com/)
 ### GOATed Articles & Websites
 
 - [grugbrain.dev](https://grugbrain.dev/)
