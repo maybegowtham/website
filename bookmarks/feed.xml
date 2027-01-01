@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:07:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:07:45 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1126,6 +1126,11 @@
       <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
     </item>
     <item>
+      <title>planet.scheme.org</title>
+      <link>https://planet.scheme.org/</link>
+      <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
+    </item>
+    <item>
       <title>hayyoth-org</title>
       <link>https://www.youtube.com/@hayyoth-org</link>
       <category>Bookmarks Bar / GOATed YouTube Channels</category>
@@ -1798,11 +1803,6 @@
     <item>
       <title>ycombinator.com</title>
       <link>https://ycombinator.com/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>planet.scheme.org</title>
-      <link>https://planet.scheme.org/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>
