@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:26:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:27:26 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1186,6 +1186,11 @@
       <category>Bookmarks Bar / GOATed Interactives</category>
     </item>
     <item>
+      <title>simulationcorner.net</title>
+      <link>https://simulationcorner.net/</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
       <title>terminal.sexy</title>
       <link>https://terminal.sexy/</link>
       <category>Bookmarks Bar / GOATed Web Apps</category>
@@ -1803,11 +1808,6 @@
     <item>
       <title>ioccc.org</title>
       <link>https://www.ioccc.org/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>simulationcorner.net</title>
-      <link>https://simulationcorner.net/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>
