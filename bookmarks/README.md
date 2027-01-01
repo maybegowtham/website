@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:39:11.678Z
+> Last synced: 2027-01-01T14:40:41.182Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -69,7 +69,6 @@
 - [wiki.c2.com](http://wiki.c2.com/)
 - [Falsehoods](https://github.com/kdeldycke/awesome-falsehood)
 - [Math Biographies](https://mathshistory.st-andrews.ac.uk/)
-- [wtfjs.com](https://wtfjs.com/)
 - [marc.info](https://marc.info/)
 - [the singularity is nearer | A home for poorly researched ideas that I find myself repeating a lot anyway](https://geohot.github.io/blog/)
 - [Destroy All Software — Talks](https://www.destroyallsoftware.com/talks/)
