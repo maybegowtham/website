@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:12:23.171Z
+> Last synced: 2027-01-01T14:12:41.816Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -391,7 +391,7 @@
 - [https://kidpix.app/](https://kidpix.app/)
 - [https://wigglypaint.com/](https://wigglypaint.com/)
 - [https://asciiflow.com/](https://asciiflow.com/)
-### Misc
+### Miscellaneous
 
 - [Ian Stewart (Goodreads)](https://www.goodreads.com/author/list/10336.Ian_Stewart)
 - [Theoni Pappas (Goodreads)](https://www.goodreads.com/author/list/66661.Theoni_Pappas)
