@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:43:47.241Z
+> Last synced: 2027-01-01T13:44:03.217Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -386,6 +386,7 @@
 - [code.world](https://code.world/)
 - [https://www.tldraw.com/](https://www.tldraw.com/)
 - [https://kidpix.app/](https://kidpix.app/)
+- [https://wigglypaint.com/](https://wigglypaint.com/)
 ### Misc
 
 - [ycombinator.com](https://ycombinator.com/)

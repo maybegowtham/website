@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:43:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:44:03 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1778,6 +1778,11 @@
     <item>
       <title>https://kidpix.app/</title>
       <link>https://kidpix.app/</link>
+      <category>Bookmarks Bar / GOATed Web Tools</category>
+    </item>
+    <item>
+      <title>https://wigglypaint.com/</title>
+      <link>https://wigglypaint.com/</link>
       <category>Bookmarks Bar / GOATed Web Tools</category>
     </item>
     <item>
