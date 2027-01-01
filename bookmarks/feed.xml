@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:38:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:39:14 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1111,166 +1111,6 @@
       <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
     </item>
     <item>
-      <title>beyondloom.com</title>
-      <link>https://beyondloom.com/</link>
-      <category>Bookmarks Bar / GOATed Projects</category>
-    </item>
-    <item>
-      <title>bigsky.software</title>
-      <link>https://bigsky.software/</link>
-      <category>Bookmarks Bar / GOATed Projects</category>
-    </item>
-    <item>
-      <title>BQN</title>
-      <link>https://mlochbaum.github.io/BQN/</link>
-      <category>Bookmarks Bar / GOATed Projects</category>
-    </item>
-    <item>
-      <title>Suckless</title>
-      <link>https://suckless.org/philosophy/</link>
-      <category>Bookmarks Bar / GOATed Projects</category>
-    </item>
-    <item>
-      <title>kakoune.org</title>
-      <link>https://kakoune.org/</link>
-      <category>Bookmarks Bar / GOATed Projects</category>
-    </item>
-    <item>
-      <title>busybox.net</title>
-      <link>https://www.busybox.net/</link>
-      <category>Bookmarks Bar / GOATed Projects</category>
-    </item>
-    <item>
-      <title>Plan 9</title>
-      <link>https://9p.io/plan9/</link>
-      <category>Bookmarks Bar / GOATed Projects</category>
-    </item>
-    <item>
-      <title>Plan 9 Foundation</title>
-      <link>https://p9f.org/</link>
-      <category>Bookmarks Bar / GOATed Projects</category>
-    </item>
-    <item>
-      <title>Sweet-expressions</title>
-      <link>https://readable.sourceforge.io/</link>
-      <category>Bookmarks Bar / GOATed Projects</category>
-    </item>
-    <item>
-      <title>t3x.org</title>
-      <link>https://t3x.org/</link>
-      <category>Bookmarks Bar / GOATed Projects</category>
-    </item>
-    <item>
-      <title>100r.co/site/home.html</title>
-      <link>https://100r.co/site/home.html</link>
-      <category>Bookmarks Bar / GOATed Projects</category>
-    </item>
-    <item>
-      <title>CMU Speech</title>
-      <link>http://www.speech.cs.cmu.edu/</link>
-      <category>Bookmarks Bar / GOATed Projects</category>
-    </item>
-    <item>
-      <title>owickstrom.github.io/the-monospace-web</title>
-      <link>https://owickstrom.github.io/the-monospace-web/</link>
-      <category>Bookmarks Bar / GOATed Projects</category>
-    </item>
-    <item>
-      <title>Algorithm Visualizations</title>
-      <link>https://www.cs.usfca.edu/~galles/visualization/Algorithms.html</link>
-      <category>Bookmarks Bar / GOATed Interactives</category>
-    </item>
-    <item>
-      <title>redblobgames.com</title>
-      <link>https://www.redblobgames.com/</link>
-      <category>Bookmarks Bar / GOATed Interactives</category>
-    </item>
-    <item>
-      <title>flexboxfroggy.com</title>
-      <link>https://flexboxfroggy.com/</link>
-      <category>Bookmarks Bar / GOATed Interactives</category>
-    </item>
-    <item>
-      <title>nandgame.com</title>
-      <link>https://nandgame.com/</link>
-      <category>Bookmarks Bar / GOATed Interactives</category>
-    </item>
-    <item>
-      <title>tixy.land</title>
-      <link>https://tixy.land/</link>
-      <category>Bookmarks Bar / GOATed Interactives</category>
-    </item>
-    <item>
-      <title>godbolt.org</title>
-      <link>https://godbolt.org/</link>
-      <category>Bookmarks Bar / GOATed Interactives</category>
-    </item>
-    <item>
-      <title>simulationcorner.net</title>
-      <link>https://simulationcorner.net/</link>
-      <category>Bookmarks Bar / GOATed Interactives</category>
-    </item>
-    <item>
-      <title>letsgetcreative.today</title>
-      <link>https://letsgetcreative.today/</link>
-      <category>Bookmarks Bar / GOATed Interactives</category>
-    </item>
-    <item>
-      <title>Mathigon Timeline</title>
-      <link>https://mathigon.org/timeline</link>
-      <category>Bookmarks Bar / GOATed Interactives</category>
-    </item>
-    <item>
-      <title>terminal.sexy</title>
-      <link>https://terminal.sexy/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>pranx.com</title>
-      <link>https://pranx.com/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>phet.colorado.edu</title>
-      <link>https://phet.colorado.edu/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>pulse.berklee.edu/scales</title>
-      <link>https://pulse.berklee.edu/scales/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>photopea.com</title>
-      <link>https://www.photopea.com/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>spritepaint.com</title>
-      <link>https://spritepaint.com/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>Kid Pix</title>
-      <link>https://archive.org/details/KID_PIX_DOS</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>delopsu.com/draw</title>
-      <link>https://www.delopsu.com/draw</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>hexed.it</title>
-      <link>https://hexed.it/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>code.world</title>
-      <link>https://code.world/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
       <title>hayyoth-org</title>
       <link>https://www.youtube.com/@hayyoth-org</link>
       <category>Bookmarks Bar / GOATed YouTube Channels</category>
@@ -1774,6 +1614,166 @@
       <title>METU OpenCourseWare — multidisciplinary channel</title>
       <link>https://www.youtube.com/@METUOpenCourseWare/playlists</link>
       <category>Bookmarks Bar / GOATed YouTube Channels</category>
+    </item>
+    <item>
+      <title>beyondloom.com</title>
+      <link>https://beyondloom.com/</link>
+      <category>Bookmarks Bar / GOATed Projects</category>
+    </item>
+    <item>
+      <title>bigsky.software</title>
+      <link>https://bigsky.software/</link>
+      <category>Bookmarks Bar / GOATed Projects</category>
+    </item>
+    <item>
+      <title>BQN</title>
+      <link>https://mlochbaum.github.io/BQN/</link>
+      <category>Bookmarks Bar / GOATed Projects</category>
+    </item>
+    <item>
+      <title>Suckless</title>
+      <link>https://suckless.org/philosophy/</link>
+      <category>Bookmarks Bar / GOATed Projects</category>
+    </item>
+    <item>
+      <title>kakoune.org</title>
+      <link>https://kakoune.org/</link>
+      <category>Bookmarks Bar / GOATed Projects</category>
+    </item>
+    <item>
+      <title>busybox.net</title>
+      <link>https://www.busybox.net/</link>
+      <category>Bookmarks Bar / GOATed Projects</category>
+    </item>
+    <item>
+      <title>Plan 9</title>
+      <link>https://9p.io/plan9/</link>
+      <category>Bookmarks Bar / GOATed Projects</category>
+    </item>
+    <item>
+      <title>Plan 9 Foundation</title>
+      <link>https://p9f.org/</link>
+      <category>Bookmarks Bar / GOATed Projects</category>
+    </item>
+    <item>
+      <title>Sweet-expressions</title>
+      <link>https://readable.sourceforge.io/</link>
+      <category>Bookmarks Bar / GOATed Projects</category>
+    </item>
+    <item>
+      <title>t3x.org</title>
+      <link>https://t3x.org/</link>
+      <category>Bookmarks Bar / GOATed Projects</category>
+    </item>
+    <item>
+      <title>100r.co/site/home.html</title>
+      <link>https://100r.co/site/home.html</link>
+      <category>Bookmarks Bar / GOATed Projects</category>
+    </item>
+    <item>
+      <title>CMU Speech</title>
+      <link>http://www.speech.cs.cmu.edu/</link>
+      <category>Bookmarks Bar / GOATed Projects</category>
+    </item>
+    <item>
+      <title>owickstrom.github.io/the-monospace-web</title>
+      <link>https://owickstrom.github.io/the-monospace-web/</link>
+      <category>Bookmarks Bar / GOATed Projects</category>
+    </item>
+    <item>
+      <title>Algorithm Visualizations</title>
+      <link>https://www.cs.usfca.edu/~galles/visualization/Algorithms.html</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
+      <title>redblobgames.com</title>
+      <link>https://www.redblobgames.com/</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
+      <title>flexboxfroggy.com</title>
+      <link>https://flexboxfroggy.com/</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
+      <title>nandgame.com</title>
+      <link>https://nandgame.com/</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
+      <title>tixy.land</title>
+      <link>https://tixy.land/</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
+      <title>godbolt.org</title>
+      <link>https://godbolt.org/</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
+      <title>simulationcorner.net</title>
+      <link>https://simulationcorner.net/</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
+      <title>letsgetcreative.today</title>
+      <link>https://letsgetcreative.today/</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
+      <title>Mathigon Timeline</title>
+      <link>https://mathigon.org/timeline</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
+      <title>terminal.sexy</title>
+      <link>https://terminal.sexy/</link>
+      <category>Bookmarks Bar / GOATed Web Apps</category>
+    </item>
+    <item>
+      <title>pranx.com</title>
+      <link>https://pranx.com/</link>
+      <category>Bookmarks Bar / GOATed Web Apps</category>
+    </item>
+    <item>
+      <title>phet.colorado.edu</title>
+      <link>https://phet.colorado.edu/</link>
+      <category>Bookmarks Bar / GOATed Web Apps</category>
+    </item>
+    <item>
+      <title>pulse.berklee.edu/scales</title>
+      <link>https://pulse.berklee.edu/scales/</link>
+      <category>Bookmarks Bar / GOATed Web Apps</category>
+    </item>
+    <item>
+      <title>photopea.com</title>
+      <link>https://www.photopea.com/</link>
+      <category>Bookmarks Bar / GOATed Web Apps</category>
+    </item>
+    <item>
+      <title>spritepaint.com</title>
+      <link>https://spritepaint.com/</link>
+      <category>Bookmarks Bar / GOATed Web Apps</category>
+    </item>
+    <item>
+      <title>Kid Pix</title>
+      <link>https://archive.org/details/KID_PIX_DOS</link>
+      <category>Bookmarks Bar / GOATed Web Apps</category>
+    </item>
+    <item>
+      <title>delopsu.com/draw</title>
+      <link>https://www.delopsu.com/draw</link>
+      <category>Bookmarks Bar / GOATed Web Apps</category>
+    </item>
+    <item>
+      <title>hexed.it</title>
+      <link>https://hexed.it/</link>
+      <category>Bookmarks Bar / GOATed Web Apps</category>
+    </item>
+    <item>
+      <title>code.world</title>
+      <link>https://code.world/</link>
+      <category>Bookmarks Bar / GOATed Web Apps</category>
     </item>
     <item>
       <title>ycombinator.com</title>

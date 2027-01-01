@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:38:03.595Z
+> Last synced: 2027-01-01T13:39:14.253Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -244,44 +244,6 @@
 - [floodgap.com](https://www.floodgap.com/)
 - [xkcd.com](https://xkcd.com/)
 - [https://gfredericks.com/](https://gfredericks.com/)
-### GOATed Projects
-
-- [beyondloom.com](https://beyondloom.com/)
-- [bigsky.software](https://bigsky.software/)
-- [BQN](https://mlochbaum.github.io/BQN/)
-- [Suckless](https://suckless.org/philosophy/)
-- [kakoune.org](https://kakoune.org/)
-- [busybox.net](https://www.busybox.net/)
-- [Plan 9](https://9p.io/plan9/)
-- [Plan 9 Foundation](https://p9f.org/)
-- [Sweet-expressions](https://readable.sourceforge.io/)
-- [t3x.org](https://t3x.org/)
-- [100r.co/site/home.html](https://100r.co/site/home.html)
-- [CMU Speech](http://www.speech.cs.cmu.edu/)
-- [owickstrom.github.io/the-monospace-web](https://owickstrom.github.io/the-monospace-web/)
-### GOATed Interactives
-
-- [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
-- [redblobgames.com](https://www.redblobgames.com/)
-- [flexboxfroggy.com](https://flexboxfroggy.com/)
-- [nandgame.com](https://nandgame.com/)
-- [tixy.land](https://tixy.land/)
-- [godbolt.org](https://godbolt.org/)
-- [simulationcorner.net](https://simulationcorner.net/)
-- [letsgetcreative.today](https://letsgetcreative.today/)
-- [Mathigon Timeline](https://mathigon.org/timeline)
-### GOATed Web Apps
-
-- [terminal.sexy](https://terminal.sexy/)
-- [pranx.com](https://pranx.com/)
-- [phet.colorado.edu](https://phet.colorado.edu/)
-- [pulse.berklee.edu/scales](https://pulse.berklee.edu/scales/)
-- [photopea.com](https://www.photopea.com/)
-- [spritepaint.com](https://spritepaint.com/)
-- [Kid Pix](https://archive.org/details/KID_PIX_DOS)
-- [delopsu.com/draw](https://www.delopsu.com/draw)
-- [hexed.it](https://hexed.it/)
-- [code.world](https://code.world/)
 ### GOATed YouTube Channels
 
 - [hayyoth-org](https://www.youtube.com/@hayyoth-org)
@@ -385,6 +347,44 @@
 - [Math at Andrews University — channel](https://www.youtube.com/@MathatAndrews/playlists)
 - [CrashCourse — multidisciplinary channel](https://www.youtube.com/@crashcourse/playlists)
 - [METU OpenCourseWare — multidisciplinary channel](https://www.youtube.com/@METUOpenCourseWare/playlists)
+### GOATed Projects
+
+- [beyondloom.com](https://beyondloom.com/)
+- [bigsky.software](https://bigsky.software/)
+- [BQN](https://mlochbaum.github.io/BQN/)
+- [Suckless](https://suckless.org/philosophy/)
+- [kakoune.org](https://kakoune.org/)
+- [busybox.net](https://www.busybox.net/)
+- [Plan 9](https://9p.io/plan9/)
+- [Plan 9 Foundation](https://p9f.org/)
+- [Sweet-expressions](https://readable.sourceforge.io/)
+- [t3x.org](https://t3x.org/)
+- [100r.co/site/home.html](https://100r.co/site/home.html)
+- [CMU Speech](http://www.speech.cs.cmu.edu/)
+- [owickstrom.github.io/the-monospace-web](https://owickstrom.github.io/the-monospace-web/)
+### GOATed Interactives
+
+- [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
+- [redblobgames.com](https://www.redblobgames.com/)
+- [flexboxfroggy.com](https://flexboxfroggy.com/)
+- [nandgame.com](https://nandgame.com/)
+- [tixy.land](https://tixy.land/)
+- [godbolt.org](https://godbolt.org/)
+- [simulationcorner.net](https://simulationcorner.net/)
+- [letsgetcreative.today](https://letsgetcreative.today/)
+- [Mathigon Timeline](https://mathigon.org/timeline)
+### GOATed Web Apps
+
+- [terminal.sexy](https://terminal.sexy/)
+- [pranx.com](https://pranx.com/)
+- [phet.colorado.edu](https://phet.colorado.edu/)
+- [pulse.berklee.edu/scales](https://pulse.berklee.edu/scales/)
+- [photopea.com](https://www.photopea.com/)
+- [spritepaint.com](https://spritepaint.com/)
+- [Kid Pix](https://archive.org/details/KID_PIX_DOS)
+- [delopsu.com/draw](https://www.delopsu.com/draw)
+- [hexed.it](https://hexed.it/)
+- [code.world](https://code.world/)
 ### Misc
 
 - [ycombinator.com](https://ycombinator.com/)
