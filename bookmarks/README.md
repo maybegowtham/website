@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:53:43.636Z
+> Last synced: 2027-01-01T12:54:03.811Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -114,7 +114,7 @@
 - [William Byrd — Prolog/logic programming channel](https://www.youtube.com/@WilliamEByrd/playlists)
 - [Starting Forth](https://www.forth.com/starting-forth/0-starting-forth/)
 - [Thinking Forth](https://www.forth.com/wp-content/uploads/2018/11/thinking-forth-color.pdf)
-- [The Garbage Collection Handbook](https://gchandbook.org/contents.html)
+- [Garbage Collection Handbook](https://gchandbook.org/contents.html)
 - [SICP](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book-Z-H-4.html#%_toc_start)
 #### Math
 

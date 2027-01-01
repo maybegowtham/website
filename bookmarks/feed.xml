@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:53:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:54:03 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -501,7 +501,7 @@
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
     </item>
     <item>
-      <title>The Garbage Collection Handbook</title>
+      <title>Garbage Collection Handbook</title>
       <link>https://gchandbook.org/contents.html</link>
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
     </item>
