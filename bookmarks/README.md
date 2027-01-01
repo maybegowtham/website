@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:31:10.942Z
+> Last synced: 2027-01-01T12:31:28.345Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -74,7 +74,6 @@
 - [INF4820 — Algorithms for AI and Natural Language (UiO)](https://www.youtube.com/playlist?list=PLDV0fv5m475a2OA-0ZWG4N8hVHeaAp3zI)
 - [Intelligent Systems Lab (Princeton CS) — AI/ML](https://www.youtube.com/@intelligentsystemslab907/playlists)
 - [Google's Clean Code Talks](https://www.youtube.com/playlist?list=PLx5t1p9LqYUe_3LrWrrJN5agu5Jcd-3bG)
-- [Destroy All Software — Talks](https://www.destroyallsoftware.com/talks/)
 - [MIT 6.172 Performance Engineering of Software Systems](https://www.youtube.com/playlist?list=PLUl4u3cNGP63VIBQVWguXxZZi0566y7Wf)
 - [Command Line Interface Guidelines](https://clig.dev/)
 - [CS50W — Web Programming](https://www.youtube.com/watch?v=Nn7EX3zkGUo&list=PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu)
@@ -248,6 +247,7 @@
 - [wtfjs.com](https://wtfjs.com/)
 - [marc.info](https://marc.info/)
 - [the singularity is nearer | A home for poorly researched ideas that I find myself repeating a lot anyway](https://geohot.github.io/blog/)
+- [Destroy All Software — Talks](https://www.destroyallsoftware.com/talks/)
 ### GOATed Projects
 
 - [beyondloom.com](https://beyondloom.com/)

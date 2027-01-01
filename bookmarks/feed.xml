@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:31:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:31:28 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -313,11 +313,6 @@
     <item>
       <title>Google&apos;s Clean Code Talks</title>
       <link>https://www.youtube.com/playlist?list=PLx5t1p9LqYUe_3LrWrrJN5agu5Jcd-3bG</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
-    </item>
-    <item>
-      <title>Destroy All Software — Talks</title>
-      <link>https://www.destroyallsoftware.com/talks/</link>
       <category>Bookmarks Bar / GOATed Guides / Computing</category>
     </item>
     <item>
@@ -1133,6 +1128,11 @@
     <item>
       <title>the singularity is nearer | A home for poorly researched ideas that I find myself repeating a lot anyway</title>
       <link>https://geohot.github.io/blog/</link>
+      <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
+    </item>
+    <item>
+      <title>Destroy All Software — Talks</title>
+      <link>https://www.destroyallsoftware.com/talks/</link>
       <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
     </item>
     <item>
