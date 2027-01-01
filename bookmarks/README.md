@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:12:41.816Z
+> Last synced: 2027-01-01T14:15:18.487Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -345,10 +345,10 @@
 - [1red2blue4](https://www.youtube.com/@1red2blue4)
 - [Jan Misali](https://www.youtube.com/@HBMmaster)
 - [ProfRobBob — math channel](https://www.youtube.com/@profrobbob/playlists)
-- [Dr. Trefor Bazett — math channel](https://www.youtube.com/@DrTrefor/playlists)
-- [Professor Leonard — math channel](https://www.youtube.com/@ProfessorLeonard/playlists)
-- [Michael Penn — math channel](https://www.youtube.com/@MichaelPennMath/)
-- [Math for Thought — math channel](https://www.youtube.com/@MathforThought/playlists)
+- [Dr. Trefor Bazett](https://www.youtube.com/@DrTrefor/playlists)
+- [Professor Leonard](https://www.youtube.com/@ProfessorLeonard/playlists)
+- [Michael Penn](https://www.youtube.com/@MichaelPennMath/)
+- [Math for Thought](https://www.youtube.com/@MathforThought/playlists)
 - [Math at Andrews University — channel](https://www.youtube.com/@MathatAndrews/playlists)
 - [CrashCourse — multidisciplinary channel](https://www.youtube.com/@crashcourse/playlists)
 - [METU OpenCourseWare — multidisciplinary channel](https://www.youtube.com/@METUOpenCourseWare/playlists)
