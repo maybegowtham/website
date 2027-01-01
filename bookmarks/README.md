@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:51:16.382Z
+> Last synced: 2027-01-01T13:53:06.563Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -399,7 +399,7 @@
 - [fivebooks.com](https://fivebooks.com/)
 - [sigplan.org](https://www.sigplan.org/)
 - [thinkzone.wlonk.com](https://thinkzone.wlonk.com/)
-- [The Histomap](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~200375~3001080:The-Histomap-#)
+- [World History Map](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~200375~3001080:The-Histomap-#)
 - [ioccc.org](https://www.ioccc.org/)
 - [dataswamp.org -  an invite-only shared computer system with a small user base](https://dataswamp.org/)
 - [Home | Laws of UX](https://lawsofux.com/)
