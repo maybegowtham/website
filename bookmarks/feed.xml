@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:11:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:11:20 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -101,7 +101,7 @@
       <category>Bookmarks Bar / GOATed References</category>
     </item>
     <item>
-      <title>https://standards.scheme.org/official/r5rs.pdf</title>
+      <title>R5RS Scheme</title>
       <link>https://standards.scheme.org/official/r5rs.pdf</link>
       <category>Bookmarks Bar / GOATed References</category>
     </item>
