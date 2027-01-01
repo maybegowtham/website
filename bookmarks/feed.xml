@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:53:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:53:28 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -436,7 +436,7 @@
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
     </item>
     <item>
-      <title>Advanced Functional Programming in Haskell — Graham Hutton</title>
+      <title>Haskell Advanced — Graham Hutton</title>
       <link>https://www.youtube.com/playlist?list=PLF1Z-APd9zK5uFc8FKr_di9bfsYv8-lbc</link>
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
     </item>
