@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:24:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:24:39 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1081,6 +1081,11 @@
       <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
     </item>
     <item>
+      <title>xkcd.com</title>
+      <link>https://xkcd.com/</link>
+      <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
+    </item>
+    <item>
       <title>beyondloom.com</title>
       <link>https://beyondloom.com/</link>
       <category>Bookmarks Bar / GOATed Projects</category>
@@ -1773,11 +1778,6 @@
     <item>
       <title>fivebooks.com</title>
       <link>https://fivebooks.com/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>xkcd.com</title>
-      <link>https://xkcd.com/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>

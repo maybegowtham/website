@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:24:32.377Z
+> Last synced: 2027-01-01T13:24:39.125Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -238,6 +238,7 @@
 - [What to know before debating type systems | Ovid [blogs.perl.org]](https://blogs.perl.org/users/ovid/2010/08/what-to-know-before-debating-type-systems.html)
 - [Life & Computing Science](https://alhassy.com/)
 - [floodgap.com](https://www.floodgap.com/)
+- [xkcd.com](https://xkcd.com/)
 ### GOATed Projects
 
 - [beyondloom.com](https://beyondloom.com/)
@@ -387,7 +388,6 @@
 - [regexlicensing.org](https://regexlicensing.org/)
 - [Tao Te Ching (Terebess)](https://terebess.hu/english/tao/_index.html)
 - [fivebooks.com](https://fivebooks.com/)
-- [xkcd.com](https://xkcd.com/)
 - [sigplan.org](https://www.sigplan.org/)
 - [gfredericks things](http://gfredericks.com/things)
 - [thinkzone.wlonk.com](https://thinkzone.wlonk.com/)
