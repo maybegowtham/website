@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 15:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:25:19 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -351,6 +351,11 @@
       <category>Bookmarks Bar / People &amp; Websites</category>
     </item>
     <item>
+      <title>Presentations – Brendan Eich</title>
+      <link>https://brendaneich.com/presentations/</link>
+      <category>Bookmarks Bar / People &amp; Websites</category>
+    </item>
+    <item>
       <title>grugbrain.dev</title>
       <link>https://grugbrain.dev/</link>
       <category>Bookmarks Bar / Articles</category>
@@ -388,11 +393,6 @@
     <item>
       <title>What to know before debating type systems | Ovid [blogs.perl.org]</title>
       <link>https://blogs.perl.org/users/ovid/2010/08/what-to-know-before-debating-type-systems.html</link>
-      <category>Bookmarks Bar / Articles</category>
-    </item>
-    <item>
-      <title>Presentations – Brendan Eich</title>
-      <link>https://brendaneich.com/presentations/</link>
       <category>Bookmarks Bar / Articles</category>
     </item>
     <item>

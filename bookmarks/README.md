@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T15:25:00.311Z
+> Last synced: 2027-01-01T15:25:19.463Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -79,6 +79,7 @@
 - [regexlicensing.org](https://regexlicensing.org/)
 - [https://qum.cz/](https://qum.cz/)
 - [planet.scheme.org](https://planet.scheme.org/)
+- [Presentations – Brendan Eich](https://brendaneich.com/presentations/)
 ### Articles
 
 - [grugbrain.dev](https://grugbrain.dev/)
@@ -89,7 +90,6 @@
 - [NASA Power of 10 - Rules for Developing Safety Critical Code](https://spinroot.com/gerard/pdf/P10.pdf)
 - [Equal Rights for Functional Objects or, The More Things Change, The More They Are the Same](https://dl.acm.org/doi/epdf/10.1145/165593.165596)
 - [What to know before debating type systems | Ovid [blogs.perl.org]](https://blogs.perl.org/users/ovid/2010/08/what-to-know-before-debating-type-systems.html)
-- [Presentations – Brendan Eich](https://brendaneich.com/presentations/)
 ### Projects
 
 - [beyondloom.com](https://beyondloom.com/)
