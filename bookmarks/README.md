@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:50:02.087Z
+> Last synced: 2027-01-01T12:50:32.562Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -100,7 +100,7 @@
 - [MIT 6.001 Structure and Interpretation (SICP, 1986)](https://www.youtube.com/playlist?list=PLE18841CABEA24090)
 - [UC Berkeley CS 61A — SICP (2010)](https://www.youtube.com/playlist?list=PLhMnuBfGeCDNgVzLPxF9o5UNKG1b-LFY9)
 - [SICP — code_report](https://www.youtube.com/playlist?list=PLVFrD1dmDdvdvWFK8brOVNL7bKHpE-9w0)
-- [codereport/SICP-2020 repository](https://github.com/codereport/sicp-2020?tab=readme-ov-file)
+- [SICP solutions](https://github.com/codereport/sicp-2020?tab=readme-ov-file)
 - [Functional Programming in Haskell — Graham Hutton](https://www.youtube.com/playlist?list=PLF1Z-APd9zK7usPMx3LGMZEHrECUGodd3)
 - [Advanced Functional Programming in Haskell — Graham Hutton](https://www.youtube.com/playlist?list=PLF1Z-APd9zK5uFc8FKr_di9bfsYv8-lbc)
 - [Haskell for Imperative Programmers](https://www.youtube.com/playlist?list=PLe7Ei6viL6jGp1Rfu0dil1JH1SHk9bgDV)

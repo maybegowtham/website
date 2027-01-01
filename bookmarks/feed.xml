@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:50:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:50:32 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -431,7 +431,7 @@
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
     </item>
     <item>
-      <title>codereport/SICP-2020 repository</title>
+      <title>SICP solutions</title>
       <link>https://github.com/codereport/sicp-2020?tab=readme-ov-file</link>
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
     </item>
