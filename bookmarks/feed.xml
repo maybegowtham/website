@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:07:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:09:28 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1823,11 +1823,6 @@
     <item>
       <title>C Obfuscation Contest</title>
       <link>https://www.ioccc.org/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>dataswamp.org -  an invite-only shared computer system with a small user base</title>
-      <link>https://dataswamp.org/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>
