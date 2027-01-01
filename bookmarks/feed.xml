@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:23:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:24:32 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1141,6 +1141,11 @@
       <category>Bookmarks Bar / GOATed Projects</category>
     </item>
     <item>
+      <title>owickstrom.github.io/the-monospace-web</title>
+      <link>https://owickstrom.github.io/the-monospace-web/</link>
+      <category>Bookmarks Bar / GOATed Projects</category>
+    </item>
+    <item>
       <title>Algorithm Visualizations</title>
       <link>https://www.cs.usfca.edu/~galles/visualization/Algorithms.html</link>
       <category>Bookmarks Bar / GOATed Interactives</category>
@@ -1763,11 +1768,6 @@
     <item>
       <title>Tao Te Ching (Terebess)</title>
       <link>https://terebess.hu/english/tao/_index.html</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>owickstrom.github.io/the-monospace-web</title>
-      <link>https://owickstrom.github.io/the-monospace-web/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>

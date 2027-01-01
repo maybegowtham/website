@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:23:23.362Z
+> Last synced: 2027-01-01T13:24:32.377Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -252,6 +252,7 @@
 - [t3x.org](https://t3x.org/)
 - [100r.co/site/home.html](https://100r.co/site/home.html)
 - [CMU Speech](http://www.speech.cs.cmu.edu/)
+- [owickstrom.github.io/the-monospace-web](https://owickstrom.github.io/the-monospace-web/)
 ### GOATed Interactives
 
 - [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
@@ -385,7 +386,6 @@
 - [schemeworkshop.org](https://www.schemeworkshop.org/)
 - [regexlicensing.org](https://regexlicensing.org/)
 - [Tao Te Ching (Terebess)](https://terebess.hu/english/tao/_index.html)
-- [owickstrom.github.io/the-monospace-web](https://owickstrom.github.io/the-monospace-web/)
 - [fivebooks.com](https://fivebooks.com/)
 - [xkcd.com](https://xkcd.com/)
 - [sigplan.org](https://www.sigplan.org/)
