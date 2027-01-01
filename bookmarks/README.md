@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:39:14.253Z
+> Last synced: 2027-01-01T13:42:27.586Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -378,7 +378,6 @@
 - [terminal.sexy](https://terminal.sexy/)
 - [pranx.com](https://pranx.com/)
 - [phet.colorado.edu](https://phet.colorado.edu/)
-- [pulse.berklee.edu/scales](https://pulse.berklee.edu/scales/)
 - [photopea.com](https://www.photopea.com/)
 - [spritepaint.com](https://spritepaint.com/)
 - [Kid Pix](https://archive.org/details/KID_PIX_DOS)

@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:39:14 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:42:27 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1738,11 +1738,6 @@
     <item>
       <title>phet.colorado.edu</title>
       <link>https://phet.colorado.edu/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>pulse.berklee.edu/scales</title>
-      <link>https://pulse.berklee.edu/scales/</link>
       <category>Bookmarks Bar / GOATed Web Apps</category>
     </item>
     <item>
