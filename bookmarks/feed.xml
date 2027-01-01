@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:12:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:12:23 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1831,11 +1831,6 @@
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>
-      <title>Laws of UX</title>
-      <link>https://lawsofux.com/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
       <title>Very Short Introductions (New College, Oxford)</title>
       <link>https://www.new.ox.ac.uk/very-short-introductions#:~:text=A%20collection%20of%20over%20600%20Very%20Short%20Introductions&amp;text=Published%20by%20Oxford%20University%20Press,very%20wide%20range%20of%20subjects</link>
       <category>Bookmarks Bar / Misc</category>
@@ -1863,6 +1858,11 @@
     <item>
       <title>MIT 15.S12 Blockchain and Money</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP63UUkfL0onkxF6MYgVa04Fn</link>
+      <category>Bookmarks Bar / Misc</category>
+    </item>
+    <item>
+      <title>Laws of UX</title>
+      <link>https://lawsofux.com/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>
