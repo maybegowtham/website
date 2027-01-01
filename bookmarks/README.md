@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:44:03.217Z
+> Last synced: 2027-01-01T13:44:24.421Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -374,6 +374,7 @@
 - [letsgetcreative.today](https://letsgetcreative.today/)
 - [Mathigon Timeline](https://mathigon.org/timeline)
 - [phet.colorado.edu](https://phet.colorado.edu/)
+- [code.world](https://code.world/)
 ### GOATed Web Tools
 
 - [terminal.sexy](https://terminal.sexy/)
@@ -383,7 +384,6 @@
 - [Kid Pix](https://archive.org/details/KID_PIX_DOS)
 - [delopsu.com/draw](https://www.delopsu.com/draw)
 - [hexed.it](https://hexed.it/)
-- [code.world](https://code.world/)
 - [https://www.tldraw.com/](https://www.tldraw.com/)
 - [https://kidpix.app/](https://kidpix.app/)
 - [https://wigglypaint.com/](https://wigglypaint.com/)
