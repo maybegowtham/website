@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:31:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:33:27 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -366,7 +366,7 @@
       <category>Bookmarks Bar / GOATed Guides / Computing</category>
     </item>
     <item>
-      <title>codingchallenges.fyi</title>
+      <title>Build your own (codingchallenges)</title>
       <link>https://codingchallenges.fyi/</link>
       <category>Bookmarks Bar / GOATed Guides / Computing</category>
     </item>

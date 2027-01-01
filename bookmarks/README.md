@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:31:49.851Z
+> Last synced: 2027-01-01T12:33:27.970Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -84,7 +84,7 @@
 - [GoalKicker — Free Programming Books](http://goalkicker.com/)
 - [Intermation — CS/IT channel](https://www.youtube.com/@Intermation/playlists)
 - [Computer Musings — Donald Knuth](https://www.youtube.com/playlist?list=PLoROMvodv4rNMsVRnSJ44WuwbminUqXX2)
-- [codingchallenges.fyi](https://codingchallenges.fyi/)
+- [Build your own (codingchallenges)](https://codingchallenges.fyi/)
 #### Programming Languages
 
 - [Software Foundations](https://softwarefoundations.cis.upenn.edu/)
