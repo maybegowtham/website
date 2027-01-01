@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:28:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:30:43 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -368,6 +368,11 @@
     <item>
       <title>Build Your Own X</title>
       <link>https://github.com/codecrafters-io/build-your-own-x#build-your-own-git</link>
+      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+    </item>
+    <item>
+      <title>Building an OS — nanobyte</title>
+      <link>https://www.youtube.com/playlist?list=PLFjM7v6KGMpiH2G-kT781ByCNC_0pKpPN</link>
       <category>Bookmarks Bar / GOATed Guides / Computing</category>
     </item>
     <item>
@@ -1848,11 +1853,6 @@
     <item>
       <title>Very Short Introductions (New College, Oxford)</title>
       <link>https://www.new.ox.ac.uk/very-short-introductions#:~:text=A%20collection%20of%20over%20600%20Very%20Short%20Introductions&amp;text=Published%20by%20Oxford%20University%20Press,very%20wide%20range%20of%20subjects</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>Building an OS — nanobyte</title>
-      <link>https://www.youtube.com/playlist?list=PLFjM7v6KGMpiH2G-kT781ByCNC_0pKpPN</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>

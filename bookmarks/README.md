@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:28:19.341Z
+> Last synced: 2027-01-01T13:30:43.788Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -85,6 +85,7 @@
 - [Computer Musings — Donald Knuth](https://www.youtube.com/playlist?list=PLoROMvodv4rNMsVRnSJ44WuwbminUqXX2)
 - [Build Your Own (codingchallenges)](https://codingchallenges.fyi/)
 - [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x#build-your-own-git)
+- [Building an OS — nanobyte](https://www.youtube.com/playlist?list=PLFjM7v6KGMpiH2G-kT781ByCNC_0pKpPN)
 
 ##### Programming Languages
 
@@ -402,7 +403,6 @@
 - [dl.acm.org](https://dl.acm.org/)
 - [Home | Laws of UX](https://lawsofux.com/)
 - [Very Short Introductions (New College, Oxford)](https://www.new.ox.ac.uk/very-short-introductions#:~:text=A%20collection%20of%20over%20600%20Very%20Short%20Introductions&text=Published%20by%20Oxford%20University%20Press,very%20wide%20range%20of%20subjects)
-- [Building an OS — nanobyte](https://www.youtube.com/playlist?list=PLFjM7v6KGMpiH2G-kT781ByCNC_0pKpPN)
 - [Build Your Own Text Editor (kilo)](https://viewsourcecode.org/snaptoken/kilo/)
 - [Handmade Hero — Episode Guide](https://guide.handmadehero.org/)
 - [Lectern.tv — University Course Collection](https://lectern.tv/courses)
