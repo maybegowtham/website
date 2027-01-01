@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:54:50.999Z
+> Last synced: 2027-01-01T12:55:01.763Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -56,7 +56,7 @@
 - [MIT 18.404J Theory of Computation](https://www.youtube.com/playlist?list=PLUl4u3cNGP60_JNv2MmK3wkOt9syvfQWY)
 - [Stanford CS364A — Algorithmic Game Theory](https://www.youtube.com/playlist?list=PLEGCF-WLh2RJBqmxvZ0_ie-mleCFhi2N4)
 - [Dive into Systems](https://diveintosystems.org/)
-- [nand2tetris — Book](https://www.nand2tetris.org/book)
+- [Nand To Tetris](https://www.nand2tetris.org/book)
 - [MIT 6.004 Computation Structures](https://www.youtube.com/playlist?list=PLDSlqjcPpoL64CJdF0Qee5oWqGS6we_Yu)
 - [MIT 6.033 Computer System Engineering](https://www.youtube.com/playlist?list=PL6535748F59DCA484)
 - [Stanford — Programming Paradigms](https://www.youtube.com/playlist?list=PL9D558D49CA734A02)
