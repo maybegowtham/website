@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:55:01.763Z
+> Last synced: 2027-01-01T12:55:39.969Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -85,6 +85,7 @@
 - [Intermation — CS/IT channel](https://www.youtube.com/@Intermation/playlists)
 - [Computer Musings — Donald Knuth](https://www.youtube.com/playlist?list=PLoROMvodv4rNMsVRnSJ44WuwbminUqXX2)
 - [Build your own (codingchallenges)](https://codingchallenges.fyi/)
+- [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x#build-your-own-git)
 
 ##### Programming Languages
 
@@ -176,10 +177,9 @@
 - [The UNIX Grymoire](https://grymoire.com/Unix/index.html)
 - [Serious Shell Programming](https://freebsdfrau.gitbook.io/serious-shell-programming/)
 - [GNU Autoconf Manual — Portable Shell](https://www.gnu.org/savannah-checkouts/gnu/autoconf/manual/autoconf-2.72/html_node/Portable-Shell.html)
+- [OSDev Wiki](https://wiki.osdev.org/Expanded_Main_Page)
 #### Misc
 
-- [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x#build-your-own-git)
-- [OSDev Wiki](https://wiki.osdev.org/Expanded_Main_Page)
 - [Building an OS — nanobyte](https://www.youtube.com/playlist?list=PLFjM7v6KGMpiH2G-kT781ByCNC_0pKpPN)
 - [Build Your Own Text Editor (kilo)](https://viewsourcecode.org/snaptoken/kilo/)
 - [Handmade Hero — Episode Guide](https://guide.handmadehero.org/)

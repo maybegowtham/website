@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:55:01 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:55:39 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -368,6 +368,11 @@
     <item>
       <title>Build your own (codingchallenges)</title>
       <link>https://codingchallenges.fyi/</link>
+      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+    </item>
+    <item>
+      <title>Build Your Own X</title>
+      <link>https://github.com/codecrafters-io/build-your-own-x#build-your-own-git</link>
       <category>Bookmarks Bar / GOATed Guides / Computing</category>
     </item>
     <item>
@@ -791,14 +796,9 @@
       <category>Bookmarks Bar / GOATed Guides / Linux</category>
     </item>
     <item>
-      <title>Build Your Own X</title>
-      <link>https://github.com/codecrafters-io/build-your-own-x#build-your-own-git</link>
-      <category>Bookmarks Bar / GOATed Guides / Misc</category>
-    </item>
-    <item>
       <title>OSDev Wiki</title>
       <link>https://wiki.osdev.org/Expanded_Main_Page</link>
-      <category>Bookmarks Bar / GOATed Guides / Misc</category>
+      <category>Bookmarks Bar / GOATed Guides / Linux</category>
     </item>
     <item>
       <title>Building an OS — nanobyte</title>
