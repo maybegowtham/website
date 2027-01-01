@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:34:54.788Z
+> Last synced: 2027-01-01T12:40:07.519Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -110,7 +110,7 @@
 - [Beautiful Racket](https://beautifulracket.com/)
 - [Let Over Lambda (Common Lisp)](https://letoverlambda.com/index.cl)
 - [Typed Lisp: A Primer](http://alhassy.com/TypedLisp.html)
-- [T. Shido’s Page (Lisp/Scheme, Haskell, Python)](https://www.shido.info/index_e.php)
+- [Yet Another Scheme Tutorial](https://www.shido.info/index_e.php)
 - [“Power of Prolog” — YouTube search](https://www.youtube.com/results?search_query=power+of+prolog)
 - [William Byrd — Prolog/logic programming channel](https://www.youtube.com/@WilliamEByrd/playlists)
 - [Starting Forth](https://www.forth.com/starting-forth/0-starting-forth/)

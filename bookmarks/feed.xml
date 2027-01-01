@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:34:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:40:07 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -481,7 +481,7 @@
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
     </item>
     <item>
-      <title>T. Shido’s Page (Lisp/Scheme, Haskell, Python)</title>
+      <title>Yet Another Scheme Tutorial</title>
       <link>https://www.shido.info/index_e.php</link>
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
     </item>
