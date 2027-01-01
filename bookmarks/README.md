@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:48:56.114Z
+> Last synced: 2027-01-01T12:49:25.790Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -109,7 +109,6 @@
 - [The Scheme Programming Language (4th ed.)](https://www.scheme.com/tspl4/)
 - [Beautiful Racket](https://beautifulracket.com/)
 - [Let Over Lambda (Common Lisp)](https://letoverlambda.com/index.cl)
-- [Typed Lisp: A Primer](http://alhassy.com/TypedLisp.html)
 - [Yet Another Scheme Tutorial](https://www.shido.info/lisp/idx_scm_e.html)
 - [“Power of Prolog” — YouTube search](https://www.youtube.com/results?search_query=power+of+prolog)
 - [William Byrd — Prolog/logic programming channel](https://www.youtube.com/@WilliamEByrd/playlists)

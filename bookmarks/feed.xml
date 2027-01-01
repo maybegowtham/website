@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:48:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:49:25 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -473,11 +473,6 @@
     <item>
       <title>Let Over Lambda (Common Lisp)</title>
       <link>https://letoverlambda.com/index.cl</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
-    </item>
-    <item>
-      <title>Typed Lisp: A Primer</title>
-      <link>http://alhassy.com/TypedLisp.html</link>
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
     </item>
     <item>
