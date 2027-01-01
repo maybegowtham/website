@@ -4,12 +4,12 @@
     "title": "References"
   },
   {
-    "dir": "learning-resources",
-    "title": "Learning Resources"
-  },
-  {
     "dir": "articles-websites",
     "title": "Articles & Websites"
+  },
+  {
+    "dir": "learning-resources",
+    "title": "Learning Resources"
   },
   {
     "dir": "youtube-channels",
@@ -24,8 +24,8 @@
     "title": "Interactives"
   },
   {
-    "dir": "goated-web-tools",
-    "title": "GOATed Web Tools"
+    "dir": "web-tools",
+    "title": "Web Tools"
   },
   {
     "dir": "miscellaneous",
