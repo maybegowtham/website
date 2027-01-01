@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:50:32.562Z
+> Last synced: 2027-01-01T12:50:51.190Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -85,7 +85,7 @@
 - [Intermation — CS/IT channel](https://www.youtube.com/@Intermation/playlists)
 - [Computer Musings — Donald Knuth](https://www.youtube.com/playlist?list=PLoROMvodv4rNMsVRnSJ44WuwbminUqXX2)
 - [Build your own (codingchallenges)](https://codingchallenges.fyi/)
-- [Structure and Interpretation of Computer Programs](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book-Z-H-4.html#%_toc_start)
+- [SICP](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book-Z-H-4.html#%_toc_start)
 
 ##### Programming Languages
 
