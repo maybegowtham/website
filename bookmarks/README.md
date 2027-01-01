@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:42:39.795Z
+> Last synced: 2027-01-01T13:42:49.289Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -374,7 +374,7 @@
 - [letsgetcreative.today](https://letsgetcreative.today/)
 - [Mathigon Timeline](https://mathigon.org/timeline)
 - [phet.colorado.edu](https://phet.colorado.edu/)
-### GOATed Web Apps
+### GOATed Web Tools
 
 - [terminal.sexy](https://terminal.sexy/)
 - [pranx.com](https://pranx.com/)
