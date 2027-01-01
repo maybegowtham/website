@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:49:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:49:42 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1138,6 +1138,11 @@
     <item>
       <title>Life &amp; Computing Science</title>
       <link>https://alhassy.com/</link>
+      <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
+    </item>
+    <item>
+      <title>Welcome to the SICP Web Site</title>
+      <link>https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/index.html</link>
       <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
     </item>
     <item>

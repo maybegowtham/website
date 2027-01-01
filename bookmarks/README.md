@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:49:25.790Z
+> Last synced: 2027-01-01T12:49:42.782Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -250,6 +250,7 @@
 - [Destroy All Software — Talks](https://www.destroyallsoftware.com/talks/)
 - [What to know before debating type systems | Ovid [blogs.perl.org]](https://blogs.perl.org/users/ovid/2010/08/what-to-know-before-debating-type-systems.html)
 - [Life & Computing Science](https://alhassy.com/)
+- [Welcome to the SICP Web Site](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/index.html)
 ### GOATed Projects
 
 - [beyondloom.com](https://beyondloom.com/)
