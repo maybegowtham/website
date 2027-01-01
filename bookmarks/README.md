@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:13:47.476Z
+> Last synced: 2027-01-01T13:14:13.769Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -121,6 +121,7 @@
 - [cses.fi](https://cses.fi/)
 - [usaco.guide](https://usaco.guide/)
 - [adventofcode.com](https://adventofcode.com/)
+- [projecteuler.net](https://projecteuler.net/)
 #### Math
 
 - [Evan Chen — The Napkin Project](https://web.evanchen.cc/napkin.html)
@@ -253,7 +254,6 @@
 - [CMU Speech](http://www.speech.cs.cmu.edu/)
 ### GOATed Web Apps
 
-- [projecteuler.net](https://projecteuler.net/)
 - [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
 - [godbolt.org](https://godbolt.org/)
 - [terminal.sexy](https://terminal.sexy/)
