@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:19:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:21:45 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1743,11 +1743,6 @@
     <item>
       <title>Theoni Pappas (Goodreads)</title>
       <link>https://www.goodreads.com/author/list/66661.Theoni_Pappas</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>goodreads.com</title>
-      <link>https://www.goodreads.com/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>

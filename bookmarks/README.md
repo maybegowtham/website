@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:19:53.220Z
+> Last synced: 2027-01-01T13:21:45.464Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -381,7 +381,6 @@
 - [automa.triapul.cz](https://automa.triapul.cz/)
 - [Ian Stewart (Goodreads)](https://www.goodreads.com/author/list/10336.Ian_Stewart)
 - [Theoni Pappas (Goodreads)](https://www.goodreads.com/author/list/66661.Theoni_Pappas)
-- [goodreads.com](https://www.goodreads.com/)
 - [schemeworkshop.org](https://www.schemeworkshop.org/)
 - [regexlicensing.org](https://regexlicensing.org/)
 - [Tao Te Ching (Terebess)](https://terebess.hu/english/tao/_index.html)
