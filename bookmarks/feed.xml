@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:27:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:28:19 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1751,6 +1751,16 @@
       <category>Bookmarks Bar / GOATed YouTube Channels</category>
     </item>
     <item>
+      <title>CrashCourse — multidisciplinary channel</title>
+      <link>https://www.youtube.com/@crashcourse/playlists</link>
+      <category>Bookmarks Bar / GOATed YouTube Channels</category>
+    </item>
+    <item>
+      <title>METU OpenCourseWare — multidisciplinary channel</title>
+      <link>https://www.youtube.com/@METUOpenCourseWare/playlists</link>
+      <category>Bookmarks Bar / GOATed YouTube Channels</category>
+    </item>
+    <item>
       <title>ycombinator.com</title>
       <link>https://ycombinator.com/</link>
       <category>Bookmarks Bar / Misc</category>
@@ -1858,16 +1868,6 @@
     <item>
       <title>Lectern.tv — University Course Collection</title>
       <link>https://lectern.tv/courses</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>CrashCourse — multidisciplinary channel</title>
-      <link>https://www.youtube.com/@crashcourse/playlists</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>METU OpenCourseWare — multidisciplinary channel</title>
-      <link>https://www.youtube.com/@METUOpenCourseWare/playlists</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>
