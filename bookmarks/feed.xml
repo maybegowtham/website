@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:53:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:53:32 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -783,6 +783,11 @@
     <item>
       <title>Probability &amp; Statistics - Seeing Theory</title>
       <link>https://seeing-theory.brown.edu/</link>
+      <category>Bookmarks Bar / GOATed Guides / Math</category>
+    </item>
+    <item>
+      <title>thinkzone.wlonk.com</title>
+      <link>https://thinkzone.wlonk.com/</link>
       <category>Bookmarks Bar / GOATed Guides / Math</category>
     </item>
     <item>
@@ -1828,11 +1833,6 @@
     <item>
       <title>sigplan.org</title>
       <link>https://www.sigplan.org/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>thinkzone.wlonk.com</title>
-      <link>https://thinkzone.wlonk.com/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>

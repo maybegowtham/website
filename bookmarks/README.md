@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:53:15.878Z
+> Last synced: 2027-01-01T13:53:32.380Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -175,6 +175,7 @@
 - [Discrete Math - Intermation](https://www.youtube.com/playlist?list=PLxfrSxK7P38VHx7soDRSxmJd49xijfEiH)
 - [Math Puzzles](https://www.cut-the-knot.org/content.shtml)
 - [Probability & Statistics - Seeing Theory](https://seeing-theory.brown.edu/)
+- [thinkzone.wlonk.com](https://thinkzone.wlonk.com/)
 #### Linux
 
 - [Linux for Programmers Series #1](https://www.youtube.com/watch?v=w4W2IqFCiQE&list=PLTnRtjQN5iea6LlzIpcX5M4Av4JBPEiHm)
@@ -398,7 +399,6 @@
 - [Tao Te Ching (Terebess)](https://terebess.hu/english/tao/_index.html)
 - [fivebooks.com](https://fivebooks.com/)
 - [sigplan.org](https://www.sigplan.org/)
-- [thinkzone.wlonk.com](https://thinkzone.wlonk.com/)
 - [World History Map](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~200375~3001080:The-Histomap-#)
 - [C Obfuscation Contest](https://www.ioccc.org/)
 - [dataswamp.org -  an invite-only shared computer system with a small user base](https://dataswamp.org/)
