@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:54:03.811Z
+> Last synced: 2027-01-01T12:54:14.982Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -92,7 +92,7 @@
 - [Programming Language Theory — David Franz](https://youtube.com/playlist?list=PLBbCu3SnCcwLTZuHJMDqZiq9p_ZA8aqO7&si=P5tswOd1cWd5ZQJ1)
 - [Brown CS173 — Programming Languages](https://cs.brown.edu/courses/cs173/2012/book/Introduction.html#%28part._.Our_.Philosophy%29)
 - [Xavier Leroy — Control Structures for Programming Languages](https://xavierleroy.org/control-structures/)
-- [How to Write a Programming Language — Andy Balaam](https://youtube.com/playlist?list=PLgyU3jNA6VjT3FW83eHqryNcqd6fsvdrv&si=lnuqKN6MDTUOnOH4)
+- [How to Write a Programming Language](https://youtube.com/playlist?list=PLgyU3jNA6VjT3FW83eHqryNcqd6fsvdrv&si=lnuqKN6MDTUOnOH4)
 - [Creating a Compiler — Pixeled](https://youtube.com/playlist?list=PLUDlas_Zy_qC7c5tCgTMYq2idyyT241qs&si=yZyp7ynjixpeAsgQ)
 - [Dmitry Soshnikov — PL/compilers channel](https://www.youtube.com/@DmitrySoshnikov-education/playlists)
 - [Crafting Interpreters](http://craftinginterpreters.com/contents.html)
