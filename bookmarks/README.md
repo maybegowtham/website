@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:15:18.177Z
+> Last synced: 2027-01-01T13:15:59.962Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -173,6 +173,7 @@
 - [Yale — Game Theory with Ben Polak](https://www.youtube.com/playlist?list=PL6EF60E1027E1A10B)
 - [MIT 18.S096 Topics in Mathematics with Applications in Finance](https://www.youtube.com/playlist?list=PLUl4u3cNGP63ctJIEC1UnZ0btsphnnoHR)
 - [Discrete Math - Intermation](https://www.youtube.com/playlist?list=PLxfrSxK7P38VHx7soDRSxmJd49xijfEiH)
+- [Math Puzzles](https://www.cut-the-knot.org/content.shtml)
 #### Linux
 
 - [Linux for Programmers Series #1](https://www.youtube.com/watch?v=w4W2IqFCiQE&list=PLTnRtjQN5iea6LlzIpcX5M4Av4JBPEiHm)
@@ -232,7 +233,6 @@
 - [wiki.xxiivv.com/site/home.html](https://wiki.xxiivv.com/site/home.html)
 - [wiki.c2.com](http://wiki.c2.com/)
 - [Falsehoods](https://github.com/kdeldycke/awesome-falsehood)
-- [Math Puzzles](https://www.cut-the-knot.org/content.shtml)
 - [Math Biographies](https://mathshistory.st-andrews.ac.uk/)
 - [wtfjs.com](https://wtfjs.com/)
 - [marc.info](https://marc.info/)
