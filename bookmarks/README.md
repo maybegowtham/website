@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:20:46.791Z
+> Last synced: 2027-01-01T14:21:08.684Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -248,7 +248,7 @@
 - [regexlicensing.org](https://regexlicensing.org/)
 - [https://qum.cz/](https://qum.cz/)
 - [planet.scheme.org](https://planet.scheme.org/)
-### GOATed YouTube Channels
+### YouTube Channels
 
 - [hayyoth-org](https://www.youtube.com/@hayyoth-org)
 - [zachstar](https://www.youtube.com/@zachstar)
@@ -351,7 +351,7 @@
 - [Math at Andrews University](https://www.youtube.com/@MathatAndrews/playlists)
 - [CrashCourse](https://www.youtube.com/@crashcourse/playlists)
 - [METU OpenCourseWare](https://www.youtube.com/@METUOpenCourseWare/playlists)
-### GOATed Projects
+### Projects
 
 - [beyondloom.com](https://beyondloom.com/)
 - [bigsky.software](https://bigsky.software/)
@@ -366,7 +366,7 @@
 - [100r.co/site/home.html](https://100r.co/site/home.html)
 - [CMU Speech](http://www.speech.cs.cmu.edu/)
 - [owickstrom.github.io/the-monospace-web](https://owickstrom.github.io/the-monospace-web/)
-### GOATed Interactives
+### Interactives
 
 - [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
 - [redblobgames.com](https://www.redblobgames.com/)
