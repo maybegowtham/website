@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:06:59.286Z
+> Last synced: 2027-01-01T13:07:44.142Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -162,6 +162,7 @@
 - [Numerical Methods Course](https://www.youtube.com/playlist?list=PLDea8VeK4MUTOBXLpvx_WKtVrMkojEh52)
 - [Yale — Game Theory with Ben Polak](https://www.youtube.com/playlist?list=PL6EF60E1027E1A10B)
 - [MIT 18.S096 Topics in Mathematics with Applications in Finance](https://www.youtube.com/playlist?list=PLUl4u3cNGP63ctJIEC1UnZ0btsphnnoHR)
+- [Discrete Math - Intermation](https://www.youtube.com/playlist?list=PLxfrSxK7P38VHx7soDRSxmJd49xijfEiH)
 #### Linux
 
 - [Linux for Programmers Series #1](https://www.youtube.com/watch?v=w4W2IqFCiQE&list=PLTnRtjQN5iea6LlzIpcX5M4Av4JBPEiHm)
@@ -373,7 +374,6 @@
 - [Michael Penn — math channel](https://www.youtube.com/@MichaelPennMath/)
 - [Math for Thought — math channel](https://www.youtube.com/@MathforThought/playlists)
 - [Math at Andrews University — channel](https://www.youtube.com/@MathatAndrews/playlists)
-- [Discrete Math - YouTube](https://www.youtube.com/playlist?list=PLxfrSxK7P38VHx7soDRSxmJd49xijfEiH)
 ### Misc
 
 - [ycombinator.com](https://ycombinator.com/)
