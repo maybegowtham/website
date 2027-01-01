@@ -3,842 +3,842 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:17:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:20:35 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
       <link>https://www.ascii-code.com/</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>Unicode</title>
       <link>https://www.unicode.org/Public/18.0.0/charts/</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>IPA Chart</title>
       <link>https://www.ipachart.com/</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>Linguistics &amp; Unicode</title>
       <link>https://www.kreativekorp.com/miscpages/language.shtml</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>Big O</title>
       <link>https://www.bigocheatsheet.com/</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>Math Open Ref</title>
       <link>https://www.mathopenref.com/</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>x86 instruction set</title>
       <link>https://c9x.me/x86/</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>Instruction tables &amp; timings</title>
       <link>https://www.agner.org/optimize/instruction_tables.pdf</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>POSIX.1-2024</title>
       <link>https://pubs.opengroup.org/onlinepubs/9799919799.2024edition/</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>ANSI Escape Codes</title>
       <link>https://www.cse.psu.edu/~kxc104/class/cse472/09f/hw/hw7/vt100ansi.htm#setup</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>rfc-editor.org/standards</title>
       <link>https://www.rfc-editor.org/standards</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>ECMAScript spec</title>
       <link>https://tc39.es/ecma262/</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>HTML spec</title>
       <link>https://html.spec.whatwg.org/dev/</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>CSS spec</title>
       <link>https://www.w3.org/TR/css-2026/</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>Wada Sanzo Color Combinations</title>
       <link>https://sanzo-wada.dmbk.io/</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>nLab</title>
       <link>https://ncatlab.org/nlab/show/HomePage</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>tamil music notes</title>
       <link>https://newtfmpage.com/notes/</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>learnxinyminutes.com</title>
       <link>https://learnxinyminutes.com/</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>Rosetta Code</title>
       <link>https://rosettacode.org/wiki/Category:Programming_Tasks</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>R5RS Scheme</title>
       <link>https://standards.scheme.org/official/r5rs.pdf</link>
-      <category>Bookmarks Bar / GOATed References</category>
+      <category>Bookmarks Bar / References</category>
     </item>
     <item>
       <title>Teach Yourself Computer Science</title>
       <link>http://teachyourselfcs.com/</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Self-Learning CS Curriculum</title>
       <link>https://oinam.github.io/CS-curriculum/#org38605b5</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>CS Readings</title>
       <link>https://github.com/ossu/computer-science/blob/master/extras/readings.md</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>CS 61A — Programming (Teach Yourself CS)</title>
       <link>https://www.youtube.com/playlist?list=PL-4wJVBe4rQVeITP7acgaX86ukMKtOS3C</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Stanford CS106A</title>
       <link>https://www.youtube.com/playlist?list=PLdSF_YgPvyiOAJZCcIz3tpHgXE7_G-GF4</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 6.00 Intro to Computer Science &amp; Programming</title>
       <link>https://www.youtube.com/playlist?list=PL4C4720A6F225E074</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>CS50x 2022</title>
       <link>https://www.youtube.com/watch?v=NZxALvNlF-8&amp;list=PLhQjrBD2T383f9scHRNYJkior2VvYjpSL</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>CS50x 2024 Lectures</title>
       <link>https://www.youtube.com/playlist?list=PLhQjrBD2T381WAHyx1pq-sBfykqMBI7V4</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>CS50 Understanding Technology 2017</title>
       <link>https://www.youtube.com/playlist?list=PLhQjrBD2T382p8amnvUp1rws1p7n7gJ2p</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>CS50 Introduction to Programming with R</title>
       <link>https://www.youtube.com/playlist?list=PLhQjrBD2T382yfNp_-xzX244d-O9W6YmD</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 6.S095 Programming for the Puzzled</title>
       <link>https://www.youtube.com/watch?v=14UlXIZzwE4&amp;list=PLUl4u3cNGP62QumaaZtCCjkID-NgqrleA</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 6.0002 Computational Thinking and Data Science</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP619EG1wp0kT-7rDE_Az5TNd</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Stanford — Programming Abstractions</title>
       <link>https://www.youtube.com/playlist?list=PLFE6E58F856038C69</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 6.01SC Introduction to EECS I</title>
       <link>https://www.youtube.com/playlist?list=PL9B24A6A9D5754E70</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Open Data Structures</title>
       <link>https://opendatastructures.org/</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Algorithm Archive</title>
       <link>https://www.algorithm-archive.org/</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Algorithms (CP)</title>
       <link>https://cp-algorithms.com/</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 6.006 Introduction to Algorithms (Fall 2011)</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 6.006 Introduction to Algorithms (Spring 2020)</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP63EdVPNLG3ToM6LaEUuStEY</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 6.046J / 18.410J Introduction to Algorithms</title>
       <link>https://www.youtube.com/playlist?list=PL8B24C31197EC371C</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 6.046J Design and Analysis of Algorithms</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Harvard Advanced Algorithms (COMPSCI 224)</title>
       <link>https://www.youtube.com/playlist?list=PL2SOU6wwxB0uP4rJgf5ayhHWgw7akUWSf</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 18.404J Theory of Computation</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP60_JNv2MmK3wkOt9syvfQWY</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Stanford CS364A — Algorithmic Game Theory</title>
       <link>https://www.youtube.com/playlist?list=PLEGCF-WLh2RJBqmxvZ0_ie-mleCFhi2N4</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Dive into Systems</title>
       <link>https://diveintosystems.org/</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Nand To Tetris</title>
       <link>https://www.nand2tetris.org/book</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 6.004 Computation Structures</title>
       <link>https://www.youtube.com/playlist?list=PLDSlqjcPpoL64CJdF0Qee5oWqGS6we_Yu</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 6.033 Computer System Engineering</title>
       <link>https://www.youtube.com/playlist?list=PL6535748F59DCA484</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Stanford — Programming Paradigms</title>
       <link>https://www.youtube.com/playlist?list=PL9D558D49CA734A02</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>NetworkChuck — FREE CCNA</title>
       <link>https://www.youtube.com/playlist?list=PLIhvC56v63IJVXv0GJcl9vO5Z6znCVb1P</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 6.824 Distributed Systems</title>
       <link>https://www.youtube.com/playlist?list=PLrw6a1wE39_tb2fErI4-WkMbsvGQk9_UB</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>CS50&apos;s Introduction to Databases with SQL</title>
       <link>https://www.youtube.com/playlist?list=PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>CMU Intro to Database Systems (15-445/645)</title>
       <link>https://www.youtube.com/playlist?list=PLSE8ODhjZXjaKScG3l0nuOiDTTqpfnWFf</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>CS50&apos;s Introduction to Cybersecurity</title>
       <link>https://www.youtube.com/playlist?list=PLhQjrBD2T383Cqo5I1oRrbC1EKRAKGKUE</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 6.858 Computer Systems Security</title>
       <link>https://www.youtube.com/watch?v=GqmQg-cszw4&amp;list=PLUl4u3cNGP62K2DjQLRxDNRi0z2IRWnNh</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>CS50&apos;s Introduction to AI with Python</title>
       <link>https://www.youtube.com/playlist?list=PLhQjrBD2T381PopUTYtMSstgk-hsTGkVm</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 6.034 Artificial Intelligence</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP63gFHB6xb-kVBiQHYe_4hSi</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Stanford CS221 — Artificial Intelligence</title>
       <link>https://www.youtube.com/playlist?list=PLoROMvodv4rO1NB9TD4iUZ3qghGEGtqNX</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Stanford CS229 — Machine Learning</title>
       <link>https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 6.S191 — Introduction to Deep Learning</title>
       <link>https://www.youtube.com/playlist?list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>INF4820 — Algorithms for AI and Natural Language (UiO)</title>
       <link>https://www.youtube.com/playlist?list=PLDV0fv5m475a2OA-0ZWG4N8hVHeaAp3zI</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Intelligent Systems Lab (Princeton CS) — AI/ML</title>
       <link>https://www.youtube.com/@intelligentsystemslab907/playlists</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Google&apos;s Clean Code Talks</title>
       <link>https://www.youtube.com/playlist?list=PLx5t1p9LqYUe_3LrWrrJN5agu5Jcd-3bG</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>MIT 6.172 Performance Engineering of Software Systems</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP63VIBQVWguXxZZi0566y7Wf</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Command Line Interface Guidelines</title>
       <link>https://clig.dev/</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>CS50W — Web Programming</title>
       <link>https://www.youtube.com/watch?v=Nn7EX3zkGUo&amp;list=PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Mastering Python Libraries</title>
       <link>https://www.youtube.com/playlist?list=PLkdGijFCNuVm4IfZlsZPEt4fPJHfl-0g5</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Nature of Code</title>
       <link>https://natureofcode.com/</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>CS50&apos;s Introduction to Game Development</title>
       <link>https://www.youtube.com/playlist?list=PLhQjrBD2T383Vx9-4vJYFsJbvZ_D17Qzh</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Writing 2D Games in C using SDL</title>
       <link>https://www.youtube.com/watch?v=yFLa3ln16w0</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>GoalKicker — Programming Cheatsheets</title>
       <link>http://goalkicker.com/</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Computer Musings — Donald Knuth</title>
       <link>https://www.youtube.com/playlist?list=PLoROMvodv4rNMsVRnSJ44WuwbminUqXX2</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Build Your Own (codingchallenges)</title>
       <link>https://codingchallenges.fyi/</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Build Your Own X</title>
       <link>https://github.com/codecrafters-io/build-your-own-x#build-your-own-git</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Building an OS — nanobyte</title>
       <link>https://www.youtube.com/playlist?list=PLFjM7v6KGMpiH2G-kT781ByCNC_0pKpPN</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Build Your Own Text Editor (kilo)</title>
       <link>https://viewsourcecode.org/snaptoken/kilo/</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Handmade Hero — Episode Guide</title>
       <link>https://guide.handmadehero.org/</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Lectern.tv — University Course Collection</title>
       <link>https://lectern.tv/courses</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
       <title>Software Foundations</title>
       <link>https://softwarefoundations.cis.upenn.edu/</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Programming Language Theory — David Franz</title>
       <link>https://youtube.com/playlist?list=PLBbCu3SnCcwLTZuHJMDqZiq9p_ZA8aqO7&amp;si=P5tswOd1cWd5ZQJ1</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Brown CS173 — Programming Languages</title>
       <link>https://cs.brown.edu/courses/cs173/2012/book/Introduction.html#%28part._.Our_.Philosophy%29</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Xavier Leroy — Control Structures for Programming Languages</title>
       <link>https://xavierleroy.org/control-structures/</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>How to Write a Programming Language</title>
       <link>https://youtube.com/playlist?list=PLgyU3jNA6VjT3FW83eHqryNcqd6fsvdrv&amp;si=lnuqKN6MDTUOnOH4</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Creating a Compiler — Pixeled</title>
       <link>https://youtube.com/playlist?list=PLUDlas_Zy_qC7c5tCgTMYq2idyyT241qs&amp;si=yZyp7ynjixpeAsgQ</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Dmitry Soshnikov — PL/compilers channel</title>
       <link>https://www.youtube.com/@DmitrySoshnikov-education/playlists</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Crafting Interpreters</title>
       <link>http://craftinginterpreters.com/contents.html</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>MIT 6.001 Structure and Interpretation (SICP, 1986)</title>
       <link>https://www.youtube.com/playlist?list=PLE18841CABEA24090</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>UC Berkeley CS 61A — SICP (2010)</title>
       <link>https://www.youtube.com/playlist?list=PLhMnuBfGeCDNgVzLPxF9o5UNKG1b-LFY9</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>SICP - meetup</title>
       <link>https://www.youtube.com/playlist?list=PLVFrD1dmDdvdvWFK8brOVNL7bKHpE-9w0</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>SICP solutions</title>
       <link>https://github.com/codereport/sicp-2020?tab=readme-ov-file</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Haskell — Graham Hutton</title>
       <link>https://www.youtube.com/playlist?list=PLF1Z-APd9zK7usPMx3LGMZEHrECUGodd3</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Haskell Advanced — Graham Hutton</title>
       <link>https://www.youtube.com/playlist?list=PLF1Z-APd9zK5uFc8FKr_di9bfsYv8-lbc</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Haskell for Imperative Programmers</title>
       <link>https://www.youtube.com/playlist?list=PLe7Ei6viL6jGp1Rfu0dil1JH1SHk9bgDV</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Haskell Unfolder</title>
       <link>https://www.youtube.com/playlist?list=PLD8gywOEY4HaG5VSrKVnHxCptlJv2GAn7</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Real World Haskell</title>
       <link>https://book.realworldhaskell.org/read/</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>OCaml CS 3110 Textbook</title>
       <link>https://cs3110.github.io/textbook/</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>The Scheme Programming Language (4th ed.)</title>
       <link>https://www.scheme.com/tspl4/</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Beautiful Racket</title>
       <link>https://beautifulracket.com/</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Let Over Lambda (Common Lisp)</title>
       <link>https://letoverlambda.com/index.cl</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Yet Another Scheme Tutorial</title>
       <link>https://www.shido.info/lisp/idx_scm_e.html</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>“Power of Prolog” — YouTube search</title>
       <link>https://www.youtube.com/results?search_query=power+of+prolog</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Starting Forth</title>
       <link>https://www.forth.com/starting-forth/0-starting-forth/</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Thinking Forth</title>
       <link>https://www.forth.com/wp-content/uploads/2018/11/thinking-forth-color.pdf</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>Garbage Collection Handbook</title>
       <link>https://gchandbook.org/contents.html</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>SICP</title>
       <link>https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book-Z-H-4.html#%_toc_start</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>PL Resources</title>
       <link>https://bernsteinbear.com/pl-resources/</link>
-      <category>Bookmarks Bar / GOATed Guides / Programming Languages</category>
+      <category>Bookmarks Bar / Learning Resources / Programming Languages</category>
     </item>
     <item>
       <title>cses.fi</title>
       <link>https://cses.fi/</link>
-      <category>Bookmarks Bar / GOATed Guides / Challenges</category>
+      <category>Bookmarks Bar / Learning Resources / Challenges</category>
     </item>
     <item>
       <title>usaco.guide</title>
       <link>https://usaco.guide/</link>
-      <category>Bookmarks Bar / GOATed Guides / Challenges</category>
+      <category>Bookmarks Bar / Learning Resources / Challenges</category>
     </item>
     <item>
       <title>adventofcode.com</title>
       <link>https://adventofcode.com/</link>
-      <category>Bookmarks Bar / GOATed Guides / Challenges</category>
+      <category>Bookmarks Bar / Learning Resources / Challenges</category>
     </item>
     <item>
       <title>projecteuler.net</title>
       <link>https://projecteuler.net/</link>
-      <category>Bookmarks Bar / GOATed Guides / Challenges</category>
+      <category>Bookmarks Bar / Learning Resources / Challenges</category>
     </item>
     <item>
       <title>Evan Chen — The Napkin Project</title>
       <link>https://web.evanchen.cc/napkin.html</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Mathigon — Course Library</title>
       <link>https://mathigon.org/courses#</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Math Blog — All The Math Books You’ll Ever Need</title>
       <link>https://mathblog.com/mathematics-books</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Insights into Mathematics (Njwildberger)</title>
       <link>https://www.youtube.com/@njwildberger/playlists</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Immersive Linear Algebra</title>
       <link>https://immersivemath.com/ila/index.html</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Linear Algebra Done Right</title>
       <link>https://linear.axler.net/</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>3Blue1Brown — Essence of Linear Algebra</title>
       <link>https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Khan Academy — Linear Algebra</title>
       <link>https://www.khanacademy.org/math/linear-algebra</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>MIT 18.06SC Linear Algebra</title>
       <link>https://www.youtube.com/playlist?list=PL221E2BBF13BECF6C</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>MIT — A Vision of Linear Algebra</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP61iQEFiWLE21EJCxwmWvvek</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Linear Algebra Makes Sense — Vector Addition and Basis Vectors</title>
       <link>https://www.youtube.com/watch?v=3ZfrJ0Sk5iY&amp;list=PLg-OiIIbfPj3Wldtb0QfV0Yse8tL2nLGm</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Advanced Linear Algebra: Vector Spaces &amp; Matrix Decompositions</title>
       <link>https://www.youtube.com/playlist?list=PLOROtRhtegr4HyXIIHKHketOm2k3JWSpK</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>MIT 18.065 Matrix Methods in Data Analysis, Signal Processing, and ML</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP63oMNUHXqIUcrkS2PivhN3k</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Visual Group Theory</title>
       <link>https://www.youtube.com/playlist?list=PLwV-9DG53NDxU337smpTwm6sef4x-SCLv</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>3Blue1Brown — Essence of Calculus</title>
       <link>https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Khan Academy — Differential Calculus</title>
       <link>https://www.khanacademy.org/math/differential-calculus</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Lit Calculus — Math at Andrews</title>
       <link>https://www.youtube.com/playlist?list=PLOROtRhtegr5qMocEeCEkX6uoSHEmp73P</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>MIT — Highlights of Calculus</title>
       <link>https://www.youtube.com/playlist?list=PLBE9407EA64E2C318</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>MIT 18.01 Single Variable Calculus</title>
       <link>https://www.youtube.com/playlist?list=PL590CCC2BC5AF3BC1</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>MIT 18.02 Multivariable Calculus</title>
       <link>https://www.youtube.com/playlist?list=PL4C4C8A7D06566F38</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>MIT 18.100A Real Analysis</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP61O7HkcF7UImpM0cR_L2gSw</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>MIT 18.03 Differential Equations</title>
       <link>https://www.youtube.com/playlist?list=PLEC88901EBADDD980</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>RES.18-009 — Differential Equations and Linear Algebra</title>
       <link>https://www.youtube.com/playlist?list=PLMsYJgjgZE8iBpOBZEsS8PuwNBkwMcjix</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Khan Academy — Statistics &amp; Probability</title>
       <link>https://www.khanacademy.org/math/statistics-probability</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>StatQuest with Josh Starmer — statistics/ML</title>
       <link>https://www.youtube.com/@statquest/playlists</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Harvard Statistics 110 — Probability</title>
       <link>https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Stanford CS109 — Probability for Computer Scientists</title>
       <link>https://www.youtube.com/playlist?list=PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>MIT 6.041 Probabilistic Systems Analysis and Applied Probability</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP61MdtwGTqZA0MreSaDybji8</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>MIT 18.650 Statistics for Applications</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP60uVBMaoNERc6knT_MgPKS0</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Oxford — Information Theory</title>
       <link>https://www.youtube.com/playlist?list=PL4d5ZtfQonW3iAhXvTYCnoGEeRhxhKHMc</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>MIT Discrete Mathematics</title>
       <link>https://www.youtube.com/playlist?list=PLWoMOTP6TgzLFi5fCmQBuRPb0WX4y_s7U</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>MIT 6.042J Mathematics for Computer Science</title>
       <link>https://www.youtube.com/playlist?list=PLB7540DEDD482705B</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>MIT 18.200 Principles of Discrete Applied Mathematics</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP61p2fXeXjNCrfNHFwyW-bl0</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Graph Theory — Math at Andrews</title>
       <link>https://www.youtube.com/playlist?list=PLOROtRhtegr6eSjw4_iRCjgQSYS8fpJM3</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>MIT 18.217 Graph Theory and Additive Combinatorics</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP62qauV_CpT1zKaGG_Vj5igX</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Constructibility — Math at Andrews</title>
       <link>https://www.youtube.com/playlist?list=PLOROtRhtegr5r-nmEZ7nbvXupW51P2VhH</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Wild Trig — Rational Trigonometry</title>
       <link>https://www.youtube.com/playlist?list=PLIljB45xT85CyF_7bKd6y36VArOy3p2oh</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Math History — Pythagoras’ Theorem (Njwildberger)</title>
       <link>https://www.youtube.com/watch?v=OqxYLyGLqcs&amp;list=PLIljB45xT85DfokRNdx5eQ_qA43BwyM-_</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Category Theory Illustrated — Sets</title>
       <link>https://abuseofnotation.github.io/category-theory-illustrated/01_set/</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Category Theory — Bartosz Milewski</title>
       <link>https://www.youtube.com/playlist?list=PLbgaMIhjbmEnaH_LTkxLI7FMa2HsnawM_</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Algebraic Topology — Math at Andrews</title>
       <link>https://www.youtube.com/playlist?list=PLOROtRhtegr7DmeMyFxfKxsljAVsAn_X4</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Numerical Methods Course</title>
       <link>https://www.youtube.com/playlist?list=PLDea8VeK4MUTOBXLpvx_WKtVrMkojEh52</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Yale — Game Theory with Ben Polak</title>
       <link>https://www.youtube.com/playlist?list=PL6EF60E1027E1A10B</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>MIT 18.S096 Topics in Mathematics with Applications in Finance</title>
       <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP63ctJIEC1UnZ0btsphnnoHR</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Discrete Math - Intermation</title>
       <link>https://www.youtube.com/playlist?list=PLxfrSxK7P38VHx7soDRSxmJd49xijfEiH</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Math Puzzles</title>
       <link>https://www.cut-the-knot.org/content.shtml</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Probability &amp; Statistics - Seeing Theory</title>
       <link>https://seeing-theory.brown.edu/</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>thinkzone.wlonk.com</title>
       <link>https://thinkzone.wlonk.com/</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
+      <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
       <title>Linux for Programmers Series #1</title>
       <link>https://www.youtube.com/watch?v=w4W2IqFCiQE&amp;list=PLTnRtjQN5iea6LlzIpcX5M4Av4JBPEiHm</link>
-      <category>Bookmarks Bar / GOATed Guides / Linux</category>
+      <category>Bookmarks Bar / Learning Resources / Linux</category>
     </item>
     <item>
       <title>Greybeard Qualification — Linux Internals</title>
       <link>https://youtube.com/playlist?list=PLSIUOFhnxEiC3YTdxwqZqgEY5imVL8U8J&amp;feature=shared</link>
-      <category>Bookmarks Bar / GOATed Guides / Linux</category>
+      <category>Bookmarks Bar / Learning Resources / Linux</category>
     </item>
     <item>
       <title>The Linux Documentation Project</title>
       <link>https://tldp.org/</link>
-      <category>Bookmarks Bar / GOATed Guides / Linux</category>
+      <category>Bookmarks Bar / Learning Resources / Linux</category>
     </item>
     <item>
       <title>The UNIX Grymoire</title>
       <link>https://grymoire.com/Unix/index.html</link>
-      <category>Bookmarks Bar / GOATed Guides / Linux</category>
+      <category>Bookmarks Bar / Learning Resources / Linux</category>
     </item>
     <item>
       <title>Serious Shell Programming</title>
       <link>https://freebsdfrau.gitbook.io/serious-shell-programming/</link>
-      <category>Bookmarks Bar / GOATed Guides / Linux</category>
+      <category>Bookmarks Bar / Learning Resources / Linux</category>
     </item>
     <item>
       <title>GNU Autoconf Manual — Portable Shell</title>
       <link>https://www.gnu.org/savannah-checkouts/gnu/autoconf/manual/autoconf-2.72/html_node/Portable-Shell.html</link>
-      <category>Bookmarks Bar / GOATed Guides / Linux</category>
+      <category>Bookmarks Bar / Learning Resources / Linux</category>
     </item>
     <item>
       <title>OSDev Wiki</title>
       <link>https://wiki.osdev.org/Expanded_Main_Page</link>
-      <category>Bookmarks Bar / GOATed Guides / Linux</category>
+      <category>Bookmarks Bar / Learning Resources / Linux</category>
     </item>
     <item>
       <title>learngitbranching.js.org</title>
       <link>https://learngitbranching.js.org/</link>
-      <category>Bookmarks Bar / GOATed Guides / Linux</category>
+      <category>Bookmarks Bar / Learning Resources / Linux</category>
     </item>
     <item>
       <title>OverTheWire: Bandit</title>
       <link>https://overthewire.org/wargames/bandit/</link>
-      <category>Bookmarks Bar / GOATed Guides / Linux</category>
+      <category>Bookmarks Bar / Learning Resources / Linux</category>
     </item>
     <item>
       <title>grugbrain.dev</title>

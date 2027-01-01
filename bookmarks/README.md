@@ -1,12 +1,12 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:17:28.946Z
+> Last synced: 2027-01-01T14:20:35.549Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
 ## Bookmarks Bar
 
-### GOATed References
+### References
 
 - [ASCII](https://www.ascii-code.com/)
 - [Unicode](https://www.unicode.org/Public/18.0.0/charts/)
@@ -28,7 +28,7 @@
 - [learnxinyminutes.com](https://learnxinyminutes.com/)
 - [Rosetta Code](https://rosettacode.org/wiki/Category:Programming_Tasks)
 - [R5RS Scheme](https://standards.scheme.org/official/r5rs.pdf)
-### GOATed Guides
+### Learning Resources
 
 #### Computing
 
