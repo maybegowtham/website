@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:23:14.774Z
+> Last synced: 2027-01-01T12:29:58.641Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -47,7 +47,7 @@
 - [MIT 6.01SC Introduction to EECS I](https://www.youtube.com/playlist?list=PL9B24A6A9D5754E70)
 - [Open Data Structures](https://opendatastructures.org/)
 - [Algorithm Archive](https://www.algorithm-archive.org/)
-- [CP-Algorithms](https://cp-algorithms.com/)
+- [Algorithms (CP)](https://cp-algorithms.com/)
 - [MIT 6.006 Introduction to Algorithms (Fall 2011)](https://www.youtube.com/playlist?list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb)
 - [MIT 6.006 Introduction to Algorithms (Spring 2020)](https://www.youtube.com/playlist?list=PLUl4u3cNGP63EdVPNLG3ToM6LaEUuStEY)
 - [MIT 6.046J / 18.410J Introduction to Algorithms](https://www.youtube.com/playlist?list=PL8B24C31197EC371C)

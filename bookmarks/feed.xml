@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:23:14 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:29:58 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -181,7 +181,7 @@
       <category>Bookmarks Bar / GOATed Guides / Computing</category>
     </item>
     <item>
-      <title>CP-Algorithms</title>
+      <title>Algorithms (CP)</title>
       <link>https://cp-algorithms.com/</link>
       <category>Bookmarks Bar / GOATed Guides / Computing</category>
     </item>
