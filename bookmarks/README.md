@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:57:22.570Z
+> Last synced: 2027-01-01T12:57:58.203Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -106,7 +106,7 @@
 - [Haskell for Imperative Programmers](https://www.youtube.com/playlist?list=PLe7Ei6viL6jGp1Rfu0dil1JH1SHk9bgDV)
 - [Haskell Unfolder](https://www.youtube.com/playlist?list=PLD8gywOEY4HaG5VSrKVnHxCptlJv2GAn7)
 - [Real World Haskell](https://book.realworldhaskell.org/read/)
-- [CS 3110 Textbook (OCaml)](https://cs3110.github.io/textbook/)
+- [OCaml CS 3110 Textbook](https://cs3110.github.io/textbook/)
 - [The Scheme Programming Language (4th ed.)](https://www.scheme.com/tspl4/)
 - [Beautiful Racket](https://beautifulracket.com/)
 - [Let Over Lambda (Common Lisp)](https://letoverlambda.com/index.cl)
