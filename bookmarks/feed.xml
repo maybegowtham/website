@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:56:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:57:38 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1816,18 +1816,8 @@
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>
-      <title>schemeworkshop.org</title>
-      <link>https://www.schemeworkshop.org/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
       <title>fivebooks.com</title>
       <link>https://fivebooks.com/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>sigplan.org</title>
-      <link>https://www.sigplan.org/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>

@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:56:02.714Z
+> Last synced: 2027-01-01T13:57:38.739Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -395,9 +395,7 @@
 - [automa.triapul.cz](https://automa.triapul.cz/)
 - [Ian Stewart (Goodreads)](https://www.goodreads.com/author/list/10336.Ian_Stewart)
 - [Theoni Pappas (Goodreads)](https://www.goodreads.com/author/list/66661.Theoni_Pappas)
-- [schemeworkshop.org](https://www.schemeworkshop.org/)
 - [fivebooks.com](https://fivebooks.com/)
-- [sigplan.org](https://www.sigplan.org/)
 - [World History Map](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~200375~3001080:The-Histomap-#)
 - [C Obfuscation Contest](https://www.ioccc.org/)
 - [dataswamp.org -  an invite-only shared computer system with a small user base](https://dataswamp.org/)
