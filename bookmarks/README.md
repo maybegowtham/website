@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:20:35.549Z
+> Last synced: 2027-01-01T14:20:46.791Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -187,7 +187,7 @@
 - [OSDev Wiki](https://wiki.osdev.org/Expanded_Main_Page)
 - [learngitbranching.js.org](https://learngitbranching.js.org/)
 - [OverTheWire: Bandit](https://overthewire.org/wargames/bandit/)
-### GOATed Articles & Websites
+### Articles & Websites
 
 - [grugbrain.dev](https://grugbrain.dev/)
 - [paulgraham.com](https://paulgraham.com/)
