@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:40:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:43:37 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1133,6 +1133,11 @@
     <item>
       <title>Destroy All Software — Talks</title>
       <link>https://www.destroyallsoftware.com/talks/</link>
+      <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
+    </item>
+    <item>
+      <title>What to know before debating type systems | Ovid [blogs.perl.org]</title>
+      <link>https://blogs.perl.org/users/ovid/2010/08/what-to-know-before-debating-type-systems.html</link>
       <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
     </item>
     <item>

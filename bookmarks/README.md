@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:40:35.567Z
+> Last synced: 2027-01-01T12:43:37.438Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -249,6 +249,7 @@
 - [marc.info](https://marc.info/)
 - [the singularity is nearer | A home for poorly researched ideas that I find myself repeating a lot anyway](https://geohot.github.io/blog/)
 - [Destroy All Software — Talks](https://www.destroyallsoftware.com/talks/)
+- [What to know before debating type systems | Ovid [blogs.perl.org]](https://blogs.perl.org/users/ovid/2010/08/what-to-know-before-debating-type-systems.html)
 ### GOATed Projects
 
 - [beyondloom.com](https://beyondloom.com/)
