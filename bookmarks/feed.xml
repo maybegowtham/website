@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:27:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:27:41 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1191,6 +1191,11 @@
       <category>Bookmarks Bar / GOATed Interactives</category>
     </item>
     <item>
+      <title>letsgetcreative.today</title>
+      <link>https://letsgetcreative.today/</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
       <title>terminal.sexy</title>
       <link>https://terminal.sexy/</link>
       <category>Bookmarks Bar / GOATed Web Apps</category>
@@ -1813,11 +1818,6 @@
     <item>
       <title>Podcast episodes (Buzzsprout)</title>
       <link>https://www.buzzsprout.com/2363521/episodes</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>letsgetcreative.today</title>
-      <link>https://letsgetcreative.today/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>

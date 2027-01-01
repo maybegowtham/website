@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:27:26.872Z
+> Last synced: 2027-01-01T13:27:41.618Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -264,6 +264,7 @@
 - [tixy.land](https://tixy.land/)
 - [godbolt.org](https://godbolt.org/)
 - [simulationcorner.net](https://simulationcorner.net/)
+- [letsgetcreative.today](https://letsgetcreative.today/)
 ### GOATed Web Apps
 
 - [terminal.sexy](https://terminal.sexy/)
@@ -395,7 +396,6 @@
 - [The Histomap](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~200375~3001080:The-Histomap-#)
 - [ioccc.org](https://www.ioccc.org/)
 - [Podcast episodes (Buzzsprout)](https://www.buzzsprout.com/2363521/episodes)
-- [letsgetcreative.today](https://letsgetcreative.today/)
 - [dataswamp.org -  an invite-only shared computer system with a small user base](https://dataswamp.org/)
 - [dl.acm.org](https://dl.acm.org/)
 - [Home | Laws of UX](https://lawsofux.com/)
