@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:30:43.788Z
+> Last synced: 2027-01-01T13:31:38.359Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -266,13 +266,13 @@
 - [godbolt.org](https://godbolt.org/)
 - [simulationcorner.net](https://simulationcorner.net/)
 - [letsgetcreative.today](https://letsgetcreative.today/)
+- [Mathigon Timeline](https://mathigon.org/timeline)
 ### GOATed Web Apps
 
 - [terminal.sexy](https://terminal.sexy/)
 - [pranx.com](https://pranx.com/)
 - [Universal Paperclips](https://www.decisionproblem.com/paperclips/index2.html)
 - [phet.colorado.edu](https://phet.colorado.edu/)
-- [Mathigon Timeline](https://mathigon.org/timeline)
 - [pulse.berklee.edu/scales](https://pulse.berklee.edu/scales/)
 - [photopea.com](https://www.photopea.com/)
 - [spritepaint.com](https://spritepaint.com/)
