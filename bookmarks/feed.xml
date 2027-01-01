@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:57:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:06:44 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1118,6 +1118,11 @@
     <item>
       <title>regexlicensing.org</title>
       <link>https://regexlicensing.org/</link>
+      <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
+    </item>
+    <item>
+      <title>https://qum.cz/</title>
+      <link>https://qum.cz/</link>
       <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
     </item>
     <item>

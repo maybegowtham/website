@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:57:38.739Z
+> Last synced: 2027-01-01T14:06:44.848Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -246,6 +246,7 @@
 - [xkcd.com](https://xkcd.com/)
 - [https://gfredericks.com/](https://gfredericks.com/)
 - [regexlicensing.org](https://regexlicensing.org/)
+- [https://qum.cz/](https://qum.cz/)
 ### GOATed YouTube Channels
 
 - [hayyoth-org](https://www.youtube.com/@hayyoth-org)
