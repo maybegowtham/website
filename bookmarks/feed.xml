@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:51:04 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:53:02 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -421,7 +421,7 @@
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
     </item>
     <item>
-      <title>SICP — code_report</title>
+      <title>SICP - meetup</title>
       <link>https://www.youtube.com/playlist?list=PLVFrD1dmDdvdvWFK8brOVNL7bKHpE-9w0</link>
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
     </item>
