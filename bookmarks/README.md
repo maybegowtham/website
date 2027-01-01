@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:15:44.084Z
+> Last synced: 2027-01-01T14:17:28.946Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -90,8 +90,7 @@
 - [Build Your Own Text Editor (kilo)](https://viewsourcecode.org/snaptoken/kilo/)
 - [Handmade Hero — Episode Guide](https://guide.handmadehero.org/)
 - [Lectern.tv — University Course Collection](https://lectern.tv/courses)
-
-##### Programming Languages
+#### Programming Languages
 
 - [Software Foundations](https://softwarefoundations.cis.upenn.edu/)
 - [Programming Language Theory — David Franz](https://youtube.com/playlist?list=PLBbCu3SnCcwLTZuHJMDqZiq9p_ZA8aqO7&si=P5tswOd1cWd5ZQJ1)
@@ -121,7 +120,7 @@
 - [Garbage Collection Handbook](https://gchandbook.org/contents.html)
 - [SICP](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book-Z-H-4.html#%_toc_start)
 - [PL Resources](https://bernsteinbear.com/pl-resources/)
-##### Challenges
+#### Challenges
 
 - [cses.fi](https://cses.fi/)
 - [usaco.guide](https://usaco.guide/)
