@@ -83,10 +83,6 @@
         }
       }
 
-      items.sort((a, b) =>
-        a.title.localeCompare(b.title, undefined, { sensitivity: 'base' })
-      );
-
       return items;
     }
 
@@ -104,6 +100,10 @@
 
       function flushLinks() {
         if (links.length === 0) return;
+
+        links.sort((a, b) =>
+          a.title.localeCompare(b.title, undefined, { sensitivity: 'base' })
+        );
 
         const grid = document.createElement('ul');
         grid.className = 'links';
