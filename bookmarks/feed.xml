@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:21:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:23:24 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -464,6 +464,106 @@
       <title>owickstrom.github.io/the-monospace-web</title>
       <link>https://owickstrom.github.io/the-monospace-web/</link>
       <category>Bookmarks Bar / Projects</category>
+    </item>
+    <item>
+      <title>Algorithm Visualizations</title>
+      <link>https://www.cs.usfca.edu/~galles/visualization/Algorithms.html</link>
+      <category>Bookmarks Bar / Interactives</category>
+    </item>
+    <item>
+      <title>redblobgames.com</title>
+      <link>https://www.redblobgames.com/</link>
+      <category>Bookmarks Bar / Interactives</category>
+    </item>
+    <item>
+      <title>flexboxfroggy.com</title>
+      <link>https://flexboxfroggy.com/</link>
+      <category>Bookmarks Bar / Interactives</category>
+    </item>
+    <item>
+      <title>nandgame.com</title>
+      <link>https://nandgame.com/</link>
+      <category>Bookmarks Bar / Interactives</category>
+    </item>
+    <item>
+      <title>tixy.land</title>
+      <link>https://tixy.land/</link>
+      <category>Bookmarks Bar / Interactives</category>
+    </item>
+    <item>
+      <title>godbolt.org</title>
+      <link>https://godbolt.org/</link>
+      <category>Bookmarks Bar / Interactives</category>
+    </item>
+    <item>
+      <title>simulationcorner.net</title>
+      <link>https://simulationcorner.net/</link>
+      <category>Bookmarks Bar / Interactives</category>
+    </item>
+    <item>
+      <title>letsgetcreative.today</title>
+      <link>https://letsgetcreative.today/</link>
+      <category>Bookmarks Bar / Interactives</category>
+    </item>
+    <item>
+      <title>Mathigon Timeline</title>
+      <link>https://mathigon.org/timeline</link>
+      <category>Bookmarks Bar / Interactives</category>
+    </item>
+    <item>
+      <title>phet.colorado.edu</title>
+      <link>https://phet.colorado.edu/</link>
+      <category>Bookmarks Bar / Interactives</category>
+    </item>
+    <item>
+      <title>code.world</title>
+      <link>https://code.world/</link>
+      <category>Bookmarks Bar / Interactives</category>
+    </item>
+    <item>
+      <title>terminal.sexy</title>
+      <link>https://terminal.sexy/</link>
+      <category>Bookmarks Bar / Web Tools</category>
+    </item>
+    <item>
+      <title>pranx.com</title>
+      <link>https://pranx.com/</link>
+      <category>Bookmarks Bar / Web Tools</category>
+    </item>
+    <item>
+      <title>photopea.com</title>
+      <link>https://www.photopea.com/</link>
+      <category>Bookmarks Bar / Web Tools</category>
+    </item>
+    <item>
+      <title>hexed.it</title>
+      <link>https://hexed.it/</link>
+      <category>Bookmarks Bar / Web Tools</category>
+    </item>
+    <item>
+      <title>spritepaint.com</title>
+      <link>https://spritepaint.com/</link>
+      <category>Bookmarks Bar / Web Tools</category>
+    </item>
+    <item>
+      <title>https://www.tldraw.com/</title>
+      <link>https://www.tldraw.com/</link>
+      <category>Bookmarks Bar / Web Tools</category>
+    </item>
+    <item>
+      <title>https://kidpix.app/</title>
+      <link>https://kidpix.app/</link>
+      <category>Bookmarks Bar / Web Tools</category>
+    </item>
+    <item>
+      <title>https://wigglypaint.com/</title>
+      <link>https://wigglypaint.com/</link>
+      <category>Bookmarks Bar / Web Tools</category>
+    </item>
+    <item>
+      <title>https://asciiflow.com/</title>
+      <link>https://asciiflow.com/</link>
+      <category>Bookmarks Bar / Web Tools</category>
     </item>
     <item>
       <title>Teach Yourself Computer Science</title>
@@ -1704,106 +1804,6 @@
       <title>METU OpenCourseWare</title>
       <link>https://www.youtube.com/@METUOpenCourseWare/playlists</link>
       <category>Bookmarks Bar / YouTube Channels</category>
-    </item>
-    <item>
-      <title>Algorithm Visualizations</title>
-      <link>https://www.cs.usfca.edu/~galles/visualization/Algorithms.html</link>
-      <category>Bookmarks Bar / Interactives</category>
-    </item>
-    <item>
-      <title>redblobgames.com</title>
-      <link>https://www.redblobgames.com/</link>
-      <category>Bookmarks Bar / Interactives</category>
-    </item>
-    <item>
-      <title>flexboxfroggy.com</title>
-      <link>https://flexboxfroggy.com/</link>
-      <category>Bookmarks Bar / Interactives</category>
-    </item>
-    <item>
-      <title>nandgame.com</title>
-      <link>https://nandgame.com/</link>
-      <category>Bookmarks Bar / Interactives</category>
-    </item>
-    <item>
-      <title>tixy.land</title>
-      <link>https://tixy.land/</link>
-      <category>Bookmarks Bar / Interactives</category>
-    </item>
-    <item>
-      <title>godbolt.org</title>
-      <link>https://godbolt.org/</link>
-      <category>Bookmarks Bar / Interactives</category>
-    </item>
-    <item>
-      <title>simulationcorner.net</title>
-      <link>https://simulationcorner.net/</link>
-      <category>Bookmarks Bar / Interactives</category>
-    </item>
-    <item>
-      <title>letsgetcreative.today</title>
-      <link>https://letsgetcreative.today/</link>
-      <category>Bookmarks Bar / Interactives</category>
-    </item>
-    <item>
-      <title>Mathigon Timeline</title>
-      <link>https://mathigon.org/timeline</link>
-      <category>Bookmarks Bar / Interactives</category>
-    </item>
-    <item>
-      <title>phet.colorado.edu</title>
-      <link>https://phet.colorado.edu/</link>
-      <category>Bookmarks Bar / Interactives</category>
-    </item>
-    <item>
-      <title>code.world</title>
-      <link>https://code.world/</link>
-      <category>Bookmarks Bar / Interactives</category>
-    </item>
-    <item>
-      <title>terminal.sexy</title>
-      <link>https://terminal.sexy/</link>
-      <category>Bookmarks Bar / Web Tools</category>
-    </item>
-    <item>
-      <title>pranx.com</title>
-      <link>https://pranx.com/</link>
-      <category>Bookmarks Bar / Web Tools</category>
-    </item>
-    <item>
-      <title>photopea.com</title>
-      <link>https://www.photopea.com/</link>
-      <category>Bookmarks Bar / Web Tools</category>
-    </item>
-    <item>
-      <title>hexed.it</title>
-      <link>https://hexed.it/</link>
-      <category>Bookmarks Bar / Web Tools</category>
-    </item>
-    <item>
-      <title>spritepaint.com</title>
-      <link>https://spritepaint.com/</link>
-      <category>Bookmarks Bar / Web Tools</category>
-    </item>
-    <item>
-      <title>https://www.tldraw.com/</title>
-      <link>https://www.tldraw.com/</link>
-      <category>Bookmarks Bar / Web Tools</category>
-    </item>
-    <item>
-      <title>https://kidpix.app/</title>
-      <link>https://kidpix.app/</link>
-      <category>Bookmarks Bar / Web Tools</category>
-    </item>
-    <item>
-      <title>https://wigglypaint.com/</title>
-      <link>https://wigglypaint.com/</link>
-      <category>Bookmarks Bar / Web Tools</category>
-    </item>
-    <item>
-      <title>https://asciiflow.com/</title>
-      <link>https://asciiflow.com/</link>
-      <category>Bookmarks Bar / Web Tools</category>
     </item>
     <item>
       <title>Ian Stewart (Goodreads)</title>
