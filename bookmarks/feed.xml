@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:56:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:56:31 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -799,66 +799,6 @@
       <title>OSDev Wiki</title>
       <link>https://wiki.osdev.org/Expanded_Main_Page</link>
       <category>Bookmarks Bar / GOATed Guides / Linux</category>
-    </item>
-    <item>
-      <title>Building an OS — nanobyte</title>
-      <link>https://www.youtube.com/playlist?list=PLFjM7v6KGMpiH2G-kT781ByCNC_0pKpPN</link>
-      <category>Bookmarks Bar / GOATed Guides / Misc</category>
-    </item>
-    <item>
-      <title>Build Your Own Text Editor (kilo)</title>
-      <link>https://viewsourcecode.org/snaptoken/kilo/</link>
-      <category>Bookmarks Bar / GOATed Guides / Misc</category>
-    </item>
-    <item>
-      <title>Handmade Hero — Episode Guide</title>
-      <link>https://guide.handmadehero.org/</link>
-      <category>Bookmarks Bar / GOATed Guides / Misc</category>
-    </item>
-    <item>
-      <title>Lectern.tv — University Course Collection</title>
-      <link>https://lectern.tv/courses</link>
-      <category>Bookmarks Bar / GOATed Guides / Misc</category>
-    </item>
-    <item>
-      <title>CrashCourse — multidisciplinary channel</title>
-      <link>https://www.youtube.com/@crashcourse/playlists</link>
-      <category>Bookmarks Bar / GOATed Guides / Misc</category>
-    </item>
-    <item>
-      <title>METU OpenCourseWare — multidisciplinary channel</title>
-      <link>https://www.youtube.com/@METUOpenCourseWare/playlists</link>
-      <category>Bookmarks Bar / GOATed Guides / Misc</category>
-    </item>
-    <item>
-      <title>Harvard — Justice with Michael Sandel</title>
-      <link>https://www.youtube.com/playlist?list=PL30C13C91CFFEFEA6</link>
-      <category>Bookmarks Bar / GOATed Guides / Misc</category>
-    </item>
-    <item>
-      <title>The Story of “Civilization”</title>
-      <link>https://www.youtube.com/playlist?list=PLREQ8S3NPaQvNTsYrqph8T4hn7KAHb1si</link>
-      <category>Bookmarks Bar / GOATed Guides / Misc</category>
-    </item>
-    <item>
-      <title>MIT 9.00SC Introduction to Psychology</title>
-      <link>https://www.youtube.com/playlist?list=PL44ABC9278E2EE706</link>
-      <category>Bookmarks Bar / GOATed Guides / Misc</category>
-    </item>
-    <item>
-      <title>MIT 9.13 The Human Brain</title>
-      <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP60IKRN_pFptIBxeiMc0MCJP</link>
-      <category>Bookmarks Bar / GOATed Guides / Misc</category>
-    </item>
-    <item>
-      <title>MIT 15.S12 Blockchain and Money</title>
-      <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP63UUkfL0onkxF6MYgVa04Fn</link>
-      <category>Bookmarks Bar / GOATed Guides / Misc</category>
-    </item>
-    <item>
-      <title>Butterick’s Practical Typography</title>
-      <link>https://practicaltypography.com/</link>
-      <category>Bookmarks Bar / GOATed Guides / Misc</category>
     </item>
     <item>
       <title>grugbrain.dev</title>
@@ -1953,6 +1893,66 @@
     <item>
       <title>Very Short Introductions (New College, Oxford)</title>
       <link>https://www.new.ox.ac.uk/very-short-introductions#:~:text=A%20collection%20of%20over%20600%20Very%20Short%20Introductions&amp;text=Published%20by%20Oxford%20University%20Press,very%20wide%20range%20of%20subjects</link>
+      <category>Bookmarks Bar / Misc</category>
+    </item>
+    <item>
+      <title>Building an OS — nanobyte</title>
+      <link>https://www.youtube.com/playlist?list=PLFjM7v6KGMpiH2G-kT781ByCNC_0pKpPN</link>
+      <category>Bookmarks Bar / Misc</category>
+    </item>
+    <item>
+      <title>Build Your Own Text Editor (kilo)</title>
+      <link>https://viewsourcecode.org/snaptoken/kilo/</link>
+      <category>Bookmarks Bar / Misc</category>
+    </item>
+    <item>
+      <title>Handmade Hero — Episode Guide</title>
+      <link>https://guide.handmadehero.org/</link>
+      <category>Bookmarks Bar / Misc</category>
+    </item>
+    <item>
+      <title>Lectern.tv — University Course Collection</title>
+      <link>https://lectern.tv/courses</link>
+      <category>Bookmarks Bar / Misc</category>
+    </item>
+    <item>
+      <title>CrashCourse — multidisciplinary channel</title>
+      <link>https://www.youtube.com/@crashcourse/playlists</link>
+      <category>Bookmarks Bar / Misc</category>
+    </item>
+    <item>
+      <title>METU OpenCourseWare — multidisciplinary channel</title>
+      <link>https://www.youtube.com/@METUOpenCourseWare/playlists</link>
+      <category>Bookmarks Bar / Misc</category>
+    </item>
+    <item>
+      <title>Harvard — Justice with Michael Sandel</title>
+      <link>https://www.youtube.com/playlist?list=PL30C13C91CFFEFEA6</link>
+      <category>Bookmarks Bar / Misc</category>
+    </item>
+    <item>
+      <title>The Story of “Civilization”</title>
+      <link>https://www.youtube.com/playlist?list=PLREQ8S3NPaQvNTsYrqph8T4hn7KAHb1si</link>
+      <category>Bookmarks Bar / Misc</category>
+    </item>
+    <item>
+      <title>MIT 9.00SC Introduction to Psychology</title>
+      <link>https://www.youtube.com/playlist?list=PL44ABC9278E2EE706</link>
+      <category>Bookmarks Bar / Misc</category>
+    </item>
+    <item>
+      <title>MIT 9.13 The Human Brain</title>
+      <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP60IKRN_pFptIBxeiMc0MCJP</link>
+      <category>Bookmarks Bar / Misc</category>
+    </item>
+    <item>
+      <title>MIT 15.S12 Blockchain and Money</title>
+      <link>https://www.youtube.com/playlist?list=PLUl4u3cNGP63UUkfL0onkxF6MYgVa04Fn</link>
+      <category>Bookmarks Bar / Misc</category>
+    </item>
+    <item>
+      <title>Butterick’s Practical Typography</title>
+      <link>https://practicaltypography.com/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
   </channel>

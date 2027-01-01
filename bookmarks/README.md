@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:56:16.822Z
+> Last synced: 2027-01-01T12:56:31.772Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -178,20 +178,6 @@
 - [Serious Shell Programming](https://freebsdfrau.gitbook.io/serious-shell-programming/)
 - [GNU Autoconf Manual — Portable Shell](https://www.gnu.org/savannah-checkouts/gnu/autoconf/manual/autoconf-2.72/html_node/Portable-Shell.html)
 - [OSDev Wiki](https://wiki.osdev.org/Expanded_Main_Page)
-#### Misc
-
-- [Building an OS — nanobyte](https://www.youtube.com/playlist?list=PLFjM7v6KGMpiH2G-kT781ByCNC_0pKpPN)
-- [Build Your Own Text Editor (kilo)](https://viewsourcecode.org/snaptoken/kilo/)
-- [Handmade Hero — Episode Guide](https://guide.handmadehero.org/)
-- [Lectern.tv — University Course Collection](https://lectern.tv/courses)
-- [CrashCourse — multidisciplinary channel](https://www.youtube.com/@crashcourse/playlists)
-- [METU OpenCourseWare — multidisciplinary channel](https://www.youtube.com/@METUOpenCourseWare/playlists)
-- [Harvard — Justice with Michael Sandel](https://www.youtube.com/playlist?list=PL30C13C91CFFEFEA6)
-- [The Story of “Civilization”](https://www.youtube.com/playlist?list=PLREQ8S3NPaQvNTsYrqph8T4hn7KAHb1si)
-- [MIT 9.00SC Introduction to Psychology](https://www.youtube.com/playlist?list=PL44ABC9278E2EE706)
-- [MIT 9.13 The Human Brain](https://www.youtube.com/playlist?list=PLUl4u3cNGP60IKRN_pFptIBxeiMc0MCJP)
-- [MIT 15.S12 Blockchain and Money](https://www.youtube.com/playlist?list=PLUl4u3cNGP63UUkfL0onkxF6MYgVa04Fn)
-- [Butterick’s Practical Typography](https://practicaltypography.com/)
 ### GOATed Articles & Websites
 
 - [grugbrain.dev](https://grugbrain.dev/)
@@ -421,6 +407,18 @@
 - [dl.acm.org](https://dl.acm.org/)
 - [Home | Laws of UX](https://lawsofux.com/)
 - [Very Short Introductions (New College, Oxford)](https://www.new.ox.ac.uk/very-short-introductions#:~:text=A%20collection%20of%20over%20600%20Very%20Short%20Introductions&text=Published%20by%20Oxford%20University%20Press,very%20wide%20range%20of%20subjects)
+- [Building an OS — nanobyte](https://www.youtube.com/playlist?list=PLFjM7v6KGMpiH2G-kT781ByCNC_0pKpPN)
+- [Build Your Own Text Editor (kilo)](https://viewsourcecode.org/snaptoken/kilo/)
+- [Handmade Hero — Episode Guide](https://guide.handmadehero.org/)
+- [Lectern.tv — University Course Collection](https://lectern.tv/courses)
+- [CrashCourse — multidisciplinary channel](https://www.youtube.com/@crashcourse/playlists)
+- [METU OpenCourseWare — multidisciplinary channel](https://www.youtube.com/@METUOpenCourseWare/playlists)
+- [Harvard — Justice with Michael Sandel](https://www.youtube.com/playlist?list=PL30C13C91CFFEFEA6)
+- [The Story of “Civilization”](https://www.youtube.com/playlist?list=PLREQ8S3NPaQvNTsYrqph8T4hn7KAHb1si)
+- [MIT 9.00SC Introduction to Psychology](https://www.youtube.com/playlist?list=PL44ABC9278E2EE706)
+- [MIT 9.13 The Human Brain](https://www.youtube.com/playlist?list=PLUl4u3cNGP60IKRN_pFptIBxeiMc0MCJP)
+- [MIT 15.S12 Blockchain and Money](https://www.youtube.com/playlist?list=PLUl4u3cNGP63UUkfL0onkxF6MYgVa04Fn)
+- [Butterick’s Practical Typography](https://practicaltypography.com/)
 
 ## Other Bookmarks
 
