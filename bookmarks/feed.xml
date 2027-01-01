@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:29:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:30:13 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -228,11 +228,6 @@
     <item>
       <title>nand2tetris — Book</title>
       <link>https://www.nand2tetris.org/book</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
-    </item>
-    <item>
-      <title>nand2tetris — Home</title>
-      <link>https://www.nand2tetris.org/</link>
       <category>Bookmarks Bar / GOATed Guides / Computing</category>
     </item>
     <item>
