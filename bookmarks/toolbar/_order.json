@@ -4,8 +4,12 @@
     "title": "References"
   },
   {
-    "dir": "articles-websites",
-    "title": "Articles & Websites"
+    "dir": "people-websites",
+    "title": "People & Websites"
+  },
+  {
+    "dir": "articles",
+    "title": "Articles"
   },
   {
     "dir": "projects",

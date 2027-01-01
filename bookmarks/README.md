@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:26:22.902Z
+> Last synced: 2027-01-01T14:37:08.804Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -28,7 +28,7 @@
 - [learnxinyminutes.com](https://learnxinyminutes.com/)
 - [Rosetta Code](https://rosettacode.org/wiki/Category:Programming_Tasks)
 - [R5RS Scheme](https://standards.scheme.org/official/r5rs.pdf)
-### Articles & Websites
+### People & Websites
 
 - [grugbrain.dev](https://grugbrain.dev/)
 - [paulgraham.com](https://paulgraham.com/)
@@ -89,6 +89,8 @@
 - [regexlicensing.org](https://regexlicensing.org/)
 - [https://qum.cz/](https://qum.cz/)
 - [planet.scheme.org](https://planet.scheme.org/)
+### Articles
+
 ### Projects
 
 - [beyondloom.com](https://beyondloom.com/)
