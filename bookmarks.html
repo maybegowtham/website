@@ -83,6 +83,10 @@
         }
       }
 
+      items.sort((a, b) =>
+        a.title.localeCompare(b.title, undefined, { sensitivity: 'base' })
+      );
+
       return items;
     }
 
