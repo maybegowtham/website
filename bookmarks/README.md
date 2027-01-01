@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:19:13.798Z
+> Last synced: 2027-01-01T13:19:33.781Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -188,6 +188,8 @@
 - [redblobgames.com](https://www.redblobgames.com/)
 - [flexboxfroggy.com](https://flexboxfroggy.com/)
 - [nandgame.com](https://nandgame.com/)
+- [tixy.land](https://tixy.land/)
+- [godbolt.org](https://godbolt.org/)
 ### GOATed Articles & Websites
 
 - [grugbrain.dev](https://grugbrain.dev/)
@@ -259,10 +261,8 @@
 - [CMU Speech](http://www.speech.cs.cmu.edu/)
 ### GOATed Web Apps
 
-- [godbolt.org](https://godbolt.org/)
 - [terminal.sexy](https://terminal.sexy/)
 - [pranx.com](https://pranx.com/)
-- [tixy.land](https://tixy.land/)
 - [Universal Paperclips](https://www.decisionproblem.com/paperclips/index2.html)
 - [phet.colorado.edu](https://phet.colorado.edu/)
 - [Mathigon Timeline](https://mathigon.org/timeline)
