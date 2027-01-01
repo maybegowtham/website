@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:23:24.274Z
+> Last synced: 2027-01-01T14:23:36.146Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -104,30 +104,6 @@
 - [100r.co/site/home.html](https://100r.co/site/home.html)
 - [CMU Speech](http://www.speech.cs.cmu.edu/)
 - [owickstrom.github.io/the-monospace-web](https://owickstrom.github.io/the-monospace-web/)
-### Interactives
-
-- [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
-- [redblobgames.com](https://www.redblobgames.com/)
-- [flexboxfroggy.com](https://flexboxfroggy.com/)
-- [nandgame.com](https://nandgame.com/)
-- [tixy.land](https://tixy.land/)
-- [godbolt.org](https://godbolt.org/)
-- [simulationcorner.net](https://simulationcorner.net/)
-- [letsgetcreative.today](https://letsgetcreative.today/)
-- [Mathigon Timeline](https://mathigon.org/timeline)
-- [phet.colorado.edu](https://phet.colorado.edu/)
-- [code.world](https://code.world/)
-### Web Tools
-
-- [terminal.sexy](https://terminal.sexy/)
-- [pranx.com](https://pranx.com/)
-- [photopea.com](https://www.photopea.com/)
-- [hexed.it](https://hexed.it/)
-- [spritepaint.com](https://spritepaint.com/)
-- [https://www.tldraw.com/](https://www.tldraw.com/)
-- [https://kidpix.app/](https://kidpix.app/)
-- [https://wigglypaint.com/](https://wigglypaint.com/)
-- [https://asciiflow.com/](https://asciiflow.com/)
 ### Learning Resources
 
 #### Computing
@@ -390,6 +366,30 @@
 - [Math at Andrews University](https://www.youtube.com/@MathatAndrews/playlists)
 - [CrashCourse](https://www.youtube.com/@crashcourse/playlists)
 - [METU OpenCourseWare](https://www.youtube.com/@METUOpenCourseWare/playlists)
+### Interactives
+
+- [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
+- [redblobgames.com](https://www.redblobgames.com/)
+- [flexboxfroggy.com](https://flexboxfroggy.com/)
+- [nandgame.com](https://nandgame.com/)
+- [tixy.land](https://tixy.land/)
+- [godbolt.org](https://godbolt.org/)
+- [simulationcorner.net](https://simulationcorner.net/)
+- [letsgetcreative.today](https://letsgetcreative.today/)
+- [Mathigon Timeline](https://mathigon.org/timeline)
+- [phet.colorado.edu](https://phet.colorado.edu/)
+- [code.world](https://code.world/)
+### Web Tools
+
+- [terminal.sexy](https://terminal.sexy/)
+- [pranx.com](https://pranx.com/)
+- [photopea.com](https://www.photopea.com/)
+- [hexed.it](https://hexed.it/)
+- [spritepaint.com](https://spritepaint.com/)
+- [https://www.tldraw.com/](https://www.tldraw.com/)
+- [https://kidpix.app/](https://kidpix.app/)
+- [https://wigglypaint.com/](https://wigglypaint.com/)
+- [https://asciiflow.com/](https://asciiflow.com/)
 ### Miscellaneous
 
 - [Ian Stewart (Goodreads)](https://www.goodreads.com/author/list/10336.Ian_Stewart)
