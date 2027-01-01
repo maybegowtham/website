@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:58:57.396Z
+> Last synced: 2027-01-01T12:59:49.003Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -237,7 +237,6 @@
 - [BQN](https://mlochbaum.github.io/BQN/)
 - [Suckless](https://suckless.org/philosophy/)
 - [kakoune.org](https://kakoune.org/)
-- [Zellij docs](https://zellij.dev/documentation/)
 - [busybox.net](https://www.busybox.net/)
 - [Plan 9](https://9p.io/plan9/)
 - [Plan 9 Foundation](https://p9f.org/)
