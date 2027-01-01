@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:37:08.804Z
+> Last synced: 2027-01-01T14:37:20.674Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -30,11 +30,9 @@
 - [R5RS Scheme](https://standards.scheme.org/official/r5rs.pdf)
 ### People & Websites
 
-- [grugbrain.dev](https://grugbrain.dev/)
 - [paulgraham.com](https://paulgraham.com/)
 - [cs.utexas.edu/~EWD](https://www.cs.utexas.edu/~EWD/)
 - [cat-v.org](https://cat-v.org/)
-- [motherfuckingwebsite.com](http://motherfuckingwebsite.com/)
 - [The Lambda Papers](https://en.wikisource.org/wiki/Lambda_Papers)
 - [Why Functional Programming Matters](https://www.cs.kent.ac.uk/people/staff/dat/miranda/whyfp90.pdf)
 - [The Next 700 Programming Languages](https://www.cs.cmu.edu/~crary/819-f09/Landin66.pdf)
@@ -91,6 +89,8 @@
 - [planet.scheme.org](https://planet.scheme.org/)
 ### Articles
 
+- [grugbrain.dev](https://grugbrain.dev/)
+- [motherfuckingwebsite.com](http://motherfuckingwebsite.com/)
 ### Projects
 
 - [beyondloom.com](https://beyondloom.com/)

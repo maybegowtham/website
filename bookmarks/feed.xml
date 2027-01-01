@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:37:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:37:20 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -106,11 +106,6 @@
       <category>Bookmarks Bar / References</category>
     </item>
     <item>
-      <title>grugbrain.dev</title>
-      <link>https://grugbrain.dev/</link>
-      <category>Bookmarks Bar / People &amp; Websites</category>
-    </item>
-    <item>
       <title>paulgraham.com</title>
       <link>https://paulgraham.com/</link>
       <category>Bookmarks Bar / People &amp; Websites</category>
@@ -123,11 +118,6 @@
     <item>
       <title>cat-v.org</title>
       <link>https://cat-v.org/</link>
-      <category>Bookmarks Bar / People &amp; Websites</category>
-    </item>
-    <item>
-      <title>motherfuckingwebsite.com</title>
-      <link>http://motherfuckingwebsite.com/</link>
       <category>Bookmarks Bar / People &amp; Websites</category>
     </item>
     <item>
@@ -399,6 +389,16 @@
       <title>planet.scheme.org</title>
       <link>https://planet.scheme.org/</link>
       <category>Bookmarks Bar / People &amp; Websites</category>
+    </item>
+    <item>
+      <title>grugbrain.dev</title>
+      <link>https://grugbrain.dev/</link>
+      <category>Bookmarks Bar / Articles</category>
+    </item>
+    <item>
+      <title>motherfuckingwebsite.com</title>
+      <link>http://motherfuckingwebsite.com/</link>
+      <category>Bookmarks Bar / Articles</category>
     </item>
     <item>
       <title>beyondloom.com</title>
