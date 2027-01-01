@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:45:33.539Z
+> Last synced: 2027-01-01T13:48:37.450Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -381,11 +381,11 @@
 - [pranx.com](https://pranx.com/)
 - [photopea.com](https://www.photopea.com/)
 - [hexed.it](https://hexed.it/)
-- [delopsu.com/draw](https://www.delopsu.com/draw)
 - [spritepaint.com](https://spritepaint.com/)
 - [https://www.tldraw.com/](https://www.tldraw.com/)
 - [https://kidpix.app/](https://kidpix.app/)
 - [https://wigglypaint.com/](https://wigglypaint.com/)
+- [https://asciiflow.com/](https://asciiflow.com/)
 ### Misc
 
 - [ycombinator.com](https://ycombinator.com/)

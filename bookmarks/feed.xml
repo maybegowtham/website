@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:45:33 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:48:37 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1756,11 +1756,6 @@
       <category>Bookmarks Bar / GOATed Web Tools</category>
     </item>
     <item>
-      <title>delopsu.com/draw</title>
-      <link>https://www.delopsu.com/draw</link>
-      <category>Bookmarks Bar / GOATed Web Tools</category>
-    </item>
-    <item>
       <title>spritepaint.com</title>
       <link>https://spritepaint.com/</link>
       <category>Bookmarks Bar / GOATed Web Tools</category>
@@ -1778,6 +1773,11 @@
     <item>
       <title>https://wigglypaint.com/</title>
       <link>https://wigglypaint.com/</link>
+      <category>Bookmarks Bar / GOATed Web Tools</category>
+    </item>
+    <item>
+      <title>https://asciiflow.com/</title>
+      <link>https://asciiflow.com/</link>
       <category>Bookmarks Bar / GOATed Web Tools</category>
     </item>
     <item>
