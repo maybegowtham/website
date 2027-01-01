@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:15:07.114Z
+> Last synced: 2027-01-01T13:15:18.177Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -125,6 +125,7 @@
 ##### Visualizations
 
 - [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
+- [redblobgames.com](https://www.redblobgames.com/)
 #### Math
 
 - [Evan Chen — The Napkin Project](https://web.evanchen.cc/napkin.html)
@@ -225,7 +226,6 @@
 - [johnazariah.github.io](https://johnazariah.github.io/)
 - [cs.princeton.edu/~bwk](https://www.cs.princeton.edu/~bwk/)
 - [sive.rs](https://sive.rs/)
-- [redblobgames.com](https://www.redblobgames.com/)
 - [Knuth](https://www-cs-faculty.stanford.edu/~knuth/)
 - [people.cs.nott.ac.uk/pszgmh](https://people.cs.nott.ac.uk/pszgmh/)
 - [ianparberry.com](https://ianparberry.com/)
