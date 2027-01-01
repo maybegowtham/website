@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:15:18.487Z
+> Last synced: 2027-01-01T14:15:30.764Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -350,8 +350,8 @@
 - [Michael Penn](https://www.youtube.com/@MichaelPennMath/)
 - [Math for Thought](https://www.youtube.com/@MathforThought/playlists)
 - [Math at Andrews University — channel](https://www.youtube.com/@MathatAndrews/playlists)
-- [CrashCourse — multidisciplinary channel](https://www.youtube.com/@crashcourse/playlists)
-- [METU OpenCourseWare — multidisciplinary channel](https://www.youtube.com/@METUOpenCourseWare/playlists)
+- [CrashCourse](https://www.youtube.com/@crashcourse/playlists)
+- [METU OpenCourseWare](https://www.youtube.com/@METUOpenCourseWare/playlists)
 ### GOATed Projects
 
 - [beyondloom.com](https://beyondloom.com/)
