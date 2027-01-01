@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:55:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:56:16 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -813,11 +813,6 @@
     <item>
       <title>Handmade Hero — Episode Guide</title>
       <link>https://guide.handmadehero.org/</link>
-      <category>Bookmarks Bar / GOATed Guides / Misc</category>
-    </item>
-    <item>
-      <title>Very Short Introductions (New College, Oxford)</title>
-      <link>https://www.new.ox.ac.uk/very-short-introductions#:~:text=A%20collection%20of%20over%20600%20Very%20Short%20Introductions&amp;text=Published%20by%20Oxford%20University%20Press,very%20wide%20range%20of%20subjects</link>
       <category>Bookmarks Bar / GOATed Guides / Misc</category>
     </item>
     <item>
@@ -1953,6 +1948,11 @@
     <item>
       <title>Home | Laws of UX</title>
       <link>https://lawsofux.com/</link>
+      <category>Bookmarks Bar / Misc</category>
+    </item>
+    <item>
+      <title>Very Short Introductions (New College, Oxford)</title>
+      <link>https://www.new.ox.ac.uk/very-short-introductions#:~:text=A%20collection%20of%20over%20600%20Very%20Short%20Introductions&amp;text=Published%20by%20Oxford%20University%20Press,very%20wide%20range%20of%20subjects</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
   </channel>

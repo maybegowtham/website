@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:55:39.969Z
+> Last synced: 2027-01-01T12:56:16.822Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -183,7 +183,6 @@
 - [Building an OS — nanobyte](https://www.youtube.com/playlist?list=PLFjM7v6KGMpiH2G-kT781ByCNC_0pKpPN)
 - [Build Your Own Text Editor (kilo)](https://viewsourcecode.org/snaptoken/kilo/)
 - [Handmade Hero — Episode Guide](https://guide.handmadehero.org/)
-- [Very Short Introductions (New College, Oxford)](https://www.new.ox.ac.uk/very-short-introductions#:~:text=A%20collection%20of%20over%20600%20Very%20Short%20Introductions&text=Published%20by%20Oxford%20University%20Press,very%20wide%20range%20of%20subjects)
 - [Lectern.tv — University Course Collection](https://lectern.tv/courses)
 - [CrashCourse — multidisciplinary channel](https://www.youtube.com/@crashcourse/playlists)
 - [METU OpenCourseWare — multidisciplinary channel](https://www.youtube.com/@METUOpenCourseWare/playlists)
@@ -421,6 +420,7 @@
 - [dataswamp.org -  an invite-only shared computer system with a small user base](https://dataswamp.org/)
 - [dl.acm.org](https://dl.acm.org/)
 - [Home | Laws of UX](https://lawsofux.com/)
+- [Very Short Introductions (New College, Oxford)](https://www.new.ox.ac.uk/very-short-introductions#:~:text=A%20collection%20of%20over%20600%20Very%20Short%20Introductions&text=Published%20by%20Oxford%20University%20Press,very%20wide%20range%20of%20subjects)
 
 ## Other Bookmarks
 
