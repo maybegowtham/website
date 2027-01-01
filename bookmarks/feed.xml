@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:50:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:50:59 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1853,11 +1853,6 @@
     <item>
       <title>dataswamp.org -  an invite-only shared computer system with a small user base</title>
       <link>https://dataswamp.org/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>dl.acm.org</title>
-      <link>https://dl.acm.org/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>
