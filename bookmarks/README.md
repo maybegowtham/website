@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:13:24.511Z
+> Last synced: 2027-01-01T13:13:47.476Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -85,9 +85,6 @@
 - [Computer Musings — Donald Knuth](https://www.youtube.com/playlist?list=PLoROMvodv4rNMsVRnSJ44WuwbminUqXX2)
 - [Build Your Own (codingchallenges)](https://codingchallenges.fyi/)
 - [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x#build-your-own-git)
-- [cses.fi](https://cses.fi/)
-- [usaco.guide](https://usaco.guide/)
-- [adventofcode.com](https://adventofcode.com/)
 
 ##### Programming Languages
 
@@ -121,6 +118,9 @@
 - [PL Resources](https://bernsteinbear.com/pl-resources/)
 ##### Challenges
 
+- [cses.fi](https://cses.fi/)
+- [usaco.guide](https://usaco.guide/)
+- [adventofcode.com](https://adventofcode.com/)
 #### Math
 
 - [Evan Chen — The Napkin Project](https://web.evanchen.cc/napkin.html)

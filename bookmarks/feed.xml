@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:12:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:13:47 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -371,21 +371,6 @@
       <category>Bookmarks Bar / GOATed Guides / Computing</category>
     </item>
     <item>
-      <title>cses.fi</title>
-      <link>https://cses.fi/</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
-    </item>
-    <item>
-      <title>usaco.guide</title>
-      <link>https://usaco.guide/</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
-    </item>
-    <item>
-      <title>adventofcode.com</title>
-      <link>https://adventofcode.com/</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
-    </item>
-    <item>
       <title>Software Foundations</title>
       <link>https://softwarefoundations.cis.upenn.edu/</link>
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
@@ -524,6 +509,21 @@
       <title>PL Resources</title>
       <link>https://bernsteinbear.com/pl-resources/</link>
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
+    </item>
+    <item>
+      <title>cses.fi</title>
+      <link>https://cses.fi/</link>
+      <category>Bookmarks Bar / GOATed Guides / Computing / Challenges</category>
+    </item>
+    <item>
+      <title>usaco.guide</title>
+      <link>https://usaco.guide/</link>
+      <category>Bookmarks Bar / GOATed Guides / Computing / Challenges</category>
+    </item>
+    <item>
+      <title>adventofcode.com</title>
+      <link>https://adventofcode.com/</link>
+      <category>Bookmarks Bar / GOATed Guides / Computing / Challenges</category>
     </item>
     <item>
       <title>Evan Chen — The Napkin Project</title>
