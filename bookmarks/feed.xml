@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:56:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:57:22 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -531,38 +531,8 @@
       <category>Bookmarks Bar / GOATed Guides / Math</category>
     </item>
     <item>
-      <title>ProfRobBob — math channel</title>
-      <link>https://www.youtube.com/@profrobbob/playlists</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
-    </item>
-    <item>
-      <title>Dr. Trefor Bazett — math channel</title>
-      <link>https://www.youtube.com/@DrTrefor/playlists</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
-    </item>
-    <item>
-      <title>Professor Leonard — math channel</title>
-      <link>https://www.youtube.com/@ProfessorLeonard/playlists</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
-    </item>
-    <item>
       <title>Insights into Mathematics (Njwildberger)</title>
       <link>https://www.youtube.com/@njwildberger/playlists</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
-    </item>
-    <item>
-      <title>Michael Penn — math channel</title>
-      <link>https://www.youtube.com/@MichaelPennMath/</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
-    </item>
-    <item>
-      <title>Math for Thought — math channel</title>
-      <link>https://www.youtube.com/@MathforThought/playlists</link>
-      <category>Bookmarks Bar / GOATed Guides / Math</category>
-    </item>
-    <item>
-      <title>Math at Andrews University — channel</title>
-      <link>https://www.youtube.com/@MathatAndrews/playlists</link>
       <category>Bookmarks Bar / GOATed Guides / Math</category>
     </item>
     <item>
@@ -1743,6 +1713,36 @@
     <item>
       <title>Jan Misali</title>
       <link>https://www.youtube.com/@HBMmaster</link>
+      <category>Bookmarks Bar / GOATed YouTube Channels</category>
+    </item>
+    <item>
+      <title>ProfRobBob — math channel</title>
+      <link>https://www.youtube.com/@profrobbob/playlists</link>
+      <category>Bookmarks Bar / GOATed YouTube Channels</category>
+    </item>
+    <item>
+      <title>Dr. Trefor Bazett — math channel</title>
+      <link>https://www.youtube.com/@DrTrefor/playlists</link>
+      <category>Bookmarks Bar / GOATed YouTube Channels</category>
+    </item>
+    <item>
+      <title>Professor Leonard — math channel</title>
+      <link>https://www.youtube.com/@ProfessorLeonard/playlists</link>
+      <category>Bookmarks Bar / GOATed YouTube Channels</category>
+    </item>
+    <item>
+      <title>Michael Penn — math channel</title>
+      <link>https://www.youtube.com/@MichaelPennMath/</link>
+      <category>Bookmarks Bar / GOATed YouTube Channels</category>
+    </item>
+    <item>
+      <title>Math for Thought — math channel</title>
+      <link>https://www.youtube.com/@MathforThought/playlists</link>
+      <category>Bookmarks Bar / GOATed YouTube Channels</category>
+    </item>
+    <item>
+      <title>Math at Andrews University — channel</title>
+      <link>https://www.youtube.com/@MathatAndrews/playlists</link>
       <category>Bookmarks Bar / GOATed YouTube Channels</category>
     </item>
     <item>

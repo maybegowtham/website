@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:56:31.772Z
+> Last synced: 2027-01-01T12:57:22.570Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -122,13 +122,7 @@
 - [Evan Chen — The Napkin Project](https://web.evanchen.cc/napkin.html)
 - [Mathigon — Course Library](https://mathigon.org/courses#)
 - [Math Blog — All The Math Books You’ll Ever Need](https://mathblog.com/mathematics-books)
-- [ProfRobBob — math channel](https://www.youtube.com/@profrobbob/playlists)
-- [Dr. Trefor Bazett — math channel](https://www.youtube.com/@DrTrefor/playlists)
-- [Professor Leonard — math channel](https://www.youtube.com/@ProfessorLeonard/playlists)
 - [Insights into Mathematics (Njwildberger)](https://www.youtube.com/@njwildberger/playlists)
-- [Michael Penn — math channel](https://www.youtube.com/@MichaelPennMath/)
-- [Math for Thought — math channel](https://www.youtube.com/@MathforThought/playlists)
-- [Math at Andrews University — channel](https://www.youtube.com/@MathatAndrews/playlists)
 - [Immersive Linear Algebra](https://immersivemath.com/ila/index.html)
 - [Linear Algebra Done Right](https://linear.axler.net/)
 - [3Blue1Brown — Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
@@ -375,6 +369,12 @@
 - [twoswap](https://www.youtube.com/@twoswap)
 - [1red2blue4](https://www.youtube.com/@1red2blue4)
 - [Jan Misali](https://www.youtube.com/@HBMmaster)
+- [ProfRobBob — math channel](https://www.youtube.com/@profrobbob/playlists)
+- [Dr. Trefor Bazett — math channel](https://www.youtube.com/@DrTrefor/playlists)
+- [Professor Leonard — math channel](https://www.youtube.com/@ProfessorLeonard/playlists)
+- [Michael Penn — math channel](https://www.youtube.com/@MichaelPennMath/)
+- [Math for Thought — math channel](https://www.youtube.com/@MathforThought/playlists)
+- [Math at Andrews University — channel](https://www.youtube.com/@MathatAndrews/playlists)
 ### Misc
 
 - [ycombinator.com](https://ycombinator.com/)
