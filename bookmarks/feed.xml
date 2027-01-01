@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:10:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:12:22 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -521,6 +521,11 @@
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
     </item>
     <item>
+      <title>PL Resources</title>
+      <link>https://bernsteinbear.com/pl-resources/</link>
+      <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
+    </item>
+    <item>
       <title>Evan Chen — The Napkin Project</title>
       <link>https://web.evanchen.cc/napkin.html</link>
       <category>Bookmarks Bar / GOATed Guides / Math</category>
@@ -948,11 +953,6 @@
     <item>
       <title>tomstu.art</title>
       <link>https://tomstu.art/</link>
-      <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
-    </item>
-    <item>
-      <title>bernsteinbear.com/pl-resources</title>
-      <link>https://bernsteinbear.com/pl-resources/</link>
       <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
     </item>
     <item>

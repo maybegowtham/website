@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:10:28.181Z
+> Last synced: 2027-01-01T13:12:22.259Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -118,6 +118,7 @@
 - [Thinking Forth](https://www.forth.com/wp-content/uploads/2018/11/thinking-forth-color.pdf)
 - [Garbage Collection Handbook](https://gchandbook.org/contents.html)
 - [SICP](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book-Z-H-4.html#%_toc_start)
+- [PL Resources](https://bernsteinbear.com/pl-resources/)
 #### Math
 
 - [Evan Chen — The Napkin Project](https://web.evanchen.cc/napkin.html)
@@ -210,7 +211,6 @@
 - [Stepanov Papers](http://stepanovpapers.com/)
 - [Alan Perlis Epigrams](https://www.cs.yale.edu/homes/perlis-alan/quotes.html)
 - [tomstu.art](https://tomstu.art/)
-- [bernsteinbear.com/pl-resources](https://bernsteinbear.com/pl-resources/)
 - [stuffwithstuff.com](http://stuffwithstuff.com/)
 - [xahlee.info](http://xahlee.info/)
 - [n-Category Café](https://golem.ph.utexas.edu/category/)
