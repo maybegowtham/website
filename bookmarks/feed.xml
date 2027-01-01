@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:53:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:53:15 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1841,7 +1841,7 @@
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>
-      <title>ioccc.org</title>
+      <title>C Obfuscation Contest</title>
       <link>https://www.ioccc.org/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>

@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:53:06.563Z
+> Last synced: 2027-01-01T13:53:15.878Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -400,7 +400,7 @@
 - [sigplan.org](https://www.sigplan.org/)
 - [thinkzone.wlonk.com](https://thinkzone.wlonk.com/)
 - [World History Map](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~200375~3001080:The-Histomap-#)
-- [ioccc.org](https://www.ioccc.org/)
+- [C Obfuscation Contest](https://www.ioccc.org/)
 - [dataswamp.org -  an invite-only shared computer system with a small user base](https://dataswamp.org/)
 - [Home | Laws of UX](https://lawsofux.com/)
 - [Very Short Introductions (New College, Oxford)](https://www.new.ox.ac.uk/very-short-introductions#:~:text=A%20collection%20of%20over%20600%20Very%20Short%20Introductions&text=Published%20by%20Oxford%20University%20Press,very%20wide%20range%20of%20subjects)
