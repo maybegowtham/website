@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:08:45.653Z
+> Last synced: 2027-01-01T13:09:41.964Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -171,6 +171,7 @@
 - [Serious Shell Programming](https://freebsdfrau.gitbook.io/serious-shell-programming/)
 - [GNU Autoconf Manual — Portable Shell](https://www.gnu.org/savannah-checkouts/gnu/autoconf/manual/autoconf-2.72/html_node/Portable-Shell.html)
 - [OSDev Wiki](https://wiki.osdev.org/Expanded_Main_Page)
+- [learngitbranching.js.org](https://learngitbranching.js.org/)
 ### GOATed Articles & Websites
 
 - [grugbrain.dev](https://grugbrain.dev/)
@@ -251,7 +252,6 @@
 - [myinstants.com](https://www.myinstants.com/)
 - [adventofcode.com](https://adventofcode.com/)
 - [projecteuler.net](https://projecteuler.net/)
-- [learngitbranching.js.org](https://learngitbranching.js.org/)
 - [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
 - [godbolt.org](https://godbolt.org/)
 - [terminal.sexy](https://terminal.sexy/)

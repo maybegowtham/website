@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:08:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:09:41 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -766,6 +766,11 @@
       <category>Bookmarks Bar / GOATed Guides / Linux</category>
     </item>
     <item>
+      <title>learngitbranching.js.org</title>
+      <link>https://learngitbranching.js.org/</link>
+      <category>Bookmarks Bar / GOATed Guides / Linux</category>
+    </item>
+    <item>
       <title>grugbrain.dev</title>
       <link>https://grugbrain.dev/</link>
       <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
@@ -1133,11 +1138,6 @@
     <item>
       <title>projecteuler.net</title>
       <link>https://projecteuler.net/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>learngitbranching.js.org</title>
-      <link>https://learngitbranching.js.org/</link>
       <category>Bookmarks Bar / GOATed Web Apps</category>
     </item>
     <item>
