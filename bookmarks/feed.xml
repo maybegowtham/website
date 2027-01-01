@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:50:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:51:04 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -371,11 +371,6 @@
       <category>Bookmarks Bar / GOATed Guides / Computing</category>
     </item>
     <item>
-      <title>SICP</title>
-      <link>https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book-Z-H-4.html#%_toc_start</link>
-      <category>Bookmarks Bar / GOATed Guides / Computing</category>
-    </item>
-    <item>
       <title>Software Foundations</title>
       <link>https://softwarefoundations.cis.upenn.edu/</link>
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
@@ -508,6 +503,11 @@
     <item>
       <title>The Garbage Collection Handbook</title>
       <link>https://gchandbook.org/contents.html</link>
+      <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
+    </item>
+    <item>
+      <title>SICP</title>
+      <link>https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book-Z-H-4.html#%_toc_start</link>
       <category>Bookmarks Bar / GOATed Guides / Computing / Programming Languages</category>
     </item>
     <item>
