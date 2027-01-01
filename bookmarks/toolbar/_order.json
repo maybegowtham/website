@@ -8,16 +8,16 @@
     "title": "Articles & Websites"
   },
   {
+    "dir": "projects",
+    "title": "Projects"
+  },
+  {
     "dir": "learning-resources",
     "title": "Learning Resources"
   },
   {
     "dir": "youtube-channels",
     "title": "YouTube Channels"
-  },
-  {
-    "dir": "projects",
-    "title": "Projects"
   },
   {
     "dir": "interactives",

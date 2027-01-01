@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:21:20.976Z
+> Last synced: 2027-01-01T14:21:30.200Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -89,6 +89,21 @@
 - [regexlicensing.org](https://regexlicensing.org/)
 - [https://qum.cz/](https://qum.cz/)
 - [planet.scheme.org](https://planet.scheme.org/)
+### Projects
+
+- [beyondloom.com](https://beyondloom.com/)
+- [bigsky.software](https://bigsky.software/)
+- [BQN](https://mlochbaum.github.io/BQN/)
+- [Suckless](https://suckless.org/philosophy/)
+- [kakoune.org](https://kakoune.org/)
+- [busybox.net](https://www.busybox.net/)
+- [Plan 9](https://9p.io/plan9/)
+- [Plan 9 Foundation](https://p9f.org/)
+- [Sweet-expressions](https://readable.sourceforge.io/)
+- [t3x.org](https://t3x.org/)
+- [100r.co/site/home.html](https://100r.co/site/home.html)
+- [CMU Speech](http://www.speech.cs.cmu.edu/)
+- [owickstrom.github.io/the-monospace-web](https://owickstrom.github.io/the-monospace-web/)
 ### Learning Resources
 
 #### Computing
@@ -351,21 +366,6 @@
 - [Math at Andrews University](https://www.youtube.com/@MathatAndrews/playlists)
 - [CrashCourse](https://www.youtube.com/@crashcourse/playlists)
 - [METU OpenCourseWare](https://www.youtube.com/@METUOpenCourseWare/playlists)
-### Projects
-
-- [beyondloom.com](https://beyondloom.com/)
-- [bigsky.software](https://bigsky.software/)
-- [BQN](https://mlochbaum.github.io/BQN/)
-- [Suckless](https://suckless.org/philosophy/)
-- [kakoune.org](https://kakoune.org/)
-- [busybox.net](https://www.busybox.net/)
-- [Plan 9](https://9p.io/plan9/)
-- [Plan 9 Foundation](https://p9f.org/)
-- [Sweet-expressions](https://readable.sourceforge.io/)
-- [t3x.org](https://t3x.org/)
-- [100r.co/site/home.html](https://100r.co/site/home.html)
-- [CMU Speech](http://www.speech.cs.cmu.edu/)
-- [owickstrom.github.io/the-monospace-web](https://owickstrom.github.io/the-monospace-web/)
 ### Interactives
 
 - [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)

@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:21:20 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:21:30 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -399,6 +399,71 @@
       <title>planet.scheme.org</title>
       <link>https://planet.scheme.org/</link>
       <category>Bookmarks Bar / Articles &amp; Websites</category>
+    </item>
+    <item>
+      <title>beyondloom.com</title>
+      <link>https://beyondloom.com/</link>
+      <category>Bookmarks Bar / Projects</category>
+    </item>
+    <item>
+      <title>bigsky.software</title>
+      <link>https://bigsky.software/</link>
+      <category>Bookmarks Bar / Projects</category>
+    </item>
+    <item>
+      <title>BQN</title>
+      <link>https://mlochbaum.github.io/BQN/</link>
+      <category>Bookmarks Bar / Projects</category>
+    </item>
+    <item>
+      <title>Suckless</title>
+      <link>https://suckless.org/philosophy/</link>
+      <category>Bookmarks Bar / Projects</category>
+    </item>
+    <item>
+      <title>kakoune.org</title>
+      <link>https://kakoune.org/</link>
+      <category>Bookmarks Bar / Projects</category>
+    </item>
+    <item>
+      <title>busybox.net</title>
+      <link>https://www.busybox.net/</link>
+      <category>Bookmarks Bar / Projects</category>
+    </item>
+    <item>
+      <title>Plan 9</title>
+      <link>https://9p.io/plan9/</link>
+      <category>Bookmarks Bar / Projects</category>
+    </item>
+    <item>
+      <title>Plan 9 Foundation</title>
+      <link>https://p9f.org/</link>
+      <category>Bookmarks Bar / Projects</category>
+    </item>
+    <item>
+      <title>Sweet-expressions</title>
+      <link>https://readable.sourceforge.io/</link>
+      <category>Bookmarks Bar / Projects</category>
+    </item>
+    <item>
+      <title>t3x.org</title>
+      <link>https://t3x.org/</link>
+      <category>Bookmarks Bar / Projects</category>
+    </item>
+    <item>
+      <title>100r.co/site/home.html</title>
+      <link>https://100r.co/site/home.html</link>
+      <category>Bookmarks Bar / Projects</category>
+    </item>
+    <item>
+      <title>CMU Speech</title>
+      <link>http://www.speech.cs.cmu.edu/</link>
+      <category>Bookmarks Bar / Projects</category>
+    </item>
+    <item>
+      <title>owickstrom.github.io/the-monospace-web</title>
+      <link>https://owickstrom.github.io/the-monospace-web/</link>
+      <category>Bookmarks Bar / Projects</category>
     </item>
     <item>
       <title>Teach Yourself Computer Science</title>
@@ -1639,71 +1704,6 @@
       <title>METU OpenCourseWare</title>
       <link>https://www.youtube.com/@METUOpenCourseWare/playlists</link>
       <category>Bookmarks Bar / YouTube Channels</category>
-    </item>
-    <item>
-      <title>beyondloom.com</title>
-      <link>https://beyondloom.com/</link>
-      <category>Bookmarks Bar / Projects</category>
-    </item>
-    <item>
-      <title>bigsky.software</title>
-      <link>https://bigsky.software/</link>
-      <category>Bookmarks Bar / Projects</category>
-    </item>
-    <item>
-      <title>BQN</title>
-      <link>https://mlochbaum.github.io/BQN/</link>
-      <category>Bookmarks Bar / Projects</category>
-    </item>
-    <item>
-      <title>Suckless</title>
-      <link>https://suckless.org/philosophy/</link>
-      <category>Bookmarks Bar / Projects</category>
-    </item>
-    <item>
-      <title>kakoune.org</title>
-      <link>https://kakoune.org/</link>
-      <category>Bookmarks Bar / Projects</category>
-    </item>
-    <item>
-      <title>busybox.net</title>
-      <link>https://www.busybox.net/</link>
-      <category>Bookmarks Bar / Projects</category>
-    </item>
-    <item>
-      <title>Plan 9</title>
-      <link>https://9p.io/plan9/</link>
-      <category>Bookmarks Bar / Projects</category>
-    </item>
-    <item>
-      <title>Plan 9 Foundation</title>
-      <link>https://p9f.org/</link>
-      <category>Bookmarks Bar / Projects</category>
-    </item>
-    <item>
-      <title>Sweet-expressions</title>
-      <link>https://readable.sourceforge.io/</link>
-      <category>Bookmarks Bar / Projects</category>
-    </item>
-    <item>
-      <title>t3x.org</title>
-      <link>https://t3x.org/</link>
-      <category>Bookmarks Bar / Projects</category>
-    </item>
-    <item>
-      <title>100r.co/site/home.html</title>
-      <link>https://100r.co/site/home.html</link>
-      <category>Bookmarks Bar / Projects</category>
-    </item>
-    <item>
-      <title>CMU Speech</title>
-      <link>http://www.speech.cs.cmu.edu/</link>
-      <category>Bookmarks Bar / Projects</category>
-    </item>
-    <item>
-      <title>owickstrom.github.io/the-monospace-web</title>
-      <link>https://owickstrom.github.io/the-monospace-web/</link>
-      <category>Bookmarks Bar / Projects</category>
     </item>
     <item>
       <title>Algorithm Visualizations</title>
