@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:16:39.074Z
+> Last synced: 2027-01-01T13:18:22.504Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -174,6 +174,7 @@
 - [MIT 18.S096 Topics in Mathematics with Applications in Finance](https://www.youtube.com/playlist?list=PLUl4u3cNGP63ctJIEC1UnZ0btsphnnoHR)
 - [Discrete Math - Intermation](https://www.youtube.com/playlist?list=PLxfrSxK7P38VHx7soDRSxmJd49xijfEiH)
 - [Math Puzzles](https://www.cut-the-knot.org/content.shtml)
+- [Probability & Statistics - Seeing Theory](https://seeing-theory.brown.edu/)
 #### Linux
 
 - [Linux for Programmers Series #1](https://www.youtube.com/watch?v=w4W2IqFCiQE&list=PLTnRtjQN5iea6LlzIpcX5M4Av4JBPEiHm)
@@ -267,7 +268,6 @@
 - [flexboxfroggy.com](https://flexboxfroggy.com/)
 - [nandgame.com](https://nandgame.com/)
 - [photopea.com](https://www.photopea.com/)
-- [seeing-theory.brown.edu](https://seeing-theory.brown.edu/)
 - [spritepaint.com](https://spritepaint.com/)
 - [Kid Pix](https://archive.org/details/KID_PIX_DOS)
 - [delopsu.com/draw](https://www.delopsu.com/draw)

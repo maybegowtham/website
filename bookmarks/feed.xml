@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:16:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:18:22 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -771,6 +771,11 @@
       <category>Bookmarks Bar / GOATed Guides / Math</category>
     </item>
     <item>
+      <title>Probability &amp; Statistics - Seeing Theory</title>
+      <link>https://seeing-theory.brown.edu/</link>
+      <category>Bookmarks Bar / GOATed Guides / Math</category>
+    </item>
+    <item>
       <title>Linux for Programmers Series #1</title>
       <link>https://www.youtube.com/watch?v=w4W2IqFCiQE&amp;list=PLTnRtjQN5iea6LlzIpcX5M4Av4JBPEiHm</link>
       <category>Bookmarks Bar / GOATed Guides / Linux</category>
@@ -1193,11 +1198,6 @@
     <item>
       <title>photopea.com</title>
       <link>https://www.photopea.com/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>seeing-theory.brown.edu</title>
-      <link>https://seeing-theory.brown.edu/</link>
       <category>Bookmarks Bar / GOATed Web Apps</category>
     </item>
     <item>
