@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:26:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:26:30 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1086,6 +1086,11 @@
       <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
     </item>
     <item>
+      <title>https://gfredericks.com/</title>
+      <link>https://gfredericks.com/</link>
+      <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
+    </item>
+    <item>
       <title>beyondloom.com</title>
       <link>https://beyondloom.com/</link>
       <category>Bookmarks Bar / GOATed Projects</category>
@@ -1786,16 +1791,6 @@
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>
-      <title>gfredericks things</title>
-      <link>http://gfredericks.com/things</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>https://gfredericks.com/</title>
-      <link>https://gfredericks.com/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
       <title>thinkzone.wlonk.com</title>
       <link>https://thinkzone.wlonk.com/</link>
       <category>Bookmarks Bar / Misc</category>
@@ -1808,31 +1803,6 @@
     <item>
       <title>ioccc.org</title>
       <link>https://www.ioccc.org/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>http.dog</title>
-      <link>https://http.dog/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>httpcats</title>
-      <link>https://httpcats.com/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>httpducks</title>
-      <link>https://httpducks.com/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>httpgoats</title>
-      <link>https://httpgoats.com/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>http.pizza</title>
-      <link>https://http.pizza/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>

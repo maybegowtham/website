@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:26:16.844Z
+> Last synced: 2027-01-01T13:26:30.136Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -239,6 +239,7 @@
 - [Life & Computing Science](https://alhassy.com/)
 - [floodgap.com](https://www.floodgap.com/)
 - [xkcd.com](https://xkcd.com/)
+- [https://gfredericks.com/](https://gfredericks.com/)
 ### GOATed Projects
 
 - [beyondloom.com](https://beyondloom.com/)
@@ -389,16 +390,9 @@
 - [Tao Te Ching (Terebess)](https://terebess.hu/english/tao/_index.html)
 - [fivebooks.com](https://fivebooks.com/)
 - [sigplan.org](https://www.sigplan.org/)
-- [gfredericks things](http://gfredericks.com/things)
-- [https://gfredericks.com/](https://gfredericks.com/)
 - [thinkzone.wlonk.com](https://thinkzone.wlonk.com/)
 - [The Histomap](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~200375~3001080:The-Histomap-#)
 - [ioccc.org](https://www.ioccc.org/)
-- [http.dog](https://http.dog/)
-- [httpcats](https://httpcats.com/)
-- [httpducks](https://httpducks.com/)
-- [httpgoats](https://httpgoats.com/)
-- [http.pizza](https://http.pizza/)
 - [simulationcorner.net](https://simulationcorner.net/)
 - [Podcast episodes (Buzzsprout)](https://www.buzzsprout.com/2363521/episodes)
 - [letsgetcreative.today](https://letsgetcreative.today/)
