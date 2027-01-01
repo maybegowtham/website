@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:11:20 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:12:02 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1831,7 +1831,7 @@
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>
-      <title>Home | Laws of UX</title>
+      <title>Laws of UX</title>
       <link>https://lawsofux.com/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>

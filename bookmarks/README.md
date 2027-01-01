@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:11:20.299Z
+> Last synced: 2027-01-01T14:12:02.895Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -398,7 +398,7 @@
 - [fivebooks.com](https://fivebooks.com/)
 - [World History Map](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~200375~3001080:The-Histomap-#)
 - [C Obfuscation Contest](https://www.ioccc.org/)
-- [Home | Laws of UX](https://lawsofux.com/)
+- [Laws of UX](https://lawsofux.com/)
 - [Very Short Introductions (New College, Oxford)](https://www.new.ox.ac.uk/very-short-introductions#:~:text=A%20collection%20of%20over%20600%20Very%20Short%20Introductions&text=Published%20by%20Oxford%20University%20Press,very%20wide%20range%20of%20subjects)
 - [Harvard — Justice with Michael Sandel](https://www.youtube.com/playlist?list=PL30C13C91CFFEFEA6)
 - [The Story of “Civilization”](https://www.youtube.com/playlist?list=PLREQ8S3NPaQvNTsYrqph8T4hn7KAHb1si)
