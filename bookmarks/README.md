@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:06:20.376Z
+> Last synced: 2027-01-01T13:06:59.286Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -373,6 +373,7 @@
 - [Michael Penn — math channel](https://www.youtube.com/@MichaelPennMath/)
 - [Math for Thought — math channel](https://www.youtube.com/@MathforThought/playlists)
 - [Math at Andrews University — channel](https://www.youtube.com/@MathatAndrews/playlists)
+- [Discrete Math - YouTube](https://www.youtube.com/playlist?list=PLxfrSxK7P38VHx7soDRSxmJd49xijfEiH)
 ### Misc
 
 - [ycombinator.com](https://ycombinator.com/)
