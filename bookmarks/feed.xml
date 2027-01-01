@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:37:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:38:24 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -128,11 +128,6 @@
     <item>
       <title>swtch.com</title>
       <link>https://swtch.com/</link>
-      <category>Bookmarks Bar / People &amp; Websites</category>
-    </item>
-    <item>
-      <title>jetbundle.github.io/computation</title>
-      <link>https://jetbundle.github.io/computation</link>
       <category>Bookmarks Bar / People &amp; Websites</category>
     </item>
     <item>
@@ -1258,6 +1253,11 @@
     <item>
       <title>Lectern.tv — University Course Collection</title>
       <link>https://lectern.tv/courses</link>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
+    </item>
+    <item>
+      <title>jetbundle.github.io/computation</title>
+      <link>https://jetbundle.github.io/computation</link>
       <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>

@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:37:34.189Z
+> Last synced: 2027-01-01T14:38:24.397Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -35,7 +35,6 @@
 - [cat-v.org](https://cat-v.org/)
 - [The Lambda Papers](https://en.wikisource.org/wiki/Lambda_Papers)
 - [swtch.com](https://swtch.com/)
-- [jetbundle.github.io/computation](https://jetbundle.github.io/computation)
 - [norvig.com](https://www.norvig.com/)
 - [joelonsoftware.com](https://www.joelonsoftware.com/)
 - [danluu.com](https://danluu.com/)
@@ -271,6 +270,7 @@
 - [Build Your Own Text Editor (kilo)](https://viewsourcecode.org/snaptoken/kilo/)
 - [Handmade Hero — Episode Guide](https://guide.handmadehero.org/)
 - [Lectern.tv — University Course Collection](https://lectern.tv/courses)
+- [jetbundle.github.io/computation](https://jetbundle.github.io/computation)
 #### Programming Languages
 
 - [Software Foundations](https://softwarefoundations.cis.upenn.edu/)
