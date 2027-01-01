@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:33:27.970Z
+> Last synced: 2027-01-01T12:33:57.033Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -60,7 +60,7 @@
 - [MIT 6.004 Computation Structures](https://www.youtube.com/playlist?list=PLDSlqjcPpoL64CJdF0Qee5oWqGS6we_Yu)
 - [MIT 6.033 Computer System Engineering](https://www.youtube.com/playlist?list=PL6535748F59DCA484)
 - [Stanford — Programming Paradigms](https://www.youtube.com/playlist?list=PL9D558D49CA734A02)
-- [NetworkChuck — FREE CCNA: What is a Network?](https://www.youtube.com/watch?v=S7MNX_UD7vY&list=PLIhvC56v63IJVXv0GJcl9vO5Z6znCVb1P)
+- [NetworkChuck — FREE CCNA](https://www.youtube.com/playlist?list=PLIhvC56v63IJVXv0GJcl9vO5Z6znCVb1P)
 - [MIT 6.824 Distributed Systems](https://www.youtube.com/playlist?list=PLrw6a1wE39_tb2fErI4-WkMbsvGQk9_UB)
 - [CS50&#x27;s Introduction to Databases with SQL](https://www.youtube.com/playlist?list=PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0)
 - [CMU Intro to Database Systems (15-445/645)](https://www.youtube.com/playlist?list=PLSE8ODhjZXjaKScG3l0nuOiDTTqpfnWFf)
