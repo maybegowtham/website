@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:24:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:26:16 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1788,6 +1788,11 @@
     <item>
       <title>gfredericks things</title>
       <link>http://gfredericks.com/things</link>
+      <category>Bookmarks Bar / Misc</category>
+    </item>
+    <item>
+      <title>https://gfredericks.com/</title>
+      <link>https://gfredericks.com/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>
