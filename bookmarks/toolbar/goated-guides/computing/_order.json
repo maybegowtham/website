@@ -52,5 +52,9 @@
   "goalkicker-free-programming-books_1aq5.json",
   "intermation-cs-it-channel_18qh.json",
   "computer-musings-donald-knuth_sjpw.json",
-  "build-your-own-codingchallenges_qva3.json"
+  "build-your-own-codingchallenges_qva3.json",
+  {
+    "dir": "programming-languages",
+    "title": "Programming Languages"
+  }
 ]
