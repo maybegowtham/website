@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T14:07:45.829Z
+> Last synced: 2027-01-01T14:07:53.859Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -392,7 +392,6 @@
 - [https://asciiflow.com/](https://asciiflow.com/)
 ### Misc
 
-- [ycombinator.com](https://ycombinator.com/)
 - [Ian Stewart (Goodreads)](https://www.goodreads.com/author/list/10336.Ian_Stewart)
 - [Theoni Pappas (Goodreads)](https://www.goodreads.com/author/list/66661.Theoni_Pappas)
 - [fivebooks.com](https://fivebooks.com/)
