@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:19:33 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:19:53 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -811,36 +811,6 @@
       <category>Bookmarks Bar / GOATed Guides / Linux</category>
     </item>
     <item>
-      <title>Algorithm Visualizations</title>
-      <link>https://www.cs.usfca.edu/~galles/visualization/Algorithms.html</link>
-      <category>Bookmarks Bar / GOATed Guides / Interactives</category>
-    </item>
-    <item>
-      <title>redblobgames.com</title>
-      <link>https://www.redblobgames.com/</link>
-      <category>Bookmarks Bar / GOATed Guides / Interactives</category>
-    </item>
-    <item>
-      <title>flexboxfroggy.com</title>
-      <link>https://flexboxfroggy.com/</link>
-      <category>Bookmarks Bar / GOATed Guides / Interactives</category>
-    </item>
-    <item>
-      <title>nandgame.com</title>
-      <link>https://nandgame.com/</link>
-      <category>Bookmarks Bar / GOATed Guides / Interactives</category>
-    </item>
-    <item>
-      <title>tixy.land</title>
-      <link>https://tixy.land/</link>
-      <category>Bookmarks Bar / GOATed Guides / Interactives</category>
-    </item>
-    <item>
-      <title>godbolt.org</title>
-      <link>https://godbolt.org/</link>
-      <category>Bookmarks Bar / GOATed Guides / Interactives</category>
-    </item>
-    <item>
       <title>grugbrain.dev</title>
       <link>https://grugbrain.dev/</link>
       <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
@@ -1164,6 +1134,36 @@
       <title>CMU Speech</title>
       <link>http://www.speech.cs.cmu.edu/</link>
       <category>Bookmarks Bar / GOATed Projects</category>
+    </item>
+    <item>
+      <title>Algorithm Visualizations</title>
+      <link>https://www.cs.usfca.edu/~galles/visualization/Algorithms.html</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
+      <title>redblobgames.com</title>
+      <link>https://www.redblobgames.com/</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
+      <title>flexboxfroggy.com</title>
+      <link>https://flexboxfroggy.com/</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
+      <title>nandgame.com</title>
+      <link>https://nandgame.com/</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
+      <title>tixy.land</title>
+      <link>https://tixy.land/</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
+      <title>godbolt.org</title>
+      <link>https://godbolt.org/</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
     </item>
     <item>
       <title>terminal.sexy</title>

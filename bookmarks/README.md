@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:19:33.781Z
+> Last synced: 2027-01-01T13:19:53.220Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -182,14 +182,6 @@
 - [OSDev Wiki](https://wiki.osdev.org/Expanded_Main_Page)
 - [learngitbranching.js.org](https://learngitbranching.js.org/)
 - [OverTheWire: Bandit](https://overthewire.org/wargames/bandit/)
-#### Interactives
-
-- [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
-- [redblobgames.com](https://www.redblobgames.com/)
-- [flexboxfroggy.com](https://flexboxfroggy.com/)
-- [nandgame.com](https://nandgame.com/)
-- [tixy.land](https://tixy.land/)
-- [godbolt.org](https://godbolt.org/)
 ### GOATed Articles & Websites
 
 - [grugbrain.dev](https://grugbrain.dev/)
@@ -259,6 +251,14 @@
 - [t3x.org](https://t3x.org/)
 - [100r.co/site/home.html](https://100r.co/site/home.html)
 - [CMU Speech](http://www.speech.cs.cmu.edu/)
+### GOATed Interactives
+
+- [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
+- [redblobgames.com](https://www.redblobgames.com/)
+- [flexboxfroggy.com](https://flexboxfroggy.com/)
+- [nandgame.com](https://nandgame.com/)
+- [tixy.land](https://tixy.land/)
+- [godbolt.org](https://godbolt.org/)
 ### GOATed Web Apps
 
 - [terminal.sexy](https://terminal.sexy/)
