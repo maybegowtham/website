@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:08:25.709Z
+> Last synced: 2027-01-01T13:08:45.653Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -83,7 +83,7 @@
 - [Writing 2D Games in C using SDL](https://www.youtube.com/watch?v=yFLa3ln16w0)
 - [GoalKicker — Programming Cheatsheets](http://goalkicker.com/)
 - [Computer Musings — Donald Knuth](https://www.youtube.com/playlist?list=PLoROMvodv4rNMsVRnSJ44WuwbminUqXX2)
-- [Build your own (codingchallenges)](https://codingchallenges.fyi/)
+- [Build Your Own (codingchallenges)](https://codingchallenges.fyi/)
 - [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x#build-your-own-git)
 
 ##### Programming Languages
