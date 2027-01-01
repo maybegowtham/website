@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T12:31:28.345Z
+> Last synced: 2027-01-01T12:31:49.851Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -79,7 +79,7 @@
 - [CS50W — Web Programming](https://www.youtube.com/watch?v=Nn7EX3zkGUo&list=PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu)
 - [Mastering Python Libraries](https://www.youtube.com/playlist?list=PLkdGijFCNuVm4IfZlsZPEt4fPJHfl-0g5)
 - [Nature of Code](https://natureofcode.com/)
-- [CS50&#x27;s Introduction to Game Development](https://www.youtube.com/playlist?list=PLhQjrBD2T383Vx9-4vJYFsJbvZ_D17Qzh)
+- [CS50's Introduction to Game Development](https://www.youtube.com/playlist?list=PLhQjrBD2T383Vx9-4vJYFsJbvZ_D17Qzh)
 - [Writing 2D Games in C using SDL](https://www.youtube.com/watch?v=yFLa3ln16w0)
 - [GoalKicker — Free Programming Books](http://goalkicker.com/)
 - [Intermation — CS/IT channel](https://www.youtube.com/@Intermation/playlists)
