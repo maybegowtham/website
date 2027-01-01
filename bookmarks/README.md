@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:37:46.450Z
+> Last synced: 2027-01-01T13:38:03.595Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -88,6 +88,7 @@
 - [Building an OS — nanobyte](https://www.youtube.com/playlist?list=PLFjM7v6KGMpiH2G-kT781ByCNC_0pKpPN)
 - [Build Your Own Text Editor (kilo)](https://viewsourcecode.org/snaptoken/kilo/)
 - [Handmade Hero — Episode Guide](https://guide.handmadehero.org/)
+- [Lectern.tv — University Course Collection](https://lectern.tv/courses)
 
 ##### Programming Languages
 
@@ -404,7 +405,6 @@
 - [dl.acm.org](https://dl.acm.org/)
 - [Home | Laws of UX](https://lawsofux.com/)
 - [Very Short Introductions (New College, Oxford)](https://www.new.ox.ac.uk/very-short-introductions#:~:text=A%20collection%20of%20over%20600%20Very%20Short%20Introductions&text=Published%20by%20Oxford%20University%20Press,very%20wide%20range%20of%20subjects)
-- [Lectern.tv — University Course Collection](https://lectern.tv/courses)
 - [Harvard — Justice with Michael Sandel](https://www.youtube.com/playlist?list=PL30C13C91CFFEFEA6)
 - [The Story of “Civilization”](https://www.youtube.com/playlist?list=PLREQ8S3NPaQvNTsYrqph8T4hn7KAHb1si)
 - [MIT 9.00SC Introduction to Psychology](https://www.youtube.com/playlist?list=PL44ABC9278E2EE706)
