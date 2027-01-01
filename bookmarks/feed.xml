@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:42:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:42:39 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1726,6 +1726,11 @@
       <category>Bookmarks Bar / GOATed Interactives</category>
     </item>
     <item>
+      <title>phet.colorado.edu</title>
+      <link>https://phet.colorado.edu/</link>
+      <category>Bookmarks Bar / GOATed Interactives</category>
+    </item>
+    <item>
       <title>terminal.sexy</title>
       <link>https://terminal.sexy/</link>
       <category>Bookmarks Bar / GOATed Web Apps</category>
@@ -1733,11 +1738,6 @@
     <item>
       <title>pranx.com</title>
       <link>https://pranx.com/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>phet.colorado.edu</title>
-      <link>https://phet.colorado.edu/</link>
       <category>Bookmarks Bar / GOATed Web Apps</category>
     </item>
     <item>
