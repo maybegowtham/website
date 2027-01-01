@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:18:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:19:13 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -821,6 +821,16 @@
       <category>Bookmarks Bar / GOATed Guides / Interactives</category>
     </item>
     <item>
+      <title>flexboxfroggy.com</title>
+      <link>https://flexboxfroggy.com/</link>
+      <category>Bookmarks Bar / GOATed Guides / Interactives</category>
+    </item>
+    <item>
+      <title>nandgame.com</title>
+      <link>https://nandgame.com/</link>
+      <category>Bookmarks Bar / GOATed Guides / Interactives</category>
+    </item>
+    <item>
       <title>grugbrain.dev</title>
       <link>https://grugbrain.dev/</link>
       <category>Bookmarks Bar / GOATed Articles &amp; Websites</category>
@@ -1183,16 +1193,6 @@
     <item>
       <title>pulse.berklee.edu/scales</title>
       <link>https://pulse.berklee.edu/scales/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>flexboxfroggy.com</title>
-      <link>https://flexboxfroggy.com/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>nandgame.com</title>
-      <link>https://nandgame.com/</link>
       <category>Bookmarks Bar / GOATed Web Apps</category>
     </item>
     <item>

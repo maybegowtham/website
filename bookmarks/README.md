@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:18:57.111Z
+> Last synced: 2027-01-01T13:19:13.798Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -186,6 +186,8 @@
 
 - [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
 - [redblobgames.com](https://www.redblobgames.com/)
+- [flexboxfroggy.com](https://flexboxfroggy.com/)
+- [nandgame.com](https://nandgame.com/)
 ### GOATed Articles & Websites
 
 - [grugbrain.dev](https://grugbrain.dev/)
@@ -265,8 +267,6 @@
 - [phet.colorado.edu](https://phet.colorado.edu/)
 - [Mathigon Timeline](https://mathigon.org/timeline)
 - [pulse.berklee.edu/scales](https://pulse.berklee.edu/scales/)
-- [flexboxfroggy.com](https://flexboxfroggy.com/)
-- [nandgame.com](https://nandgame.com/)
 - [photopea.com](https://www.photopea.com/)
 - [spritepaint.com](https://spritepaint.com/)
 - [Kid Pix](https://archive.org/details/KID_PIX_DOS)
