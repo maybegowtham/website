@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 12:59:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:06:20 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -351,7 +351,7 @@
       <category>Bookmarks Bar / GOATed Guides / Computing</category>
     </item>
     <item>
-      <title>GoalKicker — Free Programming Books</title>
+      <title>GoalKicker — Programming Cheatsheets</title>
       <link>http://goalkicker.com/</link>
       <category>Bookmarks Bar / GOATed Guides / Computing</category>
     </item>
