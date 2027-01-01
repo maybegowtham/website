@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:09:41.964Z
+> Last synced: 2027-01-01T13:09:56.440Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -172,6 +172,7 @@
 - [GNU Autoconf Manual — Portable Shell](https://www.gnu.org/savannah-checkouts/gnu/autoconf/manual/autoconf-2.72/html_node/Portable-Shell.html)
 - [OSDev Wiki](https://wiki.osdev.org/Expanded_Main_Page)
 - [learngitbranching.js.org](https://learngitbranching.js.org/)
+- [OverTheWire: Bandit](https://overthewire.org/wargames/bandit/)
 ### GOATed Articles & Websites
 
 - [grugbrain.dev](https://grugbrain.dev/)

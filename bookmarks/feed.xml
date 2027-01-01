@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:09:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:09:56 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -768,6 +768,11 @@
     <item>
       <title>learngitbranching.js.org</title>
       <link>https://learngitbranching.js.org/</link>
+      <category>Bookmarks Bar / GOATed Guides / Linux</category>
+    </item>
+    <item>
+      <title>OverTheWire: Bandit</title>
+      <link>https://overthewire.org/wargames/bandit/</link>
       <category>Bookmarks Bar / GOATed Guides / Linux</category>
     </item>
     <item>
