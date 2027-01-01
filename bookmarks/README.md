@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:12:22.259Z
+> Last synced: 2027-01-01T13:12:45.210Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -251,9 +251,6 @@
 - [CMU Speech](http://www.speech.cs.cmu.edu/)
 ### GOATed Web Apps
 
-- [app.diagrams.net](https://app.diagrams.net/)
-- [imgflip.com](https://imgflip.com/)
-- [myinstants.com](https://www.myinstants.com/)
 - [projecteuler.net](https://projecteuler.net/)
 - [Algorithm Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
 - [godbolt.org](https://godbolt.org/)

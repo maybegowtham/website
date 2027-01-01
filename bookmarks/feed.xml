@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:12:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:12:45 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1134,21 +1134,6 @@
       <title>CMU Speech</title>
       <link>http://www.speech.cs.cmu.edu/</link>
       <category>Bookmarks Bar / GOATed Projects</category>
-    </item>
-    <item>
-      <title>app.diagrams.net</title>
-      <link>https://app.diagrams.net/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>imgflip.com</title>
-      <link>https://imgflip.com/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
-    </item>
-    <item>
-      <title>myinstants.com</title>
-      <link>https://www.myinstants.com/</link>
-      <category>Bookmarks Bar / GOATed Web Apps</category>
     </item>
     <item>
       <title>projecteuler.net</title>
