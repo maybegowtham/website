@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T13:14:13.769Z
+> Last synced: 2027-01-01T13:14:52.989Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -122,6 +122,8 @@
 - [usaco.guide](https://usaco.guide/)
 - [adventofcode.com](https://adventofcode.com/)
 - [projecteuler.net](https://projecteuler.net/)
+##### Visualizations
+
 #### Math
 
 - [Evan Chen — The Napkin Project](https://web.evanchen.cc/napkin.html)
