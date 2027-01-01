@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:06:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:07:07 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1803,11 +1803,6 @@
     <item>
       <title>planet.scheme.org</title>
       <link>https://planet.scheme.org/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>automa.triapul.cz</title>
-      <link>https://automa.triapul.cz/</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>
