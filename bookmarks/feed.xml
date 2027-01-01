@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:53:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:56:02 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1818,11 +1818,6 @@
     <item>
       <title>schemeworkshop.org</title>
       <link>https://www.schemeworkshop.org/</link>
-      <category>Bookmarks Bar / Misc</category>
-    </item>
-    <item>
-      <title>Tao Te Ching (Terebess)</title>
-      <link>https://terebess.hu/english/tao/_index.html</link>
       <category>Bookmarks Bar / Misc</category>
     </item>
     <item>
