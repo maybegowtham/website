@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Sat, 02 Jan 2027 13:28:55 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:29:12 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1313,6 +1313,11 @@
     <item>
       <title>Physically Based Rendering: From Theory to Implementation</title>
       <link>https://pbr-book.org/4ed/contents</link>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
+    </item>
+    <item>
+      <title>Michael Abrash’s Graphics Programming Black Book, Special Edition</title>
+      <link>https://www.jagregory.com/abrash-black-book/</link>
       <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
