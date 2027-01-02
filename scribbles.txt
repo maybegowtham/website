@@ -231,10 +231,6 @@ I might be the latter.
 
 The internet is already filled to the brim with slop. future generations are damned.
 
-What is a juice bottle?
-A juice bottle is a juice bottle. This is circular recursion.
-A juice bottle is an empty bottle filled with juice. BOOM recursion
-
 programmers need to be narcissistic??
 
 The more convoluted the program is, the easier it is for bugs to creep in
