@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-02T19:07:13.900Z
+> Last synced: 2027-01-02T19:07:25.567Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -84,6 +84,7 @@
 - [Questions & Answers: 3](https://www.crockford.com/qa3.html)
 - [Beej's Web Page](https://beej.us/)
 - [Adam Milazzo's Website - Adam Milazzo's Personal Site](https://www.adammil.net/index.html)
+- [Bret Victor](https://worrydream.com/)
 ### Articles
 
 - [grugbrain.dev](https://grugbrain.dev/)
@@ -288,7 +289,6 @@
 - [Programming Paradigms - COMP26020 Part 1: C Programming](https://olivierpierre.github.io/comp26020/01-programming-paradigms.html)
 - [WebAssembly from the Ground Up](https://wasmgroundup.com/)
 - [Makefile Tutorial By Example](https://makefiletutorial.com/)
-- [Bret Victor, human being](https://worrydream.com/)
 #### Programming Languages
 
 - [Software Foundations](https://softwarefoundations.cis.upenn.edu/)
