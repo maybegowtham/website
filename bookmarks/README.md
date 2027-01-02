@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-02T13:22:22.870Z
+> Last synced: 2027-01-02T13:23:39.670Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -280,6 +280,7 @@
 - [Game Programming Patterns](https://gameprogrammingpatterns.com/)
 - [Learn to Code HTML & CSS - Beginner & Advanced](https://learn.shayhowe.com/)
 - [Real-Time Rendering Resources](https://www.realtimerendering.com/)
+- [3D Math Primer for Graphics and Game Development](https://gamemath.com/)
 #### Programming Languages
 
 - [Software Foundations](https://softwarefoundations.cis.upenn.edu/)

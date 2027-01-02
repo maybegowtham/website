@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Sat, 02 Jan 2027 13:22:22 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:23:39 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1303,6 +1303,11 @@
     <item>
       <title>Real-Time Rendering Resources</title>
       <link>https://www.realtimerendering.com/</link>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
+    </item>
+    <item>
+      <title>3D Math Primer for Graphics and Game Development</title>
+      <link>https://gamemath.com/</link>
       <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
