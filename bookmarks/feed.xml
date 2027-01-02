@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Sat, 02 Jan 2027 13:05:39 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:22:22 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1298,6 +1298,11 @@
     <item>
       <title>Learn to Code HTML &amp; CSS - Beginner &amp; Advanced</title>
       <link>https://learn.shayhowe.com/</link>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
+    </item>
+    <item>
+      <title>Real-Time Rendering Resources</title>
+      <link>https://www.realtimerendering.com/</link>
       <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>

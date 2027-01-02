@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-02T13:05:39.551Z
+> Last synced: 2027-01-02T13:22:22.870Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -279,6 +279,7 @@
 - [The Fuzzing Book](https://www.fuzzingbook.org/)
 - [Game Programming Patterns](https://gameprogrammingpatterns.com/)
 - [Learn to Code HTML & CSS - Beginner & Advanced](https://learn.shayhowe.com/)
+- [Real-Time Rendering Resources](https://www.realtimerendering.com/)
 #### Programming Languages
 
 - [Software Foundations](https://softwarefoundations.cis.upenn.edu/)
