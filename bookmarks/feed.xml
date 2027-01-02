@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Sat, 02 Jan 2027 14:13:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:43:49 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1338,6 +1338,11 @@
     <item>
       <title>WebAssembly from the Ground Up</title>
       <link>https://wasmgroundup.com/</link>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
+    </item>
+    <item>
+      <title>Makefile Tutorial By Example</title>
+      <link>https://makefiletutorial.com/</link>
       <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
