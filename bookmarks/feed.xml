@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Sat, 02 Jan 2027 13:29:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:30:41 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1323,6 +1323,11 @@
     <item>
       <title>Symmetric Shadowcasting</title>
       <link>https://www.albertford.com/shadowcasting/</link>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
+    </item>
+    <item>
+      <title>Programming Paradigms - COMP26020 Part 1: C Programming</title>
+      <link>https://olivierpierre.github.io/comp26020/01-programming-paradigms.html</link>
       <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
