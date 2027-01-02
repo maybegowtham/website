@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Sat, 02 Jan 2027 09:36:14 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:36:24 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -368,11 +368,6 @@
     <item>
       <title>Beej&apos;s Web Page</title>
       <link>https://beej.us/</link>
-      <category>Bookmarks Bar / People &amp; Websites</category>
-    </item>
-    <item>
-      <title>Beej&apos;s Guides</title>
-      <link>https://beej.us/guide/</link>
       <category>Bookmarks Bar / People &amp; Websites</category>
     </item>
     <item>
@@ -1278,6 +1273,11 @@
     <item>
       <title>jetbundle.github.io/computation</title>
       <link>https://jetbundle.github.io/computation</link>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
+    </item>
+    <item>
+      <title>Beej&apos;s Guides</title>
+      <link>https://beej.us/guide/</link>
       <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>

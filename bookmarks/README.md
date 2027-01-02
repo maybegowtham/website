@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-02T09:36:14.223Z
+> Last synced: 2027-01-02T09:36:24.658Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -83,7 +83,6 @@
 - [Brendan Eich](https://brendaneich.com/)
 - [Questions & Answers: 3](https://www.crockford.com/qa3.html)
 - [Beej's Web Page](https://beej.us/)
-- [Beej's Guides](https://beej.us/guide/)
 ### Articles
 
 - [grugbrain.dev](https://grugbrain.dev/)
@@ -275,6 +274,7 @@
 - [Handmade Hero — Episode Guide](https://guide.handmadehero.org/)
 - [Lectern.tv — University Course Collection](https://lectern.tv/courses)
 - [jetbundle.github.io/computation](https://jetbundle.github.io/computation)
+- [Beej's Guides](https://beej.us/guide/)
 #### Programming Languages
 
 - [Software Foundations](https://softwarefoundations.cis.upenn.edu/)
