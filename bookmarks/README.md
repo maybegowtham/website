@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-02T09:36:24.658Z
+> Last synced: 2027-01-02T12:34:40.388Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -275,6 +275,7 @@
 - [Lectern.tv — University Course Collection](https://lectern.tv/courses)
 - [jetbundle.github.io/computation](https://jetbundle.github.io/computation)
 - [Beej's Guides](https://beej.us/guide/)
+- [The Modern JavaScript Tutorial](https://javascript.info/)
 #### Programming Languages
 
 - [Software Foundations](https://softwarefoundations.cis.upenn.edu/)

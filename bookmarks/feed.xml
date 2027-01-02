@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Sat, 02 Jan 2027 09:36:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:34:40 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1278,6 +1278,11 @@
     <item>
       <title>Beej&apos;s Guides</title>
       <link>https://beej.us/guide/</link>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
+    </item>
+    <item>
+      <title>The Modern JavaScript Tutorial</title>
+      <link>https://javascript.info/</link>
       <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
