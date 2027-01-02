@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Sat, 02 Jan 2027 13:23:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:27:44 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1703,11 +1703,6 @@
     <item>
       <title>thinkzone.wlonk.com</title>
       <link>https://thinkzone.wlonk.com/</link>
-      <category>Bookmarks Bar / Learning Resources / Math</category>
-    </item>
-    <item>
-      <title>3D Math Primer for Graphics and Game Development</title>
-      <link>https://gamemath.com/</link>
       <category>Bookmarks Bar / Learning Resources / Math</category>
     </item>
     <item>
