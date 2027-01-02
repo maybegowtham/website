@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Sat, 02 Jan 2027 12:35:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:39:20 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1288,6 +1288,11 @@
     <item>
       <title>The Fuzzing Book</title>
       <link>https://www.fuzzingbook.org/</link>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
+    </item>
+    <item>
+      <title>Game Programming Patterns</title>
+      <link>https://gameprogrammingpatterns.com/</link>
       <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
