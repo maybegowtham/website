@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-02T13:28:20.458Z
+> Last synced: 2027-01-02T13:28:55.885Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -281,6 +281,7 @@
 - [Learn to Code HTML & CSS - Beginner & Advanced](https://learn.shayhowe.com/)
 - [Real-Time Rendering Resources](https://www.realtimerendering.com/)
 - [Let's Make a Voxel Engine](https://sites.google.com/site/letsmakeavoxelengine/home?pli=1&authuser=0)
+- [Physically Based Rendering: From Theory to Implementation](https://pbr-book.org/4ed/contents)
 #### Programming Languages
 
 - [Software Foundations](https://softwarefoundations.cis.upenn.edu/)

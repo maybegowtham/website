@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Sat, 02 Jan 2027 13:28:20 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:28:55 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1308,6 +1308,11 @@
     <item>
       <title>Let&apos;s Make a Voxel Engine</title>
       <link>https://sites.google.com/site/letsmakeavoxelengine/home?pli=1&amp;authuser=0</link>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
+    </item>
+    <item>
+      <title>Physically Based Rendering: From Theory to Implementation</title>
+      <link>https://pbr-book.org/4ed/contents</link>
       <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
