@@ -8,12 +8,6 @@ body {
 	box-sizing: border-box;
 }
 
-pre {
-	font-size: min(0.6rem, 1.65vw);
-	overflow: hidden;
-	max-width: 100%;
-}
-
 @media (prefers-color-scheme: dark) {
 	body {
 		background-color: #121212;
