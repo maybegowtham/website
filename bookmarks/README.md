@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-02T14:43:49.011Z
+> Last synced: 2027-01-02T19:07:13.900Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -288,6 +288,7 @@
 - [Programming Paradigms - COMP26020 Part 1: C Programming](https://olivierpierre.github.io/comp26020/01-programming-paradigms.html)
 - [WebAssembly from the Ground Up](https://wasmgroundup.com/)
 - [Makefile Tutorial By Example](https://makefiletutorial.com/)
+- [Bret Victor, human being](https://worrydream.com/)
 #### Programming Languages
 
 - [Software Foundations](https://softwarefoundations.cis.upenn.edu/)

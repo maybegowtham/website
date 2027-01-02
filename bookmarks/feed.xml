@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Sat, 02 Jan 2027 14:43:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 19:07:13 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1343,6 +1343,11 @@
     <item>
       <title>Makefile Tutorial By Example</title>
       <link>https://makefiletutorial.com/</link>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
+    </item>
+    <item>
+      <title>Bret Victor, human being</title>
+      <link>https://worrydream.com/</link>
       <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
