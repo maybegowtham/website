@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-02T13:29:12.474Z
+> Last synced: 2027-01-02T13:29:44.112Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -283,6 +283,7 @@
 - [Let's Make a Voxel Engine](https://sites.google.com/site/letsmakeavoxelengine/home?pli=1&authuser=0)
 - [Physically Based Rendering: From Theory to Implementation](https://pbr-book.org/4ed/contents)
 - [Michael Abrash’s Graphics Programming Black Book, Special Edition](https://www.jagregory.com/abrash-black-book/)
+- [Symmetric Shadowcasting](https://www.albertford.com/shadowcasting/)
 #### Programming Languages
 
 - [Software Foundations](https://softwarefoundations.cis.upenn.edu/)

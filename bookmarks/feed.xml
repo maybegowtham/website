@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Sat, 02 Jan 2027 13:29:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:29:44 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -1318,6 +1318,11 @@
     <item>
       <title>Michael Abrash’s Graphics Programming Black Book, Special Edition</title>
       <link>https://www.jagregory.com/abrash-black-book/</link>
+      <category>Bookmarks Bar / Learning Resources / Computing</category>
+    </item>
+    <item>
+      <title>Symmetric Shadowcasting</title>
+      <link>https://www.albertford.com/shadowcasting/</link>
       <category>Bookmarks Bar / Learning Resources / Computing</category>
     </item>
     <item>
