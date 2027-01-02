@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Sat, 02 Jan 2027 08:45:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:19:24 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -358,6 +358,11 @@
     <item>
       <title>Brendan Eich</title>
       <link>https://brendaneich.com/</link>
+      <category>Bookmarks Bar / People &amp; Websites</category>
+    </item>
+    <item>
+      <title>Questions &amp; Answers: 3</title>
+      <link>https://www.crockford.com/qa3.html</link>
       <category>Bookmarks Bar / People &amp; Websites</category>
     </item>
     <item>

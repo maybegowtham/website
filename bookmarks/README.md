@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-02T08:45:46.002Z
+> Last synced: 2027-01-02T09:19:24.852Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -81,6 +81,7 @@
 - [planet.scheme.org](https://planet.scheme.org/)
 - [Presentations – Brendan Eich](https://brendaneich.com/presentations/)
 - [Brendan Eich](https://brendaneich.com/)
+- [Questions & Answers: 3](https://www.crockford.com/qa3.html)
 ### Articles
 
 - [grugbrain.dev](https://grugbrain.dev/)
