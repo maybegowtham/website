@@ -3,7 +3,7 @@
   <channel>
     <title>Bookmarks</title>
     <description>Bookmarks synced by GitSyncMarks</description>
-    <lastBuildDate>Sat, 02 Jan 2027 13:30:41 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:32:49 GMT</lastBuildDate>
     <generator>GitSyncMarks</generator>
     <item>
       <title>ASCII</title>
@@ -368,6 +368,11 @@
     <item>
       <title>Beej&apos;s Web Page</title>
       <link>https://beej.us/</link>
+      <category>Bookmarks Bar / People &amp; Websites</category>
+    </item>
+    <item>
+      <title>Adam Milazzo&apos;s Website - Adam Milazzo&apos;s Personal Site</title>
+      <link>https://www.adammil.net/index.html</link>
       <category>Bookmarks Bar / People &amp; Websites</category>
     </item>
     <item>
