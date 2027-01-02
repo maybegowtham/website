@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-02T13:32:49.571Z
+> Last synced: 2027-01-02T14:13:08.061Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -286,6 +286,7 @@
 - [Michael Abrash’s Graphics Programming Black Book, Special Edition](https://www.jagregory.com/abrash-black-book/)
 - [Symmetric Shadowcasting](https://www.albertford.com/shadowcasting/)
 - [Programming Paradigms - COMP26020 Part 1: C Programming](https://olivierpierre.github.io/comp26020/01-programming-paradigms.html)
+- [WebAssembly from the Ground Up](https://wasmgroundup.com/)
 #### Programming Languages
 
 - [Software Foundations](https://softwarefoundations.cis.upenn.edu/)
