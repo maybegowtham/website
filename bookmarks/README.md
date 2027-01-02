@@ -1,6 +1,6 @@
 # Bookmarks
 
-> Last synced: 2027-01-01T15:25:19.463Z
+> Last synced: 2027-01-02T08:45:46.002Z
 
 > Import: Download `bookmarks.html` and import it in your browser (Chrome: Bookmarks → Import; Firefox: Import and Backup → Import Bookmarks from file).
 
@@ -80,6 +80,7 @@
 - [https://qum.cz/](https://qum.cz/)
 - [planet.scheme.org](https://planet.scheme.org/)
 - [Presentations – Brendan Eich](https://brendaneich.com/presentations/)
+- [Brendan Eich](https://brendaneich.com/)
 ### Articles
 
 - [grugbrain.dev](https://grugbrain.dev/)
